@@ -68,8 +68,8 @@
     "number": 16373
   },
   "(no tvg-id)#6": {
-    "group": "Pakistan",
-    "number": 22007
+    "group": "Music",
+    "number": 30745
   },
   "(no tvg-id)#7": {
     "group": "Music",
@@ -2675,6 +2675,10 @@
     "group": "India | Hindi & General",
     "number": 16086
   },
+  "ApnaPunjabTV.in@SD": {
+    "group": "India | Hindi & General",
+    "number": 16750
+  },
   "ApostropheTV.ua@SD": {
     "group": "News | International",
     "number": 2435
@@ -3131,6 +3135,10 @@
     "group": "Music",
     "number": 30408
   },
+  "BRIDGEHits.ru@SD": {
+    "group": "Music",
+    "number": 30746
+  },
   "BRIDGEJazz.ru@SD": {
     "group": "Music",
     "number": 30409
@@ -3396,8 +3404,8 @@
     "number": 16641
   },
   "Bharat24.in@SD": {
-    "group": "News | International",
-    "number": 2569
+    "group": "India | Hindi & General",
+    "number": 16744
   },
   "Bharat24.in@SD#2": {
     "group": "India | Hindi & General",
@@ -6131,6 +6139,10 @@
     "group": "USA | Networks & Entertainment",
     "number": 5312
   },
+  "DunyaNews.pk@SD": {
+    "group": "Pakistan",
+    "number": 22007
+  },
   "DunyaNewsUK.uk@SD": {
     "group": "Pakistan",
     "number": 22019
@@ -7047,6 +7059,10 @@
     "group": "Movies",
     "number": 24277
   },
+  "FilmBoxExtra.nl@Adria": {
+    "group": "Movies",
+    "number": 24605
+  },
   "FilmBoxPremium.nl@Adria": {
     "group": "Movies",
     "number": 24602
@@ -7448,8 +7464,8 @@
     "number": 24015
   },
   "GSTV.in@SD": {
-    "group": "News | International",
-    "number": 2283
+    "group": "India | Hindi & General",
+    "number": 16751
   },
   "GSTV.in@SD#2": {
     "group": "India | Hindi & General",
@@ -8503,6 +8519,10 @@
     "group": "India | Hindi & General",
     "number": 16141
   },
+  "IN4000002JA": {
+    "group": "India | Hindi & General",
+    "number": 16748
+  },
   "IN4000005BW": {
     "group": "India | Hindi & General",
     "number": 16231
@@ -8606,6 +8626,10 @@
   "IN4600019L1": {
     "group": "India | Hindi & General",
     "number": 16336
+  },
+  "IN4900001AQ": {
+    "group": "India | Hindi & General",
+    "number": 16749
   },
   "IN4900003U3": {
     "group": "India | Hindi & General",
@@ -11616,8 +11640,8 @@
     "number": 16686
   },
   "NENews.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16744
+    "group": "News | International",
+    "number": 2302
   },
   "NENews.in@SD#2": {
     "group": "India | Hindi & General",
@@ -11924,8 +11948,8 @@
     "number": 10086
   },
   "News12PlusLongIsland.us@HD": {
-    "group": "News | International",
-    "number": 2302
+    "group": "USA | News & Business",
+    "number": 10090
   },
   "News12PlusLongIsland.us@HD#2": {
     "group": "USA | News & Business",
@@ -13102,6 +13126,10 @@
   "Planet1009FM.pa@SD": {
     "group": "Music",
     "number": 30014
+  },
+  "PlayTV.cm@SD": {
+    "group": "Music",
+    "number": 30747
   },
   "PlayTV.gr@SD": {
     "group": "Music",
@@ -18616,8 +18644,8 @@
     "number": 16618
   },
   "Zoom.in@SD": {
-    "group": "Music",
-    "number": 30745
+    "group": "News | International",
+    "number": 2283
   },
   "Zoom.in@SD#2": {
     "group": "Music",
@@ -19462,6 +19490,10 @@
   "local:ea62a302649bfa09": {
     "group": "Live Sports",
     "number": 1418
+  },
+  "local:ec84f47c360d7cab": {
+    "group": "Pakistan",
+    "number": 22050
   },
   "local:ef24d6a5e169d1a5": {
     "group": "Live Sports",
