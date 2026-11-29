@@ -68,8 +68,8 @@
     "number": 16373
   },
   "(no tvg-id)#6": {
-    "group": "Music",
-    "number": 30745
+    "group": "Pakistan",
+    "number": 22051
   },
   "(no tvg-id)#7": {
     "group": "Music",
@@ -690,6 +690,10 @@
   "647f8d22a2fc3fadb4721685-5fc70600598c41002da3dd19": {
     "group": "Canada | General & News",
     "number": 3013
+  },
+  "647f8d22a2fc3fadb4721685-5fd115bab7ef8d002dcf181d": {
+    "group": "Movies",
+    "number": 24606
   },
   "647f8d22a2fc3fadb4721685-606605549dbfca002d2ae877": {
     "group": "Canada | General & News",
@@ -1607,6 +1611,10 @@
     "group": "USA | Kids & Family",
     "number": 12028
   },
+  "ABCNews.au@Sydney": {
+    "group": "USA | News & Business",
+    "number": 10091
+  },
   "ABCNews.in@SD": {
     "group": "India | Hindi & General",
     "number": 16717
@@ -1754,6 +1762,10 @@
   "ACISportTV.it@SD": {
     "group": "Live Sports",
     "number": 1223
+  },
+  "ACLCornholeTV.us@SD": {
+    "group": "Live Sports",
+    "number": 1474
   },
   "ACNTV.cm@SD": {
     "group": "News | International",
@@ -3404,8 +3416,8 @@
     "number": 16641
   },
   "Bharat24.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16744
+    "group": "News | International",
+    "number": 2325
   },
   "Bharat24.in@SD#2": {
     "group": "India | Hindi & General",
@@ -5066,6 +5078,10 @@
   "Circle.us@SD": {
     "group": "USA | Networks & Entertainment",
     "number": 5068
+  },
+  "CitiChannelOnline.in@SD": {
+    "group": "India | Hindi & General",
+    "number": 16744
   },
   "CitricoTV.do@SD": {
     "group": "News | International",
@@ -7464,8 +7480,8 @@
     "number": 24015
   },
   "GSTV.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16751
+    "group": "News | International",
+    "number": 2569
   },
   "GSTV.in@SD#2": {
     "group": "India | Hindi & General",
@@ -10303,6 +10319,10 @@
     "group": "Music",
     "number": 30465
   },
+  "MTVCatfish.se@SE": {
+    "group": "Music",
+    "number": 30745
+  },
   "MTVCatfish.us@BR": {
     "group": "Music",
     "number": 30466
@@ -10922,6 +10942,10 @@
   "MediaTodayNewsHD.in@SD": {
     "group": "India | Hindi & General",
     "number": 16723
+  },
+  "MediaVisionLiveTV.in@SD": {
+    "group": "India | Hindi & General",
+    "number": 16746
   },
   "MediasetItalia.it@USA": {
     "group": "USA | Networks & Entertainment",
@@ -12459,6 +12483,10 @@
     "group": "Music",
     "number": 30211
   },
+  "ONGolf.vn@SD": {
+    "group": "Live Sports",
+    "number": 1477
+  },
   "ONMovies.vn@SD": {
     "group": "Movies",
     "number": 24201
@@ -13286,6 +13314,10 @@
   "PlutoTVCineDrama.us@LatAm": {
     "group": "Movies",
     "number": 24152
+  },
+  "PlutoTVCineEstelar.de@ES": {
+    "group": "Movies",
+    "number": 24607
   },
   "PlutoTVCineEstelar.us@LatAm": {
     "group": "Movies",
@@ -15899,6 +15931,10 @@
     "group": "Live Sports",
     "number": 1351
   },
+  "SportsFirstTV.us@SD": {
+    "group": "Live Sports",
+    "number": 1475
+  },
   "SportsGrid.us@SD": {
     "group": "Live Sports",
     "number": 1040
@@ -17904,8 +17940,8 @@
     "number": 5832
   },
   "VelichamTV.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16746
+    "group": "News | International",
+    "number": 2564
   },
   "VelichamTV.in@SD#2": {
     "group": "India | Hindi & General",
@@ -18006,6 +18042,10 @@
   "VintageMusic.cr@SD": {
     "group": "Music",
     "number": 30396
+  },
+  "VinxTV.es@SD": {
+    "group": "Live Sports",
+    "number": 1476
   },
   "Vision.in@SD": {
     "group": "India | Hindi & General",
