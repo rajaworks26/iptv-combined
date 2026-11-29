@@ -44,8 +44,8 @@
     "number": 30713
   },
   "(no tvg-id)#2": {
-    "group": "News | International",
-    "number": 2501
+    "group": "Canada | General & News",
+    "number": 3389
   },
   "(no tvg-id)#20": {
     "group": "Music",
@@ -56,24 +56,24 @@
     "number": 30727
   },
   "(no tvg-id)#3": {
-    "group": "Canada | General & News",
-    "number": 3389
-  },
-  "(no tvg-id)#4": {
     "group": "Canada | Sports & Regional",
     "number": 4001
+  },
+  "(no tvg-id)#4": {
+    "group": "India | Hindi & General",
+    "number": 16751
   },
   "(no tvg-id)#5": {
     "group": "India | Hindi & General",
     "number": 16373
   },
   "(no tvg-id)#6": {
-    "group": "India | Hindi & General",
-    "number": 16752
+    "group": "Music",
+    "number": 30748
   },
   "(no tvg-id)#7": {
-    "group": "Pakistan",
-    "number": 22051
+    "group": "Music",
+    "number": 30749
   },
   "(no tvg-id)#8": {
     "group": "Music",
@@ -7496,8 +7496,8 @@
     "number": 24015
   },
   "GSTV.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16753
+    "group": "News | International",
+    "number": 2501
   },
   "GSTV.in@SD#2": {
     "group": "India | Hindi & General",
@@ -7724,8 +7724,8 @@
     "number": 24263
   },
   "Goldmines.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16747
+    "group": "Movies",
+    "number": 24612
   },
   "Goldmines.in@SD#2": {
     "group": "Movies",
@@ -12096,8 +12096,8 @@
     "number": 2089
   },
   "News24.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16751
+    "group": "News | International",
+    "number": 2476
   },
   "News24.in@SD#2": {
     "group": "India | Hindi & General",
@@ -12518,6 +12518,10 @@
   "ONSports.vn@HD": {
     "group": "Live Sports",
     "number": 1458
+  },
+  "ONSportsPlus.vn@SD": {
+    "group": "Live Sports",
+    "number": 1479
   },
   "ONTV.mn": {
     "group": "Live Sports",
@@ -15328,8 +15332,8 @@
     "number": 16402
   },
   "SamacharPlus24x7.in@SD": {
-    "group": "News | International",
-    "number": 2476
+    "group": "India | Hindi & General",
+    "number": 16747
   },
   "SamacharPlus24x7.in@SD#2": {
     "group": "India | Hindi & General",
@@ -15918,6 +15922,10 @@
   "Sport1.hu@SD": {
     "group": "Live Sports",
     "number": 1287
+  },
+  "Sport1.sk@HD": {
+    "group": "Live Sports",
+    "number": 1478
   },
   "Sport2.cz@HD": {
     "group": "Live Sports",
