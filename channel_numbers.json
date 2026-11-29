@@ -44,8 +44,8 @@
     "number": 30713
   },
   "(no tvg-id)#2": {
-    "group": "Canada | General & News",
-    "number": 3389
+    "group": "News | International",
+    "number": 2501
   },
   "(no tvg-id)#20": {
     "group": "Music",
@@ -56,24 +56,24 @@
     "number": 30727
   },
   "(no tvg-id)#3": {
-    "group": "Canada | Sports & Regional",
-    "number": 4001
+    "group": "Canada | General & News",
+    "number": 3389
   },
   "(no tvg-id)#4": {
-    "group": "India | Hindi & General",
-    "number": 16715
+    "group": "Canada | Sports & Regional",
+    "number": 4001
   },
   "(no tvg-id)#5": {
     "group": "India | Hindi & General",
     "number": 16373
   },
   "(no tvg-id)#6": {
-    "group": "Pakistan",
-    "number": 22051
+    "group": "India | Hindi & General",
+    "number": 16752
   },
   "(no tvg-id)#7": {
-    "group": "Music",
-    "number": 30733
+    "group": "Pakistan",
+    "number": 22051
   },
   "(no tvg-id)#8": {
     "group": "Music",
@@ -1738,6 +1738,10 @@
   "ABPMajha.in@SD": {
     "group": "News | International",
     "number": 2128
+  },
+  "ABPMajha.in@SD#2": {
+    "group": "India | Hindi & General",
+    "number": 16715
   },
   "ABPNews.in@SD": {
     "group": "News | International",
@@ -4931,6 +4935,14 @@
     "group": "Movies",
     "number": 24562
   },
+  "CinePlusClassic.fr@SD#2": {
+    "group": "Movies",
+    "number": 24608
+  },
+  "CinePlusFrisson.fr@SD": {
+    "group": "Movies",
+    "number": 24609
+  },
   "CinePremiere.us@SD": {
     "group": "Movies",
     "number": 24228
@@ -7083,6 +7095,10 @@
     "group": "Movies",
     "number": 24602
   },
+  "FilmBoxStars.nl@Adria": {
+    "group": "Movies",
+    "number": 24611
+  },
   "FilmCafe.hu@Hungary": {
     "group": "Movies",
     "number": 24273
@@ -7480,8 +7496,8 @@
     "number": 24015
   },
   "GSTV.in@SD": {
-    "group": "News | International",
-    "number": 2569
+    "group": "India | Hindi & General",
+    "number": 16753
   },
   "GSTV.in@SD#2": {
     "group": "India | Hindi & General",
@@ -10291,6 +10307,10 @@
     "group": "Music",
     "number": 30009
   },
+  "MTVAva.fi@SD": {
+    "group": "Music",
+    "number": 30733
+  },
   "MTVBiggestPop.us@BR": {
     "group": "Music",
     "number": 30460
@@ -12076,8 +12096,8 @@
     "number": 2089
   },
   "News24.in@SD": {
-    "group": "News | International",
-    "number": 2501
+    "group": "India | Hindi & General",
+    "number": 16751
   },
   "News24.in@SD#2": {
     "group": "India | Hindi & General",
@@ -18218,6 +18238,10 @@
   "WahPunjabi.in@SD": {
     "group": "Music",
     "number": 30398
+  },
+  "WarnerChannel.us@Brazil": {
+    "group": "Movies",
+    "number": 24610
   },
   "WarnerChannel.us@Colombia": {
     "group": "Movies",
