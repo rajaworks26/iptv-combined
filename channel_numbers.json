@@ -5796,8 +5796,8 @@
     "number": 2348
   },
   "DailyPostTV.in@SD": {
-    "group": "News | International",
-    "number": 2584
+    "group": "India | Hindi & General",
+    "number": 16747
   },
   "DailyPostTV.in@SD#2": {
     "group": "India | Hindi & General",
@@ -7744,8 +7744,8 @@
     "number": 24263
   },
   "Goldmines.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16747
+    "group": "Movies",
+    "number": 24612
   },
   "Goldmines.in@SD#2": {
     "group": "Movies",
@@ -8907,6 +8907,10 @@
     "group": "Music",
     "number": 30738
   },
+  "INBD4700017SL": {
+    "group": "Music",
+    "number": 30751
+  },
   "INBD4700018T7": {
     "group": "Music",
     "number": 30721
@@ -9256,8 +9260,8 @@
     "number": 16593
   },
   "JantantraTV.in@SD": {
-    "group": "News | International",
-    "number": 2526
+    "group": "India | Hindi & General",
+    "number": 16737
   },
   "JantantraTV.in@SD#2": {
     "group": "India | Hindi & General",
@@ -12071,6 +12075,10 @@
     "group": "USA | News & Business",
     "number": 10089
   },
+  "News12PlusNewJersey.us@HD": {
+    "group": "USA | News & Business",
+    "number": 10094
+  },
   "News12Westchester.us@SD": {
     "group": "USA | News & Business",
     "number": 10074
@@ -12166,6 +12174,10 @@
   "News24.al": {
     "group": "News | International",
     "number": 2089
+  },
+  "News24.al@SD": {
+    "group": "News | International",
+    "number": 2584
   },
   "News24.in@SD": {
     "group": "News | International",
@@ -14030,6 +14042,10 @@
   "PlutoTVWestern.de@IT": {
     "group": "Movies",
     "number": 24404
+  },
+  "PlutoTVWesterns.de@GB": {
+    "group": "Movies",
+    "number": 24613
   },
   "PlutoTVWesterns.us@CA": {
     "group": "Movies",
@@ -17996,8 +18012,8 @@
     "number": 1387
   },
   "VTVNews.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16737
+    "group": "News | International",
+    "number": 2526
   },
   "VTVNews.in@SD#2": {
     "group": "India | Hindi & General",
@@ -19318,6 +19334,10 @@
   "local:777e35f7bdcb45ae": {
     "group": "Live Sports",
     "number": 1381
+  },
+  "local:78ed0e498b9e7c20": {
+    "group": "Pakistan",
+    "number": 22052
   },
   "local:7b35e24ff6c07595": {
     "group": "USA | Networks & Entertainment",
