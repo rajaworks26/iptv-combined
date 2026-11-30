@@ -2767,6 +2767,10 @@
     "group": "Live Sports",
     "number": 1156
   },
+  "Arryadia.ma@SD": {
+    "group": "Live Sports",
+    "number": 1482
+  },
   "ArryadiaHD1.ma@HD": {
     "group": "Live Sports",
     "number": 1055
@@ -3428,8 +3432,8 @@
     "number": 16641
   },
   "Bharat24.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16753
+    "group": "News | International",
+    "number": 2430
   },
   "Bharat24.in@SD#2": {
     "group": "India | Hindi & General",
@@ -5792,8 +5796,8 @@
     "number": 2348
   },
   "DailyPostTV.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16737
+    "group": "News | International",
+    "number": 2584
   },
   "DailyPostTV.in@SD#2": {
     "group": "India | Hindi & General",
@@ -8375,6 +8379,10 @@
     "group": "Movies",
     "number": 24088
   },
+  "IN2100007QM": {
+    "group": "India | Hindi & General",
+    "number": 16753
+  },
   "IN2100015RL": {
     "group": "Live Sports",
     "number": 1143
@@ -8743,6 +8751,10 @@
     "group": "India | Hindi & General",
     "number": 16673
   },
+  "IN800013RB": {
+    "group": "India | Punjabi & Regional",
+    "number": 18059
+  },
   "IN8000171I": {
     "group": "India | Hindi & General",
     "number": 16271
@@ -8811,6 +8823,10 @@
     "group": "India | Hindi & General",
     "number": 16674
   },
+  "INBC2800002WJ": {
+    "group": "India | Hindi & General",
+    "number": 16754
+  },
   "INBD13000043W": {
     "group": "India | Hindi & General",
     "number": 16015
@@ -8866,6 +8882,10 @@
   "INBD4000027E": {
     "group": "India | Hindi & General",
     "number": 16539
+  },
+  "INBD400004NS": {
+    "group": "India | Hindi & General",
+    "number": 16757
   },
   "INBD4000058T": {
     "group": "News | International",
@@ -9198,6 +9218,10 @@
   "JK24x7News.in@SD": {
     "group": "India | Hindi & General",
     "number": 16289
+  },
+  "JMusicTV.np@SD": {
+    "group": "Music",
+    "number": 30750
   },
   "JRTVJarviradio.fi@SD": {
     "group": "Music",
@@ -10302,6 +10326,10 @@
   "MRVTVChannel45.us@SD": {
     "group": "USA | Networks & Entertainment",
     "number": 5380
+  },
+  "MSNOW.us@SD": {
+    "group": "USA | News & Business",
+    "number": 10093
   },
   "MST3K.us@US": {
     "group": "USA | Networks & Entertainment",
@@ -11858,6 +11886,14 @@
   "NVision.in@SD": {
     "group": "India | Hindi & General",
     "number": 16303
+  },
+  "NWInfo.tg@SD": {
+    "group": "News | International",
+    "number": 2582
+  },
+  "NWInfo2.tg@SD": {
+    "group": "News | International",
+    "number": 2583
   },
   "NaftemporikiTV.gr@HD": {
     "group": "News | International",
@@ -15368,8 +15404,8 @@
     "number": 16402
   },
   "SamacharPlus24x7.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16754
+    "group": "News | International",
+    "number": 2569
   },
   "SamacharPlus24x7.in@SD#2": {
     "group": "India | Hindi & General",
@@ -17960,8 +17996,8 @@
     "number": 1387
   },
   "VTVNews.in@SD": {
-    "group": "News | International",
-    "number": 2430
+    "group": "India | Hindi & General",
+    "number": 16737
   },
   "VTVNews.in@SD#2": {
     "group": "India | Hindi & General",
