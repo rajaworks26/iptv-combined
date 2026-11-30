@@ -367,6 +367,10 @@
     "group": "Music",
     "number": 30399
   },
+  "4FunTV.pl@SD": {
+    "group": "Music",
+    "number": 30748
+  },
   "4Kurd.fr@SD": {
     "group": "Music",
     "number": 30400
@@ -1858,6 +1862,10 @@
   "AMCEurope.uk@Romania": {
     "group": "Movies",
     "number": 24604
+  },
+  "AMCLatinAmerica.us@Brazil": {
+    "group": "USA | Networks & Entertainment",
+    "number": 5960
   },
   "AMCThrillers.us@SD": {
     "group": "Movies",
@@ -3420,8 +3428,8 @@
     "number": 16641
   },
   "Bharat24.in@SD": {
-    "group": "News | International",
-    "number": 2325
+    "group": "India | Hindi & General",
+    "number": 16753
   },
   "Bharat24.in@SD#2": {
     "group": "India | Hindi & General",
@@ -3534,6 +3542,10 @@
   "BloombergTV.us@Europe": {
     "group": "News | International",
     "number": 2437
+  },
+  "BloombergTV.us@Europe#2": {
+    "group": "USA | News & Business",
+    "number": 10092
   },
   "BloombergTV.us@LiveEvent": {
     "group": "News | International",
@@ -7595,6 +7607,10 @@
     "group": "Music",
     "number": 30432
   },
+  "GiggleMug.us@SD": {
+    "group": "USA | Kids & Family",
+    "number": 12068
+  },
   "GillettePublicAccessTelevisionChannel189.us@SD": {
     "group": "USA | Networks & Entertainment",
     "number": 5609
@@ -7754,6 +7770,10 @@
   "GolfChannelLatinAmerica.us@SD": {
     "group": "Live Sports",
     "number": 1285
+  },
+  "GolfChannelLatinAmerica.us@SD#2": {
+    "group": "Live Sports",
+    "number": 1480
   },
   "GoodLife45.us@SD": {
     "group": "USA | Networks & Entertainment",
@@ -8158,6 +8178,10 @@
   "HindiKhabar.in@SD": {
     "group": "India | Hindi & General",
     "number": 16130
+  },
+  "HirTV.hu@SD": {
+    "group": "News | International",
+    "number": 2325
   },
   "HisGloryTV.us@SD": {
     "group": "USA | Networks & Entertainment",
@@ -10755,6 +10779,10 @@
     "group": "India | Hindi & General",
     "number": 16392
   },
+  "MalabarChannelLive.in@SD": {
+    "group": "India | Hindi & General",
+    "number": 16755
+  },
   "MalabarNews.in@SD": {
     "group": "News | International",
     "number": 2297
@@ -11918,6 +11946,10 @@
   "NationalIranianCongressTV.us@SD": {
     "group": "News | International",
     "number": 2453
+  },
+  "Nattuvartha.in@SD": {
+    "group": "India | Hindi & General",
+    "number": 16756
   },
   "NauticalChannel.it@SD": {
     "group": "Live Sports",
@@ -15336,8 +15368,8 @@
     "number": 16402
   },
   "SamacharPlus24x7.in@SD": {
-    "group": "News | International",
-    "number": 2569
+    "group": "India | Hindi & General",
+    "number": 16754
   },
   "SamacharPlus24x7.in@SD#2": {
     "group": "India | Hindi & General",
@@ -17131,6 +17163,10 @@
     "group": "News | International",
     "number": 2248
   },
+  "TeluguOne.in@HD": {
+    "group": "India | South (Tamil & Telugu)",
+    "number": 20030
+  },
   "TemeculaTV.us@SD": {
     "group": "USA | Networks & Entertainment",
     "number": 5942
@@ -18495,6 +18531,10 @@
     "group": "Music",
     "number": 30063
   },
+  "XLevelMedia.ar@SD": {
+    "group": "Music",
+    "number": 30749
+  },
   "XPTV1.es@SD": {
     "group": "Music",
     "number": 30257
@@ -18991,6 +19031,10 @@
     "group": "Music",
     "number": 30675
   },
+  "local:168f8d1873c813f4": {
+    "group": "USA | Networks & Entertainment",
+    "number": 5961
+  },
   "local:17a55ac4ca363ba0": {
     "group": "Live Sports",
     "number": 1404
@@ -19350,6 +19394,10 @@
   "local:a1741820676ff96b": {
     "group": "India | Hindi & General",
     "number": 16627
+  },
+  "local:a2e576de5297f2e5": {
+    "group": "Live Sports",
+    "number": 1481
   },
   "local:a2fc3df415e924b9": {
     "group": "News | International",
