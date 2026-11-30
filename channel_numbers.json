@@ -72,8 +72,8 @@
     "number": 16752
   },
   "(no tvg-id)#7": {
-    "group": "Pakistan",
-    "number": 22051
+    "group": "Music",
+    "number": 30752
   },
   "(no tvg-id)#8": {
     "group": "Music",
@@ -5796,8 +5796,8 @@
     "number": 2348
   },
   "DailyPostTV.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16747
+    "group": "News | International",
+    "number": 2586
   },
   "DailyPostTV.in@SD#2": {
     "group": "India | Hindi & General",
@@ -7744,8 +7744,8 @@
     "number": 24263
   },
   "Goldmines.in@SD": {
-    "group": "Movies",
-    "number": 24612
+    "group": "India | Hindi & General",
+    "number": 16758
   },
   "Goldmines.in@SD#2": {
     "group": "Movies",
@@ -8300,8 +8300,8 @@
     "number": 30335
   },
   "IBC24.in@SD": {
-    "group": "News | International",
-    "number": 2286
+    "group": "India | Hindi & General",
+    "number": 16737
   },
   "IBC24.in@SD#2": {
     "group": "India | Hindi & General",
@@ -8831,6 +8831,10 @@
     "group": "India | Hindi & General",
     "number": 16015
   },
+  "INBD1300007ST": {
+    "group": "India | Hindi & General",
+    "number": 16759
+  },
   "INBD1300009QZ": {
     "group": "India | Hindi & General",
     "number": 16677
@@ -9260,8 +9264,8 @@
     "number": 16593
   },
   "JantantraTV.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16737
+    "group": "News | International",
+    "number": 2286
   },
   "JantantraTV.in@SD#2": {
     "group": "India | Hindi & General",
@@ -9620,8 +9624,8 @@
     "number": 16389
   },
   "KhabrainAbhiTak.in@SD": {
-    "group": "News | International",
-    "number": 2291
+    "group": "India | Hindi & General",
+    "number": 16747
   },
   "KhabrainAbhiTak.in@SD#2": {
     "group": "India | Hindi & General",
@@ -10558,6 +10562,10 @@
   "MTVPlutoTV.us@US": {
     "group": "Music",
     "number": 30744
+  },
+  "MTVReality.de@DACH": {
+    "group": "Music",
+    "number": 30753
   },
   "MTVReality.de@ES": {
     "group": "Music",
@@ -12068,8 +12076,8 @@
     "number": 10086
   },
   "News12PlusLongIsland.us@HD": {
-    "group": "USA | News & Business",
-    "number": 10090
+    "group": "News | International",
+    "number": 2585
   },
   "News12PlusLongIsland.us@HD#2": {
     "group": "USA | News & Business",
@@ -15730,6 +15738,10 @@
   "SkyNewsArabia.ae@HD": {
     "group": "News | International",
     "number": 2035
+  },
+  "SkyNewsArabia.ae@SD": {
+    "group": "News | International",
+    "number": 2291
   },
   "SkyNewsArabiaVertical.ae@HD": {
     "group": "News | International",
