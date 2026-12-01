@@ -384,8 +384,8 @@
     "number": 30682
   },
   "4TVNews.in@SD": {
-    "group": "News | International",
-    "number": 2490
+    "group": "India | Hindi & General",
+    "number": 16766
   },
   "4TVNews.in@SD#2": {
     "group": "India | Hindi & General",
@@ -7784,8 +7784,8 @@
     "number": 24263
   },
   "Goldmines.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16758
+    "group": "Movies",
+    "number": 24615
   },
   "Goldmines.in@SD#2": {
     "group": "Movies",
@@ -7954,6 +7954,10 @@
   "HBO2.pl@SD": {
     "group": "Movies",
     "number": 24060
+  },
+  "HBO2LatinAmerica.us@SD": {
+    "group": "Movies",
+    "number": 24616
   },
   "HBO3.cz@SD": {
     "group": "Movies",
@@ -16351,6 +16355,10 @@
     "group": "Music",
     "number": 30128
   },
+  "StingrayNaturescape.ca@Poland": {
+    "group": "Music",
+    "number": 30756
+  },
   "StingrayNaturescape.ca@SD": {
     "group": "Music",
     "number": 30032
@@ -18116,8 +18124,8 @@
     "number": 1387
   },
   "VTVNews.in@SD": {
-    "group": "News | International",
-    "number": 2526
+    "group": "India | Hindi & General",
+    "number": 16758
   },
   "VTVNews.in@SD#2": {
     "group": "India | Hindi & General",
