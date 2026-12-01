@@ -72,8 +72,8 @@
     "number": 16752
   },
   "(no tvg-id)#7": {
-    "group": "Pakistan",
-    "number": 22051
+    "group": "Music",
+    "number": 30757
   },
   "(no tvg-id)#8": {
     "group": "Music",
@@ -580,8 +580,8 @@
     "number": 3367
   },
   "62ea41f42db3220007db97a6": {
-    "group": "Canada | General & News",
-    "number": 3379
+    "group": "Movies",
+    "number": 24617
   },
   "62ea45010d0611000839868c": {
     "group": "Canada | General & News",
@@ -1087,6 +1087,10 @@
     "group": "Canada | General & News",
     "number": 3245
   },
+  "6712256349c4060008e9e0f0": {
+    "group": "Canada | General & News",
+    "number": 3419
+  },
   "671645c4529ac900080c9a0b": {
     "group": "Live Sports",
     "number": 1393
@@ -1342,6 +1346,26 @@
   "6ae9d288aae217e85689f5e1": {
     "group": "Canada | General & News",
     "number": 3323
+  },
+  "6aeb2344525f7ccedc0594c5": {
+    "group": "Canada | General & News",
+    "number": 3415
+  },
+  "6aeb23543c78e938a844472a": {
+    "group": "Canada | General & News",
+    "number": 3379
+  },
+  "6aeb235c505ec141429edae4": {
+    "group": "Canada | General & News",
+    "number": 3418
+  },
+  "6aeb2361201a26e8b11dae9e": {
+    "group": "Canada | General & News",
+    "number": 3417
+  },
+  "6aeb236892aa8f3b1f1bfdd9": {
+    "group": "Canada | General & News",
+    "number": 3416
   },
   "6d8659091f745b8b864f438f06c56fae": {
     "group": "Live Sports",
@@ -1760,8 +1784,8 @@
     "number": 16014
   },
   "ABPMajha.in@SD": {
-    "group": "News | International",
-    "number": 2128
+    "group": "India | Hindi & General",
+    "number": 16758
   },
   "ABPMajha.in@SD#2": {
     "group": "India | Hindi & General",
@@ -5828,8 +5852,8 @@
     "number": 2348
   },
   "DailyPostTV.in@SD": {
-    "group": "News | International",
-    "number": 2586
+    "group": "India | Hindi & General",
+    "number": 16767
   },
   "DailyPostTV.in@SD#2": {
     "group": "India | Hindi & General",
@@ -15512,8 +15536,8 @@
     "number": 16402
   },
   "SamacharPlus24x7.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16765
+    "group": "News | International",
+    "number": 2128
   },
   "SamacharPlus24x7.in@SD#2": {
     "group": "India | Hindi & General",
@@ -18124,8 +18148,8 @@
     "number": 1387
   },
   "VTVNews.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16758
+    "group": "News | International",
+    "number": 2490
   },
   "VTVNews.in@SD#2": {
     "group": "India | Hindi & General",
@@ -19102,6 +19126,10 @@
   "eec9d131b4095083a23c485d804c8b2d": {
     "group": "USA | Networks & Entertainment",
     "number": 5956
+  },
+  "ext": {
+    "group": "India | Hindi & General",
+    "number": 16765
   },
   "f79543b0-41ab-433f-8bfc-53d6bba16399": {
     "group": "Pakistan",
