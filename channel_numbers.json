@@ -72,8 +72,8 @@
     "number": 16752
   },
   "(no tvg-id)#7": {
-    "group": "Music",
-    "number": 30752
+    "group": "Pakistan",
+    "number": 22051
   },
   "(no tvg-id)#8": {
     "group": "Music",
@@ -262,6 +262,10 @@
   "3395d3b6c6e895a495fd12a2c719b21c": {
     "group": "Music",
     "number": 30095
+  },
+  "349e0f0840cf21b888bff327b41a2413": {
+    "group": "Movies",
+    "number": 24612
   },
   "34e2d8f442ab5fa3aed29436c2f8ed63": {
     "group": "Music",
@@ -1635,6 +1639,18 @@
     "group": "USA | News & Business",
     "number": 10084
   },
+  "ABCNewsLive3.us@SD": {
+    "group": "USA | News & Business",
+    "number": 10090
+  },
+  "ABCNewsLive4.us@SD": {
+    "group": "USA | News & Business",
+    "number": 10095
+  },
+  "ABCNewsLive5.us@SD": {
+    "group": "USA | News & Business",
+    "number": 10096
+  },
   "ABCNewsLive6.us@SD": {
     "group": "USA | News & Business",
     "number": 10085
@@ -2710,6 +2726,10 @@
   "ArabicaTV.lb@SD": {
     "group": "Music",
     "number": 30403
+  },
+  "AradanaTV.in@SD": {
+    "group": "India | Hindi & General",
+    "number": 16764
   },
   "AratuOn.br@SD": {
     "group": "News | International",
@@ -4487,6 +4507,10 @@
     "group": "USA | News & Business",
     "number": 10028
   },
+  "CNNj.jp@SD": {
+    "group": "News | International",
+    "number": 2590
+  },
   "CNews.fr@SD": {
     "group": "News | International",
     "number": 2065
@@ -5667,6 +5691,10 @@
     "group": "India | Hindi & General",
     "number": 16462
   },
+  "DDNagaland.in@SD": {
+    "group": "India | Hindi & General",
+    "number": 16737
+  },
   "DDNational.in@HD": {
     "group": "India | Hindi & General",
     "number": 16150
@@ -5998,6 +6026,10 @@
   "Diema.bg@SD": {
     "group": "Movies",
     "number": 24533
+  },
+  "DiemaSport.bg@SD": {
+    "group": "Live Sports",
+    "number": 1484
   },
   "Digi24.ro@SD": {
     "group": "News | International",
@@ -6534,6 +6566,10 @@
   "EuroIndieMusicChartTV.it@SD": {
     "group": "Music",
     "number": 30087
+  },
+  "EuroTV.gr@SD": {
+    "group": "News | International",
+    "number": 2591
   },
   "Euronews.pl@FAST": {
     "group": "News | International",
@@ -8103,6 +8139,10 @@
     "group": "Music",
     "number": 30092
   },
+  "HarvestTV.in@SD": {
+    "group": "India | Hindi & General",
+    "number": 16747
+  },
   "HarvestTVKeralam.in@SD": {
     "group": "India | Hindi & General",
     "number": 16615
@@ -8182,6 +8222,10 @@
   "HindiKhabar.in@SD": {
     "group": "India | Hindi & General",
     "number": 16130
+  },
+  "HinduDharmam.in@SD": {
+    "group": "India | Hindi & General",
+    "number": 16760
   },
   "HirTV.hu@SD": {
     "group": "News | International",
@@ -8275,6 +8319,10 @@
     "group": "India | Hindi & General",
     "number": 16377
   },
+  "HosannaTV.in@Hindi": {
+    "group": "India | Hindi & General",
+    "number": 16762
+  },
   "HosannaTV.in@Tamil": {
     "group": "India | Hindi & General",
     "number": 16135
@@ -8300,8 +8348,8 @@
     "number": 30335
   },
   "IBC24.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16737
+    "group": "News | International",
+    "number": 2589
   },
   "IBC24.in@SD#2": {
     "group": "India | Hindi & General",
@@ -9260,6 +9308,10 @@
     "number": 2359
   },
   "JantaTV.in@SD": {
+    "group": "News | International",
+    "number": 2587
+  },
+  "JantaTV.in@SD#2": {
     "group": "India | Hindi & General",
     "number": 16593
   },
@@ -9624,8 +9676,8 @@
     "number": 16389
   },
   "KhabrainAbhiTak.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16747
+    "group": "News | International",
+    "number": 2588
   },
   "KhabrainAbhiTak.in@SD#2": {
     "group": "India | Hindi & General",
@@ -10122,6 +10174,10 @@
   "LosAngelesTVRadio.py@SD": {
     "group": "Music",
     "number": 30280
+  },
+  "LostCartoonTreasures.us@SD": {
+    "group": "USA | Networks & Entertainment",
+    "number": 5963
   },
   "LoveHipHop.us@SD": {
     "group": "USA | Networks & Entertainment",
@@ -11263,6 +11319,10 @@
     "group": "USA | Networks & Entertainment",
     "number": 5780
   },
+  "MissionTV.us@SD": {
+    "group": "USA | Networks & Entertainment",
+    "number": 5962
+  },
   "Misteriossinresolver.us@SD": {
     "group": "USA | Networks & Entertainment",
     "number": 5781
@@ -11818,6 +11878,10 @@
   "NKTV24x7.in@SD": {
     "group": "India | Hindi & General",
     "number": 16694
+  },
+  "NKTVBangla.in@SD": {
+    "group": "India | Hindi & General",
+    "number": 16761
   },
   "NMBTV.us@SD": {
     "group": "USA | Networks & Entertainment",
@@ -15623,6 +15687,10 @@
     "group": "India | Hindi & General",
     "number": 16405
   },
+  "ShekinahTV.in@SD": {
+    "group": "India | Hindi & General",
+    "number": 16763
+  },
   "ShemarooJosh.in@SD": {
     "group": "Movies",
     "number": 24114
@@ -15790,6 +15858,10 @@
   "SkySportsCricket.uk@HD": {
     "group": "Live Sports",
     "number": 1236
+  },
+  "SkySportsNews.ie@SD": {
+    "group": "Live Sports",
+    "number": 1485
   },
   "SlagerMuzika.cz@SD": {
     "group": "Music",
@@ -17615,6 +17687,10 @@
     "group": "USA | Kids & Family",
     "number": 12034
   },
+  "ToonTime.us@SD": {
+    "group": "USA | Networks & Entertainment",
+    "number": 5964
+  },
   "ToonamiAftermath.us@East": {
     "group": "USA | Networks & Entertainment",
     "number": 5670
@@ -18046,6 +18122,10 @@
   "VanithaTV.in@SD": {
     "group": "India | Hindi & General",
     "number": 16348
+  },
+  "VantageBase.ee@SD": {
+    "group": "Music",
+    "number": 30752
   },
   "VantageMusic.ee@UK": {
     "group": "Music",
@@ -18898,6 +18978,10 @@
   "beINSPORTSXTRAenEspanol.us@SD": {
     "group": "Live Sports",
     "number": 1003
+  },
+  "beINSports1.qa@France": {
+    "group": "Live Sports",
+    "number": 1483
   },
   "beINSports1Turk.tr@SD": {
     "group": "Live Sports",
@@ -19814,5 +19898,9 @@
   "vijuTV1000russkoe.ru@SD": {
     "group": "Movies",
     "number": 24486
+  },
+  "wedotvMovies.ch@UK": {
+    "group": "Movies",
+    "number": 24614
   }
 }
