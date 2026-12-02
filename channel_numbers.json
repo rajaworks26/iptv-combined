@@ -44,8 +44,8 @@
     "number": 30713
   },
   "(no tvg-id)#2": {
-    "group": "News | International",
-    "number": 2581
+    "group": "Canada | General & News",
+    "number": 3389
   },
   "(no tvg-id)#20": {
     "group": "Music",
@@ -56,24 +56,24 @@
     "number": 30727
   },
   "(no tvg-id)#3": {
-    "group": "Canada | General & News",
-    "number": 3389
-  },
-  "(no tvg-id)#4": {
     "group": "Canada | Sports & Regional",
     "number": 4001
+  },
+  "(no tvg-id)#4": {
+    "group": "India | Hindi & General",
+    "number": 16768
   },
   "(no tvg-id)#5": {
     "group": "India | Hindi & General",
     "number": 16373
   },
   "(no tvg-id)#6": {
-    "group": "India | Hindi & General",
-    "number": 16752
-  },
-  "(no tvg-id)#7": {
     "group": "Pakistan",
     "number": 22051
+  },
+  "(no tvg-id)#7": {
+    "group": "Music",
+    "number": 30762
   },
   "(no tvg-id)#8": {
     "group": "Music",
@@ -1543,6 +1543,10 @@
     "group": "USA | Networks & Entertainment",
     "number": 5461
   },
+  "ABC.us@East#2": {
+    "group": "USA | Networks & Entertainment",
+    "number": 5970
+  },
   "ABC.us@KAAL": {
     "group": "USA | Networks & Entertainment",
     "number": 5001
@@ -1846,6 +1850,10 @@
   "ADOTV.bj@SD": {
     "group": "Live Sports",
     "number": 1155
+  },
+  "AE.us@East": {
+    "group": "Canada | General & News",
+    "number": 3421
   },
   "AFNTV.ir@SD": {
     "group": "Music",
@@ -3500,8 +3508,8 @@
     "number": 16641
   },
   "Bharat24.in@SD": {
-    "group": "News | International",
-    "number": 2430
+    "group": "India | Hindi & General",
+    "number": 16752
   },
   "Bharat24.in@SD#2": {
     "group": "India | Hindi & General",
@@ -4043,9 +4051,21 @@
     "group": "Live Sports",
     "number": 1142
   },
+  "CABB2600004RZ": {
+    "group": "Music",
+    "number": 30765
+  },
+  "CABB26000054K": {
+    "group": "Music",
+    "number": 30766
+  },
   "CABB2600017ZU": {
     "group": "Music",
     "number": 30149
+  },
+  "CABB2600018T4": {
+    "group": "Music",
+    "number": 30763
   },
   "CABC2300007YT": {
     "group": "Canada | General & News",
@@ -4126,6 +4146,10 @@
   "CABD1200037BS": {
     "group": "Music",
     "number": 30126
+  },
+  "CABD1200038NZ": {
+    "group": "Music",
+    "number": 30764
   },
   "CABD1200040JI": {
     "group": "Canada | General & News",
@@ -5896,8 +5920,8 @@
     "number": 2348
   },
   "DailyPostTV.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16767
+    "group": "News | International",
+    "number": 2581
   },
   "DailyPostTV.in@SD#2": {
     "group": "India | Hindi & General",
@@ -7860,8 +7884,8 @@
     "number": 24263
   },
   "Goldmines.in@SD": {
-    "group": "Movies",
-    "number": 24623
+    "group": "India | Hindi & General",
+    "number": 16767
   },
   "Goldmines.in@SD#2": {
     "group": "Movies",
@@ -12595,6 +12619,10 @@
     "group": "India | Hindi & General",
     "number": 16734
   },
+  "Nickelodeon.us@East": {
+    "group": "USA | Kids & Family",
+    "number": 12069
+  },
   "NickelodeonPlutoTV.us@SD": {
     "group": "USA | Kids & Family",
     "number": 12055
@@ -15616,8 +15644,8 @@
     "number": 16402
   },
   "SamacharPlus24x7.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16769
+    "group": "News | International",
+    "number": 2430
   },
   "SamacharPlus24x7.in@SD#2": {
     "group": "India | Hindi & General",
