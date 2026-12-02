@@ -72,8 +72,8 @@
     "number": 16752
   },
   "(no tvg-id)#7": {
-    "group": "Music",
-    "number": 30757
+    "group": "Pakistan",
+    "number": 22051
   },
   "(no tvg-id)#8": {
     "group": "Music",
@@ -1527,6 +1527,10 @@
     "group": "News | International",
     "number": 2255
   },
+  "A2CNN.al@SD": {
+    "group": "News | International",
+    "number": 2302
+  },
   "A2iMusic.sn@SD": {
     "group": "Music",
     "number": 30314
@@ -1748,8 +1752,8 @@
     "number": 5572
   },
   "ABNAndhraJyoti.in@SD": {
-    "group": "News | International",
-    "number": 2263
+    "group": "India | Hindi & General",
+    "number": 16758
   },
   "ABNAndhraJyoti.in@SD#2": {
     "group": "India | Hindi & General",
@@ -1784,8 +1788,8 @@
     "number": 16014
   },
   "ABPMajha.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16758
+    "group": "News | International",
+    "number": 2263
   },
   "ABPMajha.in@SD#2": {
     "group": "India | Hindi & General",
@@ -2055,6 +2059,10 @@
     "group": "Movies",
     "number": 24492
   },
+  "AXNBlack.us@Romania": {
+    "group": "Movies",
+    "number": 24615
+  },
   "AXNCEE.es@CzechRepublic": {
     "group": "Movies",
     "number": 24288
@@ -2066,6 +2074,10 @@
   "AXNCEE.es@Hungary#2": {
     "group": "Movies",
     "number": 24570
+  },
+  "AXNCEE.es@RomaniaHD": {
+    "group": "Movies",
+    "number": 24618
   },
   "AXNCrime.us@SD": {
     "group": "Movies",
@@ -3363,6 +3375,10 @@
     "group": "Movies",
     "number": 24215
   },
+  "Baywatch.us@US": {
+    "group": "USA | Networks & Entertainment",
+    "number": 5966
+  },
   "BeachTVFloridaAlabama.us@SD": {
     "group": "USA | Documentary & Lifestyle",
     "number": 14028
@@ -3726,6 +3742,10 @@
   "BrondbyTV.se@DK": {
     "group": "Live Sports",
     "number": 1360
+  },
+  "BuendiaTV.hn@SD": {
+    "group": "News | International",
+    "number": 2526
   },
   "BuenisimaRadioTV.co@SD": {
     "group": "Music",
@@ -4667,6 +4687,10 @@
     "group": "News | International",
     "number": 2343
   },
+  "CadenaElite.es@SD": {
+    "group": "Music",
+    "number": 30758
+  },
   "CafeFilm.ir@SD": {
     "group": "Movies",
     "number": 24523
@@ -5111,6 +5135,10 @@
     "group": "Movies",
     "number": 24237
   },
+  "Cinemax.cz@Romania": {
+    "group": "Movies",
+    "number": 24620
+  },
   "Cinemax.us@East": {
     "group": "Movies",
     "number": 24239
@@ -5122,6 +5150,10 @@
   "Cinemax2.cz@Czechia": {
     "group": "Movies",
     "number": 24238
+  },
+  "Cinemax2.cz@Romania": {
+    "group": "Movies",
+    "number": 24619
   },
   "Cinemax2CentralEurope.hu@SD": {
     "group": "Movies",
@@ -5467,6 +5499,10 @@
     "group": "Music",
     "number": 30171
   },
+  "ConcertChannel.us@SD": {
+    "group": "Music",
+    "number": 30761
+  },
   "ConcordTV.us@SD": {
     "group": "USA | Networks & Entertainment",
     "number": 5933
@@ -5494,6 +5530,10 @@
   "CoolFM989.aw@SD": {
     "group": "Music",
     "number": 30172
+  },
+  "Cops.us@SD": {
+    "group": "USA | Networks & Entertainment",
+    "number": 5967
   },
   "CorazonTV.pa@SD": {
     "group": "Music",
@@ -5958,6 +5998,10 @@
   "DealorNoDeal.us@SD": {
     "group": "USA | Networks & Entertainment",
     "number": 5492
+  },
+  "Degrassi.us@US": {
+    "group": "USA | Networks & Entertainment",
+    "number": 5968
   },
   "DeluxeDance.de@SD": {
     "group": "Music",
@@ -7183,6 +7227,10 @@
     "group": "Movies",
     "number": 24273
   },
+  "FilmCafe.hu@Romania": {
+    "group": "Movies",
+    "number": 24621
+  },
   "FilmMania.hu@SD": {
     "group": "Movies",
     "number": 24567
@@ -7808,8 +7856,8 @@
     "number": 24263
   },
   "Goldmines.in@SD": {
-    "group": "Movies",
-    "number": 24615
+    "group": "India | Hindi & General",
+    "number": 16770
   },
   "Goldmines.in@SD#2": {
     "group": "Movies",
@@ -8390,6 +8438,10 @@
   "ICNDigital.hn@SD": {
     "group": "News | International",
     "number": 2431
+  },
+  "ICONETV.bj@SD": {
+    "group": "News | International",
+    "number": 2564
   },
   "ICnet1.ca@SD": {
     "group": "Canada | General & News",
@@ -9259,6 +9311,10 @@
     "group": "USA | News & Business",
     "number": 10059
   },
+  "IronChef.us@US": {
+    "group": "USA | Networks & Entertainment",
+    "number": 5969
+  },
   "IsaacTV.pk@SD": {
     "group": "Pakistan",
     "number": 22010
@@ -9702,6 +9758,10 @@
   "KernCountyTV.us@SD": {
     "group": "USA | Networks & Entertainment",
     "number": 5504
+  },
+  "KevinHartsLOLNetwork.us@SD": {
+    "group": "USA | Networks & Entertainment",
+    "number": 5965
   },
   "KhabarFast.in@SD": {
     "group": "News | International",
@@ -11852,8 +11912,8 @@
     "number": 16686
   },
   "NENews.in@SD": {
-    "group": "News | International",
-    "number": 2302
+    "group": "India | Hindi & General",
+    "number": 16768
   },
   "NENews.in@SD#2": {
     "group": "India | Hindi & General",
@@ -15891,6 +15951,10 @@
     "group": "Movies",
     "number": 24600
   },
+  "SkyShowtime2.ro@HD": {
+    "group": "Movies",
+    "number": 24622
+  },
   "SkySportF1.it@SD": {
     "group": "Live Sports",
     "number": 1443
@@ -18183,6 +18247,10 @@
     "group": "Music",
     "number": 30395
   },
+  "VantageXmas.ee@SD": {
+    "group": "Music",
+    "number": 30760
+  },
   "VasanthTV.in@SD": {
     "group": "India | Hindi & General",
     "number": 16468
@@ -18200,8 +18268,8 @@
     "number": 5832
   },
   "VelichamTV.in@SD": {
-    "group": "News | International",
-    "number": 2564
+    "group": "India | Hindi & General",
+    "number": 16769
   },
   "VelichamTV.in@SD#2": {
     "group": "India | Hindi & General",
@@ -18235,9 +18303,17 @@
     "group": "News | International",
     "number": 2400
   },
+  "VevoCountry.us@SD": {
+    "group": "Music",
+    "number": 30759
+  },
   "VevoLatino.us@SD": {
     "group": "Music",
     "number": 30147
+  },
+  "VevoPop.us@SD": {
+    "group": "Music",
+    "number": 30757
   },
   "VevoTrueSchoolHipHop.us@SD": {
     "group": "Music",
