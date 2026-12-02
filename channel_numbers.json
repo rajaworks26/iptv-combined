@@ -1788,8 +1788,8 @@
     "number": 16014
   },
   "ABPMajha.in@SD": {
-    "group": "News | International",
-    "number": 2263
+    "group": "India | Hindi & General",
+    "number": 16768
   },
   "ABPMajha.in@SD#2": {
     "group": "India | Hindi & General",
@@ -8879,6 +8879,10 @@
     "group": "India | Hindi & General",
     "number": 16069
   },
+  "IN8000085E": {
+    "group": "Live Sports",
+    "number": 1486
+  },
   "IN800012RO": {
     "group": "India | Hindi & General",
     "number": 16673
@@ -11912,8 +11916,8 @@
     "number": 16686
   },
   "NENews.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16768
+    "group": "News | International",
+    "number": 2128
   },
   "NENews.in@SD#2": {
     "group": "India | Hindi & General",
@@ -13130,6 +13134,10 @@
   "PROTVNews.ro@SD": {
     "group": "News | International",
     "number": 2383
+  },
+  "PROTVNews.ro@SD#2": {
+    "group": "News | International",
+    "number": 2585
   },
   "PSLTV.us@SD": {
     "group": "USA | Networks & Entertainment",
@@ -15596,8 +15604,8 @@
     "number": 16402
   },
   "SamacharPlus24x7.in@SD": {
-    "group": "News | International",
-    "number": 2128
+    "group": "India | Hindi & General",
+    "number": 16769
   },
   "SamacharPlus24x7.in@SD#2": {
     "group": "India | Hindi & General",
@@ -18268,8 +18276,8 @@
     "number": 5832
   },
   "VelichamTV.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16769
+    "group": "News | International",
+    "number": 2263
   },
   "VelichamTV.in@SD#2": {
     "group": "India | Hindi & General",
