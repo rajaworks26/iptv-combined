@@ -911,6 +911,10 @@
     "group": "Canada | General & News",
     "number": 3034
   },
+  "647f8d22a2fc3fadb4721685-674f6a6cf44561420465f9f3": {
+    "group": "Canada | General & News",
+    "number": 3420
+  },
   "647f8d22a2fc3fadb4721685-67858517d3749c9bdd4d2ecf": {
     "group": "Canada | General & News",
     "number": 3400
@@ -1752,8 +1756,8 @@
     "number": 5572
   },
   "ABNAndhraJyoti.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16758
+    "group": "News | International",
+    "number": 2592
   },
   "ABNAndhraJyoti.in@SD#2": {
     "group": "India | Hindi & General",
@@ -1788,8 +1792,8 @@
     "number": 16014
   },
   "ABPMajha.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16768
+    "group": "News | International",
+    "number": 2586
   },
   "ABPMajha.in@SD#2": {
     "group": "India | Hindi & General",
@@ -7856,8 +7860,8 @@
     "number": 24263
   },
   "Goldmines.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16770
+    "group": "Movies",
+    "number": 24623
   },
   "Goldmines.in@SD#2": {
     "group": "Movies",
@@ -8474,6 +8478,10 @@
   "IN1600006GA": {
     "group": "India | Punjabi & Regional",
     "number": 18056
+  },
+  "IN1600008DN": {
+    "group": "India | Hindi & General",
+    "number": 16758
   },
   "IN1600009NL": {
     "group": "India | Hindi & General",
@@ -11146,6 +11154,10 @@
   "MaxcineKids.us@HD": {
     "group": "Movies",
     "number": 24536
+  },
+  "MayaTV.hn@SD": {
+    "group": "News | International",
+    "number": 2593
   },
   "MazhavilManorama.in@HD": {
     "group": "India | Hindi & General",
