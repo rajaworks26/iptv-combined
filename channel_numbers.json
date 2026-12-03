@@ -1679,6 +1679,10 @@
     "group": "USA | News & Business",
     "number": 10084
   },
+  "ABCNewsLive2.us@SD": {
+    "group": "USA | News & Business",
+    "number": 10098
+  },
   "ABCNewsLive3.us@SD": {
     "group": "USA | News & Business",
     "number": 10090
@@ -1982,6 +1986,10 @@
   "ARTFLIXMovieClassics.us@SD": {
     "group": "Movies",
     "number": 24043
+  },
+  "ARTNTV.us@SD": {
+    "group": "USA | Networks & Entertainment",
+    "number": 5971
   },
   "AS3SportTV.ve@SD": {
     "group": "Live Sports",
@@ -2326,6 +2334,10 @@
   "AghaniAghaniTV.lb@SD": {
     "group": "Music",
     "number": 30071
+  },
+  "AirConnectTV.fr@SD": {
+    "group": "Music",
+    "number": 30768
   },
   "AkaalChannel.uk@SD": {
     "group": "India | Hindi & General",
@@ -3508,8 +3520,8 @@
     "number": 16641
   },
   "Bharat24.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16752
+    "group": "News | International",
+    "number": 2581
   },
   "Bharat24.in@SD#2": {
     "group": "India | Hindi & General",
@@ -4130,6 +4142,10 @@
   "CABD12000247O": {
     "group": "Canada | General & News",
     "number": 3136
+  },
+  "CABD1200025IX": {
+    "group": "Music",
+    "number": 30767
   },
   "CABD1200026VA": {
     "group": "Music",
@@ -5920,8 +5936,8 @@
     "number": 2348
   },
   "DailyPostTV.in@SD": {
-    "group": "News | International",
-    "number": 2581
+    "group": "India | Hindi & General",
+    "number": 16752
   },
   "DailyPostTV.in@SD#2": {
     "group": "India | Hindi & General",
@@ -7884,8 +7900,8 @@
     "number": 24263
   },
   "Goldmines.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16767
+    "group": "Movies",
+    "number": 24623
   },
   "Goldmines.in@SD#2": {
     "group": "Movies",
@@ -8462,6 +8478,10 @@
   "IBC24.in@SD#2": {
     "group": "India | Hindi & General",
     "number": 16030
+  },
+  "IBMSoulTV.gn@SD": {
+    "group": "Movies",
+    "number": 24624
   },
   "ICNDigital.hn@SD": {
     "group": "News | International",
@@ -11518,6 +11538,18 @@
   "MoonTV.in@SD#2": {
     "group": "India | Hindi & General",
     "number": 16512
+  },
+  "MoozDance.ro@HD": {
+    "group": "Music",
+    "number": 30769
+  },
+  "MoozHits.ro@SD": {
+    "group": "Music",
+    "number": 30770
+  },
+  "MoozRo.ro@SD": {
+    "group": "Music",
+    "number": 30771
   },
   "MorePlutoTVComedy.us@CA": {
     "group": "Canada | General & News",
