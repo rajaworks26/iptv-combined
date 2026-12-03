@@ -44,8 +44,8 @@
     "number": 30713
   },
   "(no tvg-id)#2": {
-    "group": "News | International",
-    "number": 2581
+    "group": "Canada | General & News",
+    "number": 3389
   },
   "(no tvg-id)#20": {
     "group": "Music",
@@ -56,24 +56,24 @@
     "number": 30727
   },
   "(no tvg-id)#3": {
-    "group": "Canada | General & News",
-    "number": 3389
-  },
-  "(no tvg-id)#4": {
     "group": "Canada | Sports & Regional",
     "number": 4001
+  },
+  "(no tvg-id)#4": {
+    "group": "India | Hindi & General",
+    "number": 16770
   },
   "(no tvg-id)#5": {
     "group": "India | Hindi & General",
     "number": 16373
   },
   "(no tvg-id)#6": {
-    "group": "India | Hindi & General",
-    "number": 16768
+    "group": "Music",
+    "number": 30773
   },
   "(no tvg-id)#7": {
-    "group": "Pakistan",
-    "number": 22051
+    "group": "Music",
+    "number": 30774
   },
   "(no tvg-id)#8": {
     "group": "Music",
@@ -1764,8 +1764,8 @@
     "number": 5572
   },
   "ABNAndhraJyoti.in@SD": {
-    "group": "News | International",
-    "number": 2592
+    "group": "India | Hindi & General",
+    "number": 16769
   },
   "ABNAndhraJyoti.in@SD#2": {
     "group": "India | Hindi & General",
@@ -6695,6 +6695,10 @@
     "group": "News | International",
     "number": 2163
   },
+  "EuronewsAlbania.al@SD": {
+    "group": "News | International",
+    "number": 2581
+  },
   "EuronewsBulgaria.bg@SD": {
     "group": "News | International",
     "number": 2450
@@ -8480,8 +8484,8 @@
     "number": 30335
   },
   "IBC24.in@SD": {
-    "group": "News | International",
-    "number": 2589
+    "group": "India | Hindi & General",
+    "number": 16768
   },
   "IBC24.in@SD#2": {
     "group": "India | Hindi & General",
