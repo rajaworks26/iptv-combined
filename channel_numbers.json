@@ -44,8 +44,8 @@
     "number": 30713
   },
   "(no tvg-id)#2": {
-    "group": "Canada | General & News",
-    "number": 3389
+    "group": "News | International",
+    "number": 2581
   },
   "(no tvg-id)#20": {
     "group": "Music",
@@ -56,24 +56,24 @@
     "number": 30727
   },
   "(no tvg-id)#3": {
-    "group": "Canada | Sports & Regional",
-    "number": 4001
+    "group": "Canada | General & News",
+    "number": 3389
   },
   "(no tvg-id)#4": {
-    "group": "India | Hindi & General",
-    "number": 16768
+    "group": "Canada | Sports & Regional",
+    "number": 4001
   },
   "(no tvg-id)#5": {
     "group": "India | Hindi & General",
     "number": 16373
   },
   "(no tvg-id)#6": {
-    "group": "Pakistan",
-    "number": 22051
+    "group": "India | Hindi & General",
+    "number": 16768
   },
   "(no tvg-id)#7": {
-    "group": "Music",
-    "number": 30762
+    "group": "Pakistan",
+    "number": 22051
   },
   "(no tvg-id)#8": {
     "group": "Music",
@@ -3351,6 +3351,10 @@
     "group": "News | International",
     "number": 2508
   },
+  "BalcanMusicTV.ro@HD": {
+    "group": "Music",
+    "number": 30772
+  },
   "BalleBalle.in@SD": {
     "group": "Music",
     "number": 30000
@@ -3520,8 +3524,8 @@
     "number": 16641
   },
   "Bharat24.in@SD": {
-    "group": "News | International",
-    "number": 2581
+    "group": "India | Hindi & General",
+    "number": 16752
   },
   "Bharat24.in@SD#2": {
     "group": "India | Hindi & General",
@@ -5936,8 +5940,8 @@
     "number": 2348
   },
   "DailyPostTV.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16752
+    "group": "News | International",
+    "number": 2594
   },
   "DailyPostTV.in@SD#2": {
     "group": "India | Hindi & General",
@@ -7279,6 +7283,10 @@
     "group": "Movies",
     "number": 24567
   },
+  "FilmNow.ro@SD": {
+    "group": "Movies",
+    "number": 24623
+  },
   "FilmPlus.cz@SD": {
     "group": "Movies",
     "number": 24278
@@ -7900,8 +7908,8 @@
     "number": 24263
   },
   "Goldmines.in@SD": {
-    "group": "Movies",
-    "number": 24623
+    "group": "India | Hindi & General",
+    "number": 16767
   },
   "Goldmines.in@SD#2": {
     "group": "Movies",
@@ -10790,6 +10798,10 @@
   "MTVReality.se@SE": {
     "group": "Music",
     "number": 30493
+  },
+  "MTVReality.us@BR": {
+    "group": "Music",
+    "number": 30762
   },
   "MTVReality.us@CA": {
     "group": "Music",
