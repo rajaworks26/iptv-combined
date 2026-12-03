@@ -1484,8 +1484,8 @@
     "number": 16696
   },
   "9XJalwa.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16545
+    "group": "Music",
+    "number": 30775
   },
   "9XJalwa.in@SD#2": {
     "group": "Music",
@@ -1906,6 +1906,10 @@
   "ALWifakNewsTV.lb@SD": {
     "group": "News | International",
     "number": 2337
+  },
+  "AMC.us@EastHD": {
+    "group": "USA | Networks & Entertainment",
+    "number": 5972
   },
   "AMCEurope.uk@Bulgary": {
     "group": "Movies",
@@ -8484,8 +8488,8 @@
     "number": 30335
   },
   "IBC24.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16768
+    "group": "News | International",
+    "number": 2589
   },
   "IBC24.in@SD#2": {
     "group": "India | Hindi & General",
@@ -9066,6 +9070,10 @@
   "INBD2500013ID": {
     "group": "India | Punjabi & Regional",
     "number": 18058
+  },
+  "INBD25000148M": {
+    "group": "India | South (Tamil & Telugu)",
+    "number": 20031
   },
   "INBD2500015H5": {
     "group": "India | Hindi & General",
@@ -18658,6 +18666,10 @@
   "WarnerChannel.us@Colombia": {
     "group": "Movies",
     "number": 24435
+  },
+  "WarnerChannel.us@Mexico": {
+    "group": "Movies",
+    "number": 24625
   },
   "WarnerChannel.us@Panregional": {
     "group": "Movies",
