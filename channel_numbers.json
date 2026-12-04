@@ -68,8 +68,8 @@
     "number": 16373
   },
   "(no tvg-id)#6": {
-    "group": "Pakistan",
-    "number": 22051
+    "group": "Music",
+    "number": 30777
   },
   "(no tvg-id)#7": {
     "group": "Music",
@@ -1199,6 +1199,10 @@
     "group": "Canada | General & News",
     "number": 3345
   },
+  "6a4eb535269be3853419f4c7": {
+    "group": "Live Sports",
+    "number": 1492
+  },
   "6a56adb02f9e0117d78f5b44": {
     "group": "Canada | General & News",
     "number": 3180
@@ -1484,8 +1488,8 @@
     "number": 16696
   },
   "9XJalwa.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16545
+    "group": "Music",
+    "number": 30776
   },
   "9XJalwa.in@SD#2": {
     "group": "Music",
@@ -6719,6 +6723,10 @@
     "group": "News | International",
     "number": 2450
   },
+  "EuronewsEnglish.fr@HD": {
+    "group": "News | International",
+    "number": 2596
+  },
   "EuronewsEnglish.fr@SD": {
     "group": "News | International",
     "number": 2350
@@ -7708,8 +7716,8 @@
     "number": 24015
   },
   "GSTV.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16752
+    "group": "News | International",
+    "number": 2597
   },
   "GSTV.in@SD#2": {
     "group": "India | Hindi & General",
@@ -8518,6 +8526,14 @@
   "IBC24.in@SD#2": {
     "group": "India | Hindi & General",
     "number": 16030
+  },
+  "IBCBakthi.uk@SD": {
+    "group": "India | Hindi & General",
+    "number": 16187
+  },
+  "IBCTamil.uk@SD": {
+    "group": "India | South (Tamil & Telugu)",
+    "number": 20032
   },
   "IBMSoulTV.gn@SD": {
     "group": "Movies",
@@ -15688,8 +15704,8 @@
     "number": 16332
   },
   "SadhnaPlusNews.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16187
+    "group": "News | International",
+    "number": 2595
   },
   "SadhnaTV.in@SD": {
     "group": "India | Hindi & General",
@@ -16054,6 +16070,10 @@
   "SkyNews.ie@SD": {
     "group": "News | International",
     "number": 2391
+  },
+  "SkyNewsArabia.ae": {
+    "group": "News | International",
+    "number": 2594
   },
   "SkyNewsArabia.ae@HD": {
     "group": "News | International",
