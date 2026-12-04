@@ -68,8 +68,8 @@
     "number": 16373
   },
   "(no tvg-id)#6": {
-    "group": "Music",
-    "number": 30773
+    "group": "Pakistan",
+    "number": 22051
   },
   "(no tvg-id)#7": {
     "group": "Music",
@@ -1484,8 +1484,8 @@
     "number": 16696
   },
   "9XJalwa.in@SD": {
-    "group": "Music",
-    "number": 30775
+    "group": "India | Hindi & General",
+    "number": 16545
   },
   "9XJalwa.in@SD#2": {
     "group": "Music",
@@ -2127,6 +2127,10 @@
     "group": "USA | Networks & Entertainment",
     "number": 5868
   },
+  "AXNWhite.us@SD": {
+    "group": "USA | Networks & Entertainment",
+    "number": 5973
+  },
   "AXSTV.us@SD": {
     "group": "Music",
     "number": 30698
@@ -2506,6 +2510,10 @@
   "AlertTV.gr@SD": {
     "group": "News | International",
     "number": 2416
+  },
+  "AlfaDramas.gr@SD": {
+    "group": "Movies",
+    "number": 24626
   },
   "AlghadeerTV.iq@SD": {
     "group": "News | International",
@@ -3528,8 +3536,8 @@
     "number": 16641
   },
   "Bharat24.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16752
+    "group": "News | International",
+    "number": 2501
   },
   "Bharat24.in@SD#2": {
     "group": "India | Hindi & General",
@@ -3790,6 +3798,10 @@
   "BusinessRockstars.us@SD": {
     "group": "USA | Networks & Entertainment",
     "number": 5478
+  },
+  "BusuiocTV.md@SD": {
+    "group": "Music",
+    "number": 30773
   },
   "Buzzr.us@SD": {
     "group": "USA | Networks & Entertainment",
@@ -5944,8 +5956,8 @@
     "number": 2348
   },
   "DailyPostTV.in@SD": {
-    "group": "News | International",
-    "number": 2594
+    "group": "India | Hindi & General",
+    "number": 16768
   },
   "DailyPostTV.in@SD#2": {
     "group": "India | Hindi & General",
@@ -7095,6 +7107,18 @@
     "group": "Live Sports",
     "number": 1209
   },
+  "FOXCentral.mx@ElSalvador": {
+    "group": "Live Sports",
+    "number": 1491
+  },
+  "FOXCentral.mx@Guatemala": {
+    "group": "Live Sports",
+    "number": 1488
+  },
+  "FOXCentral.mx@Nicaragua": {
+    "group": "Live Sports",
+    "number": 1489
+  },
   "FOXLiveNow.us": {
     "group": "USA | Networks & Entertainment",
     "number": 5338
@@ -7684,8 +7708,8 @@
     "number": 24015
   },
   "GSTV.in@SD": {
-    "group": "News | International",
-    "number": 2501
+    "group": "India | Hindi & General",
+    "number": 16752
   },
   "GSTV.in@SD#2": {
     "group": "India | Hindi & General",
@@ -9899,6 +9923,10 @@
     "group": "Movies",
     "number": 24442
   },
+  "Kinoman.ru@SD": {
+    "group": "Movies",
+    "number": 24627
+  },
   "Kinomix.ru@HD": {
     "group": "Movies",
     "number": 24588
@@ -11663,6 +11691,10 @@
     "group": "Movies",
     "number": 24281
   },
+  "MpiraTV.mw@SD": {
+    "group": "Live Sports",
+    "number": 1490
+  },
   "MrBeanAnimated.uk@English": {
     "group": "Canada | General & News",
     "number": 3020
@@ -12330,6 +12362,10 @@
   "News12PlusConnecticut.us@HD": {
     "group": "USA | News & Business",
     "number": 10086
+  },
+  "News12PlusHudsonValley.us@HD": {
+    "group": "USA | News & Business",
+    "number": 10099
   },
   "News12PlusLongIsland.us@HD": {
     "group": "USA | News & Business",
@@ -14555,6 +14591,10 @@
     "group": "Canada | General & News",
     "number": 3112
   },
+  "PronewsTV.gr@SD": {
+    "group": "News | International",
+    "number": 2592
+  },
   "PrudentMedia.in@SD": {
     "group": "India | Hindi & General",
     "number": 16544
@@ -15206,6 +15246,10 @@
   "RealMadridTVEnglish.es@SD": {
     "group": "Live Sports",
     "number": 1329
+  },
+  "RealMusicTV.gr@SD": {
+    "group": "Music",
+    "number": 30775
   },
   "RealNewsKerala.in@SD": {
     "group": "India | Hindi & General",
@@ -19274,6 +19318,10 @@
   "d53b1fb8c41f574387cde82d084515ea": {
     "group": "News | International",
     "number": 2222
+  },
+  "d774d6a3-906e-42b4-b21a-9090b533a1b1": {
+    "group": "Live Sports",
+    "number": 1487
   },
   "dafd06b712a35fbe9935d4c04c2e8b53": {
     "group": "News | International",
