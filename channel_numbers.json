@@ -68,8 +68,8 @@
     "number": 16373
   },
   "(no tvg-id)#6": {
-    "group": "Music",
-    "number": 30777
+    "group": "Pakistan",
+    "number": 22051
   },
   "(no tvg-id)#7": {
     "group": "Music",
@@ -5960,8 +5960,8 @@
     "number": 2348
   },
   "DailyPostTV.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16768
+    "group": "News | International",
+    "number": 2598
   },
   "DailyPostTV.in@SD#2": {
     "group": "India | Hindi & General",
@@ -18062,6 +18062,10 @@
   "TraVinhTV.vn@SD": {
     "group": "Music",
     "number": 30391
+  },
+  "TraceBrazuca.fr@HD": {
+    "group": "Music",
+    "number": 30777
   },
   "TraceBrazuca.fr@SD": {
     "group": "Music",
