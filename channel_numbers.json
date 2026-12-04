@@ -1488,8 +1488,8 @@
     "number": 16696
   },
   "9XJalwa.in@SD": {
-    "group": "Music",
-    "number": 30776
+    "group": "India | Hindi & General",
+    "number": 16545
   },
   "9XJalwa.in@SD#2": {
     "group": "Music",
@@ -5960,8 +5960,8 @@
     "number": 2348
   },
   "DailyPostTV.in@SD": {
-    "group": "News | International",
-    "number": 2598
+    "group": "India | Hindi & General",
+    "number": 16768
   },
   "DailyPostTV.in@SD#2": {
     "group": "India | Hindi & General",
@@ -9019,6 +9019,10 @@
     "group": "India | Hindi & General",
     "number": 16032
   },
+  "INBA4900005PV": {
+    "group": "India | Hindi & General",
+    "number": 16752
+  },
   "INBA4900007JX": {
     "group": "India | Hindi & General",
     "number": 16033
@@ -11235,13 +11239,25 @@
     "group": "Live Sports",
     "number": 1299
   },
+  "MaxSport1.bg@SD#2": {
+    "group": "Live Sports",
+    "number": 1495
+  },
   "MaxSport2.bg@SD": {
     "group": "Live Sports",
     "number": 1297
   },
+  "MaxSport2.bg@SD#2": {
+    "group": "Live Sports",
+    "number": 1493
+  },
   "MaxSport3.bg@SD": {
     "group": "Live Sports",
     "number": 1298
+  },
+  "MaxSport3.bg@SD#2": {
+    "group": "Live Sports",
+    "number": 1494
   },
   "MaxSport4.bg@SD": {
     "group": "Live Sports",
@@ -13082,6 +13098,10 @@
   "OplotTV.ru@Khartsyzsk": {
     "group": "News | International",
     "number": 2379
+  },
+  "OplotTV.ru@SD": {
+    "group": "News | International",
+    "number": 2598
   },
   "OraNews.al@SD": {
     "group": "News | International",
@@ -18518,6 +18538,18 @@
   "ViasatKino.ua@Romania": {
     "group": "Movies",
     "number": 24275
+  },
+  "ViasatKino.ua@SD": {
+    "group": "Movies",
+    "number": 24628
+  },
+  "ViasatKinoAction.ua@SD": {
+    "group": "Movies",
+    "number": 24629
+  },
+  "ViasatKinoWorld.ua@SD": {
+    "group": "Movies",
+    "number": 24630
   },
   "VidaMejorTV.us@SD": {
     "group": "USA | Networks & Entertainment",
