@@ -44,8 +44,8 @@
     "number": 30713
   },
   "(no tvg-id)#2": {
-    "group": "Canada | General & News",
-    "number": 3389
+    "group": "News | International",
+    "number": 2586
   },
   "(no tvg-id)#20": {
     "group": "Music",
@@ -56,24 +56,24 @@
     "number": 30727
   },
   "(no tvg-id)#3": {
-    "group": "Canada | Sports & Regional",
-    "number": 4001
+    "group": "Canada | General & News",
+    "number": 3389
   },
   "(no tvg-id)#4": {
-    "group": "India | Hindi & General",
-    "number": 16770
+    "group": "Canada | Sports & Regional",
+    "number": 4001
   },
   "(no tvg-id)#5": {
     "group": "India | Hindi & General",
     "number": 16373
   },
   "(no tvg-id)#6": {
-    "group": "Pakistan",
-    "number": 22051
+    "group": "India | Hindi & General",
+    "number": 16770
   },
   "(no tvg-id)#7": {
-    "group": "Music",
-    "number": 30774
+    "group": "Pakistan",
+    "number": 22051
   },
   "(no tvg-id)#8": {
     "group": "Music",
@@ -1399,6 +1399,10 @@
     "group": "News | International",
     "number": 2223
   },
+  "7RadioVisione.it@HD": {
+    "group": "Music",
+    "number": 30774
+  },
   "7SMusic.in@SD": {
     "group": "Music",
     "number": 30584
@@ -1804,8 +1808,8 @@
     "number": 16014
   },
   "ABPMajha.in@SD": {
-    "group": "News | International",
-    "number": 2586
+    "group": "India | Hindi & General",
+    "number": 16768
   },
   "ABPMajha.in@SD#2": {
     "group": "India | Hindi & General",
@@ -14602,6 +14606,10 @@
   "PrimaNews.ro@SD": {
     "group": "News | International",
     "number": 2382
+  },
+  "PrimaPPV3.ro@SD": {
+    "group": "Live Sports",
+    "number": 1501
   },
   "PrimaSport1.ro@SD": {
     "group": "Live Sports",
