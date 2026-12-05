@@ -44,8 +44,8 @@
     "number": 30713
   },
   "(no tvg-id)#2": {
-    "group": "News | International",
-    "number": 2586
+    "group": "Canada | General & News",
+    "number": 3389
   },
   "(no tvg-id)#20": {
     "group": "Music",
@@ -56,24 +56,24 @@
     "number": 30727
   },
   "(no tvg-id)#3": {
-    "group": "Canada | General & News",
-    "number": 3389
-  },
-  "(no tvg-id)#4": {
     "group": "Canada | Sports & Regional",
     "number": 4001
+  },
+  "(no tvg-id)#4": {
+    "group": "India | Hindi & General",
+    "number": 16768
   },
   "(no tvg-id)#5": {
     "group": "India | Hindi & General",
     "number": 16373
   },
   "(no tvg-id)#6": {
-    "group": "India | Hindi & General",
-    "number": 16770
+    "group": "Music",
+    "number": 30779
   },
   "(no tvg-id)#7": {
-    "group": "Pakistan",
-    "number": 22051
+    "group": "Music",
+    "number": 30780
   },
   "(no tvg-id)#8": {
     "group": "Music",
@@ -1087,6 +1087,10 @@
     "group": "Live Sports",
     "number": 1247
   },
+  "66fe4f71b2ffb100080baae3": {
+    "group": "Movies",
+    "number": 24632
+  },
   "6703a96763292d000836b4fa": {
     "group": "Canada | General & News",
     "number": 3245
@@ -1808,8 +1812,8 @@
     "number": 16014
   },
   "ABPMajha.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16768
+    "group": "News | International",
+    "number": 2586
   },
   "ABPMajha.in@SD#2": {
     "group": "India | Hindi & General",
@@ -5980,8 +5984,8 @@
     "number": 2348
   },
   "DailyPostTV.in@SD": {
-    "group": "News | International",
-    "number": 2600
+    "group": "India | Hindi & General",
+    "number": 16770
   },
   "DailyPostTV.in@SD#2": {
     "group": "India | Hindi & General",
@@ -7976,8 +7980,8 @@
     "number": 24263
   },
   "Goldmines.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16767
+    "group": "Movies",
+    "number": 24631
   },
   "Goldmines.in@SD#2": {
     "group": "Movies",
@@ -8212,8 +8216,8 @@
     "number": 30742
   },
   "HNN24x7.in@SD": {
-    "group": "News | International",
-    "number": 2175
+    "group": "India | Hindi & General",
+    "number": 16289
   },
   "HNN24x7.in@SD#2": {
     "group": "India | Hindi & General",
@@ -9512,8 +9516,12 @@
     "number": 5503
   },
   "JK24x7News.in@SD": {
+    "group": "News | International",
+    "number": 2175
+  },
+  "JK24x7News.in@SD#2": {
     "group": "India | Hindi & General",
-    "number": 16289
+    "number": 16767
   },
   "JMusicTV.np@SD": {
     "group": "Music",
