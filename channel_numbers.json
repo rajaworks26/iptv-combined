@@ -44,8 +44,8 @@
     "number": 30713
   },
   "(no tvg-id)#2": {
-    "group": "Canada | General & News",
-    "number": 3389
+    "group": "News | International",
+    "number": 2600
   },
   "(no tvg-id)#20": {
     "group": "Music",
@@ -56,24 +56,24 @@
     "number": 30727
   },
   "(no tvg-id)#3": {
-    "group": "Canada | Sports & Regional",
-    "number": 4001
+    "group": "Canada | General & News",
+    "number": 3389
   },
   "(no tvg-id)#4": {
-    "group": "India | Hindi & General",
-    "number": 16768
+    "group": "Canada | Sports & Regional",
+    "number": 4001
   },
   "(no tvg-id)#5": {
     "group": "India | Hindi & General",
     "number": 16373
   },
   "(no tvg-id)#6": {
-    "group": "Music",
-    "number": 30779
+    "group": "India | Hindi & General",
+    "number": 16768
   },
   "(no tvg-id)#7": {
-    "group": "Music",
-    "number": 30780
+    "group": "Pakistan",
+    "number": 22051
   },
   "(no tvg-id)#8": {
     "group": "Music",
@@ -1022,6 +1022,10 @@
   "6540fe6fbfbaec0008a583ae": {
     "group": "Canada | General & News",
     "number": 3251
+  },
+  "6540fee72cf13100085d5a18": {
+    "group": "Canada | General & News",
+    "number": 3422
   },
   "6540ff2d770cf1000866b90a": {
     "group": "Canada | General & News",
@@ -7748,8 +7752,8 @@
     "number": 24015
   },
   "GSTV.in@SD": {
-    "group": "News | International",
-    "number": 2597
+    "group": "India | Hindi & General",
+    "number": 16771
   },
   "GSTV.in@SD#2": {
     "group": "India | Hindi & General",
@@ -7980,8 +7984,8 @@
     "number": 24263
   },
   "Goldmines.in@SD": {
-    "group": "Movies",
-    "number": 24631
+    "group": "India | Hindi & General",
+    "number": 16289
   },
   "Goldmines.in@SD#2": {
     "group": "Movies",
@@ -8216,8 +8220,8 @@
     "number": 30742
   },
   "HNN24x7.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16289
+    "group": "News | International",
+    "number": 2597
   },
   "HNN24x7.in@SD#2": {
     "group": "India | Hindi & General",
@@ -17871,6 +17875,10 @@
     "group": "USA | Networks & Entertainment",
     "number": 5658
   },
+  "TheNewsForum.ca@HD": {
+    "group": "News | International",
+    "number": 2602
+  },
   "TheNowNetwork.us@SD": {
     "group": "USA | Networks & Entertainment",
     "number": 5660
@@ -18450,6 +18458,10 @@
   "VOXMusicTV.pl@SD": {
     "group": "Music",
     "number": 30576
+  },
+  "VRLive.in@SD": {
+    "group": "News | International",
+    "number": 2601
   },
   "VSiN.us@SD": {
     "group": "USA | Networks & Entertainment",
