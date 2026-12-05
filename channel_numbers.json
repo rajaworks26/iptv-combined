@@ -1987,6 +1987,10 @@
     "group": "India | Hindi & General",
     "number": 16365
   },
+  "APara.tr@SD": {
+    "group": "News | International",
+    "number": 2599
+  },
   "ARB24.az@SD": {
     "group": "News | International",
     "number": 2225
@@ -2287,9 +2291,17 @@
     "group": "Music",
     "number": 30402
   },
+  "AdultSwim.us@East": {
+    "group": "USA | Networks & Entertainment",
+    "number": 5975
+  },
   "AdultSwim.us@West": {
     "group": "USA | Networks & Entertainment",
     "number": 5576
+  },
+  "AdultSwimAquaTeenHungerForce.us@SD": {
+    "group": "USA | Networks & Entertainment",
+    "number": 5974
   },
   "AdvocateBroadcastingNetwork.ng@SD": {
     "group": "News | International",
@@ -5931,6 +5943,10 @@
     "group": "Music",
     "number": 30418
   },
+  "DSportsUruguayPremium.uy@SD": {
+    "group": "Live Sports",
+    "number": 1498
+  },
   "DUST.us@SD": {
     "group": "Movies",
     "number": 24010
@@ -5960,8 +5976,8 @@
     "number": 2348
   },
   "DailyPostTV.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16768
+    "group": "News | International",
+    "number": 2600
   },
   "DailyPostTV.in@SD#2": {
     "group": "India | Hindi & General",
@@ -6603,6 +6619,10 @@
     "group": "Music",
     "number": 30324
   },
+  "EntelGolPlus.bo@SD": {
+    "group": "Live Sports",
+    "number": 1499
+  },
   "Enterr10Bangla.in@SD": {
     "group": "India | Hindi & General",
     "number": 16270
@@ -7126,6 +7146,10 @@
   "FOXCentral.mx@Nicaragua": {
     "group": "Live Sports",
     "number": 1489
+  },
+  "FOXCentral.mx@Pamana": {
+    "group": "Live Sports",
+    "number": 1500
   },
   "FOXLiveNow.us": {
     "group": "USA | Networks & Entertainment",
@@ -10027,6 +10051,10 @@
     "group": "Live Sports",
     "number": 1020
   },
+  "KpopTVPlay.br@SD": {
+    "group": "Music",
+    "number": 30778
+  },
   "KrikTV.ru@SD": {
     "group": "News | International",
     "number": 2179
@@ -10174,6 +10202,10 @@
   "LaMoradaRadioTV.co@SD": {
     "group": "Music",
     "number": 30279
+  },
+  "LaPuraCremaTelevision.ve@SD": {
+    "group": "Music",
+    "number": 30776
   },
   "LaTop1029.hn@SD": {
     "group": "Music",
@@ -15187,6 +15219,10 @@
     "group": "India | Hindi & General",
     "number": 16326
   },
+  "RaheNejatTV.us@SD": {
+    "group": "USA | Networks & Entertainment",
+    "number": 5976
+  },
   "RaiMovie.it@HD": {
     "group": "Movies",
     "number": 24113
@@ -15646,6 +15682,10 @@
   "SONGTVRussia.ru@SD": {
     "group": "Music",
     "number": 30667
+  },
+  "SOSKanalPlus.rs@SD": {
+    "group": "Live Sports",
+    "number": 1497
   },
   "SOYPlanchaTV.cr@SD": {
     "group": "Music",
@@ -16434,6 +16474,10 @@
   "SportsGrid.us@SD": {
     "group": "Live Sports",
     "number": 1040
+  },
+  "SportsTelevision.kp@HD": {
+    "group": "Live Sports",
+    "number": 1496
   },
   "SqalaTV.pe@SD": {
     "group": "Live Sports",
