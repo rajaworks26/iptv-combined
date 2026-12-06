@@ -44,8 +44,8 @@
     "number": 30713
   },
   "(no tvg-id)#2": {
-    "group": "News | International",
-    "number": 2600
+    "group": "Canada | General & News",
+    "number": 3389
   },
   "(no tvg-id)#20": {
     "group": "Music",
@@ -56,24 +56,24 @@
     "number": 30727
   },
   "(no tvg-id)#3": {
-    "group": "Canada | General & News",
-    "number": 3389
-  },
-  "(no tvg-id)#4": {
     "group": "Canada | Sports & Regional",
     "number": 4001
+  },
+  "(no tvg-id)#4": {
+    "group": "India | Hindi & General",
+    "number": 16768
   },
   "(no tvg-id)#5": {
     "group": "India | Hindi & General",
     "number": 16373
   },
   "(no tvg-id)#6": {
-    "group": "India | Hindi & General",
-    "number": 16768
-  },
-  "(no tvg-id)#7": {
     "group": "Pakistan",
     "number": 22051
+  },
+  "(no tvg-id)#7": {
+    "group": "Music",
+    "number": 30779
   },
   "(no tvg-id)#8": {
     "group": "Music",
@@ -2315,6 +2315,62 @@
     "group": "USA | Networks & Entertainment",
     "number": 5974
   },
+  "AdultSwimBlackJesus.us@SD": {
+    "group": "USA | Networks & Entertainment",
+    "number": 5977
+  },
+  "AdultSwimChannel5.us@SD": {
+    "group": "USA | Networks & Entertainment",
+    "number": 5978
+  },
+  "AdultSwimDreamCorpLLC.us@SD": {
+    "group": "USA | Networks & Entertainment",
+    "number": 5979
+  },
+  "AdultSwimInfomercials.us@SD": {
+    "group": "USA | Networks & Entertainment",
+    "number": 5980
+  },
+  "AdultSwimLastStreamOnTheLeft.us@SD": {
+    "group": "USA | Networks & Entertainment",
+    "number": 5981
+  },
+  "AdultSwimMetalocalypse.us@SD": {
+    "group": "USA | Networks & Entertainment",
+    "number": 5982
+  },
+  "AdultSwimOffTheAir.us@SD": {
+    "group": "USA | Networks & Entertainment",
+    "number": 5983
+  },
+  "AdultSwimPrimal.us@SD": {
+    "group": "USA | Networks & Entertainment",
+    "number": 5984
+  },
+  "AdultSwimRickandMorty.us@SD": {
+    "group": "USA | Networks & Entertainment",
+    "number": 5985
+  },
+  "AdultSwimRobotChicken.us@SD": {
+    "group": "USA | Networks & Entertainment",
+    "number": 5986
+  },
+  "AdultSwimSamuraiJack.us@SD": {
+    "group": "USA | Networks & Entertainment",
+    "number": 5987
+  },
+  "AdultSwimTheEricAndreShow.us@SD": {
+    "group": "USA | Networks & Entertainment",
+    "number": 5988
+  },
+  "AdultSwimTheVentureBros.us@SD": {
+    "group": "USA | Networks & Entertainment",
+    "number": 5989
+  },
+  "AdultSwimYourPrettyFaceIsGoingToHell.us@SD": {
+    "group": "USA | Networks & Entertainment",
+    "number": 5990
+  },
   "AdvocateBroadcastingNetwork.ng@SD": {
     "group": "News | International",
     "number": 2264
@@ -2618,6 +2674,10 @@
   "AlmahriahTV.tr@SD": {
     "group": "News | International",
     "number": 2336
+  },
+  "Almeria24hTV.es@SD": {
+    "group": "News | International",
+    "number": 2603
   },
   "AlrightTV.in@SD": {
     "group": "India | Hindi & General",
@@ -4727,6 +4787,10 @@
     "group": "Live Sports",
     "number": 1256
   },
+  "CTV.in@SD": {
+    "group": "Music",
+    "number": 30780
+  },
   "CTV.us@SD": {
     "group": "USA | Networks & Entertainment",
     "number": 5709
@@ -4938,6 +5002,10 @@
   "CartoonNetwork.us@East": {
     "group": "USA | Kids & Family",
     "number": 12039
+  },
+  "CartoonNetwork.us@HDEast": {
+    "group": "USA | Kids & Family",
+    "number": 12070
   },
   "CartoonNetwork.us@West": {
     "group": "USA | Kids & Family",
@@ -5959,6 +6027,10 @@
     "group": "Live Sports",
     "number": 1498
   },
+  "DTPlay.bo@SD": {
+    "group": "Live Sports",
+    "number": 1503
+  },
   "DUST.us@SD": {
     "group": "Movies",
     "number": 24010
@@ -5988,8 +6060,8 @@
     "number": 2348
   },
   "DailyPostTV.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16770
+    "group": "News | International",
+    "number": 2606
   },
   "DailyPostTV.in@SD#2": {
     "group": "India | Hindi & General",
@@ -6630,6 +6702,10 @@
   "EnerGeekRadio.cl@SD": {
     "group": "Music",
     "number": 30324
+  },
+  "EnnaharTV.dz@SD": {
+    "group": "News | International",
+    "number": 2600
   },
   "EntelGolPlus.bo@SD": {
     "group": "Live Sports",
@@ -7752,8 +7828,8 @@
     "number": 24015
   },
   "GSTV.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16771
+    "group": "News | International",
+    "number": 2605
   },
   "GSTV.in@SD#2": {
     "group": "India | Hindi & General",
@@ -12911,6 +12987,10 @@
     "group": "News | International",
     "number": 2481
   },
+  "NovosilkyTV.ua@SD": {
+    "group": "Movies",
+    "number": 24635
+  },
   "Now70s.uk@Poland": {
     "group": "Music",
     "number": 30720
@@ -15459,6 +15539,10 @@
     "group": "India | Hindi & General",
     "number": 16049
   },
+  "RepublikaNewsTV.ro@SD": {
+    "group": "News | International",
+    "number": 2604
+  },
   "RetroCrush.us@SD": {
     "group": "USA | Networks & Entertainment",
     "number": 5184
@@ -16214,6 +16298,10 @@
   "SkySportsCricket.uk@HD": {
     "group": "Live Sports",
     "number": 1236
+  },
+  "SkySportsFootball.uk@SD": {
+    "group": "Live Sports",
+    "number": 1502
   },
   "SkySportsNews.ie@SD": {
     "group": "Live Sports",
@@ -18246,6 +18334,18 @@
   "TvCarigso.bo@SD": {
     "group": "Music",
     "number": 30144
+  },
+  "TvoyeKinoAction.ua@SD": {
+    "group": "Movies",
+    "number": 24631
+  },
+  "TvoyeKinoHit.ua@SD": {
+    "group": "Movies",
+    "number": 24633
+  },
+  "TvoyeKinoRelax.ua@SD": {
+    "group": "Movies",
+    "number": 24634
   },
   "TyCSports.ar@SD": {
     "group": "Live Sports",
