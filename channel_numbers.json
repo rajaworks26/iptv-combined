@@ -1455,6 +1455,10 @@
     "group": "Movies",
     "number": 24064
   },
+  "8c48bcf59acd57779977b83a41fac919": {
+    "group": "Live Sports",
+    "number": 1504
+  },
   "8db0f9f4abf6542ba95f97a545f98513": {
     "group": "Canada | General & News",
     "number": 3072
@@ -2450,6 +2454,10 @@
   "AkhonKolkata.in@SD": {
     "group": "India | Hindi & General",
     "number": 16594
+  },
+  "AlAlam.ir@SD": {
+    "group": "News | International",
+    "number": 2607
   },
   "AlAlamAlYawm.sa@SD": {
     "group": "News | International",
@@ -19334,6 +19342,10 @@
   "ZeeCinema.in@APAC": {
     "group": "Movies",
     "number": 24543
+  },
+  "ZeeCinema.in@HD": {
+    "group": "Movies",
+    "number": 24636
   },
   "ZeeDelhiNCRHaryana.in@SD": {
     "group": "India | Hindi & General",
