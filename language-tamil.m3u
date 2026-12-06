@@ -18,10 +18,10 @@ https://cdn.pishow.tv/ott/live/1433/master.m3u8
 https://yuppparoriglin.akamaized.net/181224/smil:wowkidztam.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF: tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS7_TAMIL/images/LOGO_HD/image.png"  tvg-id="News7Tamil.in@SD"  tvg-name="News 7 Tamil"  tvg-chno="20012"  group-title="India | South (Tamil & Telugu)" -1,News 7 Tamil
 https://segment.yuppcdn.net/240122/news7/playlist.m3u8
-#EXTINF: tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Tamilan_Television.png"  tvg-id="TamilanTV.in@SD"  tvg-name="Tamilan TV [720p]"  tvg-chno="20019"  group-title="India | South (Tamil & Telugu)" -1,Tamilan TV [720p]
-https://mumt04.tangotv.in/m18aqlK4TAMILANTELEVISION/index.m3u8
 #EXTINF: tvg-logo="https://i.imgur.com/YQK9ewf.png"  tvg-id="AasthaTamil.in@SD"  tvg-name="Aastha Tamil"  tvg-chno="20021"  group-title="India | South (Tamil & Telugu)" -1,Aastha Tamil
 https://aasthaott.akamaized.net/110923/smil:aasthatamil.smil/playlist.m3u8
+#EXTINF: tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Tamilan_Television.png"  tvg-id="TamilanTV.in@SD"  tvg-name="Tamilan TV [720p]"  tvg-chno="20019"  group-title="India | South (Tamil & Telugu)" -1,Tamilan TV [720p]
+https://mumt04.tangotv.in/m18aqlK4TAMILANTELEVISION/index.m3u8
 #EXTINF: tvg-logo="https://i.imgur.com/uVt9vBa.png"  tvg-id="IBCTamil.uk@SD"  tvg-name="IBC Tamil [720p]"  tvg-chno="20032"  group-title="India | South (Tamil & Telugu)" -1,IBC Tamil [720p]
 https://ibc.massstream.net/IBC/index.m3u8
 #EXTINF: tvg-logo="https://www.news.keralatv.in/media/2018/11/Safari-Television-Added-on-Sun-Direct-692x376.jpg"  tvg-name="Safari TV Tamil"  tvg-chno="20025"  group-title="India | South (Tamil & Telugu)" -1,Safari TV Tamil

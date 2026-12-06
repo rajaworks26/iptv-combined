@@ -68,8 +68,8 @@
     "number": 16373
   },
   "(no tvg-id)#6": {
-    "group": "Pakistan",
-    "number": 22051
+    "group": "Music",
+    "number": 30781
   },
   "(no tvg-id)#7": {
     "group": "Music",
@@ -6068,8 +6068,8 @@
     "number": 2348
   },
   "DailyPostTV.in@SD": {
-    "group": "News | International",
-    "number": 2606
+    "group": "India | Hindi & General",
+    "number": 16773
   },
   "DailyPostTV.in@SD#2": {
     "group": "India | Hindi & General",
@@ -9608,8 +9608,8 @@
     "number": 5503
   },
   "JK24x7News.in@SD": {
-    "group": "News | International",
-    "number": 2175
+    "group": "India | Hindi & General",
+    "number": 16771
   },
   "JK24x7News.in@SD#2": {
     "group": "India | Hindi & General",
@@ -10020,8 +10020,8 @@
     "number": 16389
   },
   "KhabrainAbhiTak.in@SD": {
-    "group": "News | International",
-    "number": 2588
+    "group": "India | Hindi & General",
+    "number": 16772
   },
   "KhabrainAbhiTak.in@SD#2": {
     "group": "India | Hindi & General",
@@ -17143,6 +17143,10 @@
     "group": "Music",
     "number": 30565
   },
+  "TMTV.us@SD": {
+    "group": "USA | Networks & Entertainment",
+    "number": 5992
+  },
   "TMZ.us@SD": {
     "group": "USA | Networks & Entertainment",
     "number": 5953
@@ -17446,6 +17450,10 @@
   "TVPWorld.pl@SD": {
     "group": "News | International",
     "number": 2396
+  },
+  "TVPanou.ht@SD": {
+    "group": "USA | Networks & Entertainment",
+    "number": 5991
   },
   "TVPeruNoticias.pe@SD": {
     "group": "News | International",
