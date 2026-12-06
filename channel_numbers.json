@@ -9187,6 +9187,10 @@
     "group": "India | Hindi & General",
     "number": 16754
   },
+  "INBC2800006GF": {
+    "group": "India | Hindi & General",
+    "number": 16770
+  },
   "INBC28000144H": {
     "group": "Music",
     "number": 30754
@@ -10650,6 +10654,10 @@
   "MCN6MusicChannel.us@SD": {
     "group": "Music",
     "number": 30008
+  },
+  "ME24Tamil.in@SD": {
+    "group": "India | South (Tamil & Telugu)",
+    "number": 20033
   },
   "MHOne.in@SD": {
     "group": "India | Punjabi & Regional",
