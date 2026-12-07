@@ -68,8 +68,8 @@
     "number": 16373
   },
   "(no tvg-id)#6": {
-    "group": "Pakistan",
-    "number": 22051
+    "group": "Music",
+    "number": 30783
   },
   "(no tvg-id)#7": {
     "group": "Music",
@@ -542,6 +542,10 @@
   "62cc1e1e0d0611000837dc1d": {
     "group": "Canada | General & News",
     "number": 3351
+  },
+  "62e90e8cb05d2b0007f10a61": {
+    "group": "Canada | General & News",
+    "number": 3426
   },
   "62e91384210bec0007ba714c": {
     "group": "Canada | General & News",
@@ -4118,6 +4122,10 @@
   "CA3900002PM": {
     "group": "Music",
     "number": 30077
+  },
+  "CA400003FQ": {
+    "group": "Canada | General & News",
+    "number": 3425
   },
   "CA4100001H8": {
     "group": "Live Sports",
@@ -8160,8 +8168,8 @@
     "number": 24263
   },
   "Goldmines.in@SD": {
-    "group": "Movies",
-    "number": 24654
+    "group": "India | Hindi & General",
+    "number": 16584
   },
   "Goldmines.in@SD#2": {
     "group": "Movies",
@@ -16879,6 +16887,10 @@
     "group": "Music",
     "number": 30300
   },
+  "StingrayHitList.ca@Poland": {
+    "group": "Music",
+    "number": 30782
+  },
   "StingrayHitList.ca@SD": {
     "group": "Music",
     "number": 30027
@@ -17108,8 +17120,8 @@
     "number": 16665
   },
   "SwatantraTV.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16584
+    "group": "News | International",
+    "number": 2610
   },
   "SwerveSports.us@SD": {
     "group": "Live Sports",
