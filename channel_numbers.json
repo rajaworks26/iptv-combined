@@ -44,8 +44,8 @@
     "number": 30713
   },
   "(no tvg-id)#2": {
-    "group": "News | International",
-    "number": 2606
+    "group": "Canada | General & News",
+    "number": 3389
   },
   "(no tvg-id)#20": {
     "group": "Music",
@@ -56,24 +56,24 @@
     "number": 30727
   },
   "(no tvg-id)#3": {
-    "group": "Canada | General & News",
-    "number": 3389
-  },
-  "(no tvg-id)#4": {
     "group": "Canada | Sports & Regional",
     "number": 4001
+  },
+  "(no tvg-id)#4": {
+    "group": "India | Hindi & General",
+    "number": 16289
   },
   "(no tvg-id)#5": {
     "group": "India | Hindi & General",
     "number": 16373
   },
   "(no tvg-id)#6": {
-    "group": "India | Hindi & General",
-    "number": 16768
-  },
-  "(no tvg-id)#7": {
     "group": "Pakistan",
     "number": 22051
+  },
+  "(no tvg-id)#7": {
+    "group": "Music",
+    "number": 30781
   },
   "(no tvg-id)#8": {
     "group": "Music",
@@ -1512,8 +1512,8 @@
     "number": 16696
   },
   "9XJalwa.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16545
+    "group": "Music",
+    "number": 30779
   },
   "9XJalwa.in@SD#2": {
     "group": "Music",
@@ -6148,8 +6148,8 @@
     "number": 2348
   },
   "DailyPostTV.in@SD": {
-    "group": "News | International",
-    "number": 2608
+    "group": "India | Hindi & General",
+    "number": 16545
   },
   "DailyPostTV.in@SD#2": {
     "group": "India | Hindi & General",
@@ -6967,6 +6967,10 @@
     "group": "News | International",
     "number": 2258
   },
+  "Eurosport.in@SD": {
+    "group": "Live Sports",
+    "number": 1507
+  },
   "Eurosport1.fr@Bulgaria": {
     "group": "Live Sports",
     "number": 1269
@@ -7522,6 +7526,10 @@
   "FilmCafe.hu@Romania": {
     "group": "Movies",
     "number": 24621
+  },
+  "FilmMania.hu@Poland": {
+    "group": "Movies",
+    "number": 24655
   },
   "FilmMania.hu@SD": {
     "group": "Movies",
@@ -8152,8 +8160,8 @@
     "number": 24263
   },
   "Goldmines.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16289
+    "group": "Movies",
+    "number": 24654
   },
   "Goldmines.in@SD#2": {
     "group": "Movies",
@@ -17375,6 +17383,14 @@
     "group": "India | Hindi & General",
     "number": 16430
   },
+  "TV2News.dk@SD": {
+    "group": "News | International",
+    "number": 2606
+  },
+  "TV2Sport.dk@SD": {
+    "group": "Live Sports",
+    "number": 1508
+  },
   "TV30India.in@SD": {
     "group": "India | Hindi & General",
     "number": 16565
@@ -18690,6 +18706,10 @@
   "VSiN.us@SD": {
     "group": "USA | Networks & Entertainment",
     "number": 5240
+  },
+  "VSportGolf.se@SD": {
+    "group": "Live Sports",
+    "number": 1509
   },
   "VTV.mv@SD": {
     "group": "News | International",
