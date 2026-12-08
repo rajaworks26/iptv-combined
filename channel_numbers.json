@@ -44,8 +44,8 @@
     "number": 30713
   },
   "(no tvg-id)#2": {
-    "group": "News | International",
-    "number": 2605
+    "group": "Canada | General & News",
+    "number": 3427
   },
   "(no tvg-id)#20": {
     "group": "Music",
@@ -56,24 +56,24 @@
     "number": 30727
   },
   "(no tvg-id)#3": {
-    "group": "Canada | General & News",
-    "number": 3427
-  },
-  "(no tvg-id)#4": {
     "group": "Canada | Sports & Regional",
     "number": 4001
+  },
+  "(no tvg-id)#4": {
+    "group": "India | Hindi & General",
+    "number": 16700
   },
   "(no tvg-id)#5": {
     "group": "India | Hindi & General",
     "number": 16373
   },
   "(no tvg-id)#6": {
-    "group": "India | Hindi & General",
-    "number": 16289
-  },
-  "(no tvg-id)#7": {
     "group": "Pakistan",
     "number": 22051
+  },
+  "(no tvg-id)#7": {
+    "group": "Music",
+    "number": 30779
   },
   "(no tvg-id)#8": {
     "group": "Music",
@@ -1524,8 +1524,8 @@
     "number": 16696
   },
   "9XJalwa.in@SD": {
-    "group": "Music",
-    "number": 30779
+    "group": "India | Hindi & General",
+    "number": 16289
   },
   "9XJalwa.in@SD#2": {
     "group": "Music",
@@ -6184,8 +6184,8 @@
     "number": 2348
   },
   "DailyPostTV.in@SD": {
-    "group": "News | International",
-    "number": 2615
+    "group": "India | Hindi & General",
+    "number": 16545
   },
   "DailyPostTV.in@SD#2": {
     "group": "India | Hindi & General",
@@ -12696,8 +12696,8 @@
     "number": 10099
   },
   "News12PlusLongIsland.us@HD": {
-    "group": "News | International",
-    "number": 2613
+    "group": "USA | News & Business",
+    "number": 10100
   },
   "News12PlusLongIsland.us@HD#2": {
     "group": "USA | News & Business",
@@ -18298,6 +18298,10 @@
   "TigoSports.bo@SD": {
     "group": "Live Sports",
     "number": 1469
+  },
+  "TigoSports.hn@SD": {
+    "group": "Live Sports",
+    "number": 1517
   },
   "TigoSportsPlus.py@SD": {
     "group": "Live Sports",
