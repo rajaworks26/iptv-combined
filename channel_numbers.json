@@ -44,8 +44,8 @@
     "number": 30713
   },
   "(no tvg-id)#2": {
-    "group": "Canada | General & News",
-    "number": 3389
+    "group": "News | International",
+    "number": 2605
   },
   "(no tvg-id)#20": {
     "group": "Music",
@@ -56,24 +56,24 @@
     "number": 30727
   },
   "(no tvg-id)#3": {
-    "group": "Canada | Sports & Regional",
-    "number": 4001
+    "group": "Canada | General & News",
+    "number": 3427
   },
   "(no tvg-id)#4": {
-    "group": "India | Hindi & General",
-    "number": 16289
+    "group": "Canada | Sports & Regional",
+    "number": 4001
   },
   "(no tvg-id)#5": {
     "group": "India | Hindi & General",
     "number": 16373
   },
   "(no tvg-id)#6": {
-    "group": "Music",
-    "number": 30783
+    "group": "India | Hindi & General",
+    "number": 16289
   },
   "(no tvg-id)#7": {
-    "group": "Music",
-    "number": 30781
+    "group": "Pakistan",
+    "number": 22051
   },
   "(no tvg-id)#8": {
     "group": "Music",
@@ -786,6 +786,10 @@
   "647f8d22a2fc3fadb4721685-635847d0d3a668f1cafc1f9d": {
     "group": "Canada | General & News",
     "number": 3399
+  },
+  "647f8d22a2fc3fadb4721685-6365779dde08f8eec6c3f21f": {
+    "group": "Canada | General & News",
+    "number": 3389
   },
   "647f8d22a2fc3fadb4721685-636d5aa3dc2c550b145ed422": {
     "group": "Canada | General & News",
@@ -5147,6 +5151,10 @@
     "group": "News | International",
     "number": 2155
   },
+  "Channel5.ua@SD": {
+    "group": "News | International",
+    "number": 2611
+  },
   "Channel8.iq@SD": {
     "group": "News | International",
     "number": 2152
@@ -5638,6 +5646,10 @@
   "ClubbingTV.us@UK": {
     "group": "Music",
     "number": 30170
+  },
+  "ClublandTV.uk@SD": {
+    "group": "Music",
+    "number": 30784
   },
   "CnewsBharat.in@SD": {
     "group": "India | Hindi & General",
@@ -6975,6 +6987,10 @@
     "group": "News | International",
     "number": 2258
   },
+  "EuropeanRacingChannel.uk@SD": {
+    "group": "Live Sports",
+    "number": 1511
+  },
   "Eurosport.in@SD": {
     "group": "Live Sports",
     "number": 1507
@@ -7503,6 +7519,10 @@
     "group": "Live Sports",
     "number": 1280
   },
+  "FightBox.nl@Rossiya": {
+    "group": "Live Sports",
+    "number": 1512
+  },
   "FightBox.nl@SD": {
     "group": "Live Sports",
     "number": 1232
@@ -7510,6 +7530,10 @@
   "FilAmTVNetwork.us@HD": {
     "group": "USA | Networks & Entertainment",
     "number": 5323
+  },
+  "FilinfoTV.bf@SD": {
+    "group": "News | International",
+    "number": 2608
   },
   "Film4.hu@SD": {
     "group": "Movies",
@@ -7936,8 +7960,8 @@
     "number": 24015
   },
   "GSTV.in@SD": {
-    "group": "News | International",
-    "number": 2605
+    "group": "India | Hindi & General",
+    "number": 16700
   },
   "GSTV.in@SD#2": {
     "group": "India | Hindi & General",
@@ -12644,8 +12668,8 @@
     "number": 10099
   },
   "News12PlusLongIsland.us@HD": {
-    "group": "News | International",
-    "number": 2608
+    "group": "USA | News & Business",
+    "number": 10097
   },
   "News12PlusLongIsland.us@HD#2": {
     "group": "USA | News & Business",
@@ -13866,6 +13890,10 @@
   "PlayTV.gr@SD": {
     "group": "Music",
     "number": 30600
+  },
+  "PleasantProgramming.us@HD": {
+    "group": "Music",
+    "number": 30781
   },
   "PlenaTV.br@SD": {
     "group": "News | International",
@@ -15394,6 +15422,10 @@
   "RadioSanCristobal887FM.py@SD": {
     "group": "Music",
     "number": 30642
+  },
+  "RadioTVSerieA.it@SD": {
+    "group": "Live Sports",
+    "number": 1510
   },
   "RadioTeleEvangileSansLimite.ca@SD": {
     "group": "Canada | General & News",
@@ -18683,6 +18715,10 @@
     "group": "News | International",
     "number": 2042
   },
+  "VH010.us@HD": {
+    "group": "Music",
+    "number": 30783
+  },
   "VH1.us@East": {
     "group": "Music",
     "number": 30051
@@ -19650,6 +19686,18 @@
   "beINSports1Turk.tr@SD": {
     "group": "Live Sports",
     "number": 1442
+  },
+  "beINSportsEnglish1.qa@SD": {
+    "group": "Live Sports",
+    "number": 1513
+  },
+  "beINSportsEnglish2.qa@SD": {
+    "group": "Live Sports",
+    "number": 1514
+  },
+  "beINSportsEnglish3.qa@SD": {
+    "group": "Live Sports",
+    "number": 1515
   },
   "beINSportsUSA.us@SD": {
     "group": "Live Sports",
