@@ -151,6 +151,10 @@
     "group": "News | International",
     "number": 2262
   },
+  "24Horas.cl@SD": {
+    "group": "News | International",
+    "number": 2612
+  },
   "24Horas.es@SD": {
     "group": "News | International",
     "number": 2124
@@ -3919,6 +3923,14 @@
     "group": "Movies",
     "number": 24133
   },
+  "BotflixKids.us@HD": {
+    "group": "USA | Kids & Family",
+    "number": 12071
+  },
+  "BotflixNewsNetwork.us@HD": {
+    "group": "USA | News & Business",
+    "number": 10097
+  },
   "BotflixRadioo.us@HD": {
     "group": "Music",
     "number": 30075
@@ -4034,6 +4046,10 @@
   "CA15000018F": {
     "group": "Canada | General & News",
     "number": 3073
+  },
+  "CA1700004QS": {
+    "group": "Canada | General & News",
+    "number": 3428
   },
   "CA18000032W": {
     "group": "Movies",
@@ -6168,8 +6184,8 @@
     "number": 2348
   },
   "DailyPostTV.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16545
+    "group": "News | International",
+    "number": 2615
   },
   "DailyPostTV.in@SD#2": {
     "group": "India | Hindi & General",
@@ -7960,8 +7976,8 @@
     "number": 24015
   },
   "GSTV.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16700
+    "group": "News | International",
+    "number": 2614
   },
   "GSTV.in@SD#2": {
     "group": "India | Hindi & General",
@@ -9206,6 +9222,10 @@
   "IN49000103E": {
     "group": "India | Hindi & General",
     "number": 16096
+  },
+  "IN4900011OU": {
+    "group": "Music",
+    "number": 30787
   },
   "IN4900012F9": {
     "group": "India | Hindi & General",
@@ -10903,6 +10923,10 @@
     "group": "USA | Networks & Entertainment",
     "number": 5782
   },
+  "MTV.fr@SD": {
+    "group": "Music",
+    "number": 30785
+  },
   "MTV.in@International": {
     "group": "Music",
     "number": 30448
@@ -12351,6 +12375,10 @@
     "group": "Live Sports",
     "number": 1026
   },
+  "NEWKPOP.us@SD": {
+    "group": "Music",
+    "number": 30786
+  },
   "NFLChannel.us@SD": {
     "group": "Live Sports",
     "number": 1108
@@ -12668,8 +12696,8 @@
     "number": 10099
   },
   "News12PlusLongIsland.us@HD": {
-    "group": "USA | News & Business",
-    "number": 10097
+    "group": "News | International",
+    "number": 2613
   },
   "News12PlusLongIsland.us@HD#2": {
     "group": "USA | News & Business",
@@ -14554,6 +14582,10 @@
   "PlutoTVShowsporStingray.us@BR": {
     "group": "Music",
     "number": 30530
+  },
+  "PlutoTVSnooker900.de@DACH": {
+    "group": "Live Sports",
+    "number": 1516
   },
   "PlutoTVSnooker900.de@ES": {
     "group": "Live Sports",
