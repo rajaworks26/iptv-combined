@@ -44,8 +44,8 @@
     "number": 30713
   },
   "(no tvg-id)#2": {
-    "group": "Canada | General & News",
-    "number": 3427
+    "group": "News | International",
+    "number": 2492
   },
   "(no tvg-id)#20": {
     "group": "Music",
@@ -55,25 +55,29 @@
     "group": "Music",
     "number": 30727
   },
+  "(no tvg-id)#22": {
+    "group": "Music",
+    "number": 30791
+  },
   "(no tvg-id)#3": {
-    "group": "Canada | Sports & Regional",
-    "number": 4001
+    "group": "Canada | General & News",
+    "number": 3427
   },
   "(no tvg-id)#4": {
-    "group": "India | Hindi & General",
-    "number": 16700
+    "group": "Canada | Sports & Regional",
+    "number": 4001
   },
   "(no tvg-id)#5": {
     "group": "India | Hindi & General",
     "number": 16373
   },
   "(no tvg-id)#6": {
-    "group": "Pakistan",
-    "number": 22051
+    "group": "India | Hindi & General",
+    "number": 16700
   },
   "(no tvg-id)#7": {
-    "group": "Music",
-    "number": 30779
+    "group": "Pakistan",
+    "number": 22051
   },
   "(no tvg-id)#8": {
     "group": "Music",
@@ -6184,8 +6188,8 @@
     "number": 2348
   },
   "DailyPostTV.in@SD": {
-    "group": "News | International",
-    "number": 2605
+    "group": "India | Hindi & General",
+    "number": 16768
   },
   "DailyPostTV.in@SD#2": {
     "group": "India | Hindi & General",
@@ -6406,6 +6410,14 @@
   "DigiSport2.ro@HD": {
     "group": "Live Sports",
     "number": 1260
+  },
+  "DigiSport2.ro@SD": {
+    "group": "Live Sports",
+    "number": 1518
+  },
+  "DigiSport3.ro@HD": {
+    "group": "Live Sports",
+    "number": 1519
   },
   "DigiSport3.ro@SD": {
     "group": "Live Sports",
@@ -6750,6 +6762,10 @@
   "EcotelTV.ec@SD": {
     "group": "News | International",
     "number": 2478
+  },
+  "EcuaStereoRadioTV.ec@SD": {
+    "group": "Music",
+    "number": 30789
   },
   "EgnatiaTV.gr@SD": {
     "group": "News | International",
@@ -10455,6 +10471,10 @@
     "group": "Music",
     "number": 30279
   },
+  "LaPerlaRadioTV.ec@SD": {
+    "group": "Music",
+    "number": 30779
+  },
   "LaPuraCremaTelevision.ve@SD": {
     "group": "Music",
     "number": 30776
@@ -10814,6 +10834,10 @@
   "ME24Tamil.in@SD": {
     "group": "India | South (Tamil & Telugu)",
     "number": 20033
+  },
+  "MEGOGOSport.ua@SD": {
+    "group": "Live Sports",
+    "number": 1520
   },
   "MHOne.in@SD": {
     "group": "India | Punjabi & Regional",
@@ -11254,6 +11278,10 @@
   "MWDMovies.mm@SD": {
     "group": "Movies",
     "number": 24319
+  },
+  "MaEzerSemayTV.us@SD": {
+    "group": "USA | Networks & Entertainment",
+    "number": 5994
   },
   "MaahTV.my@SD": {
     "group": "Movies",
@@ -12696,8 +12724,8 @@
     "number": 10099
   },
   "News12PlusLongIsland.us@HD": {
-    "group": "USA | News & Business",
-    "number": 10100
+    "group": "News | International",
+    "number": 2613
   },
   "News12PlusLongIsland.us@HD#2": {
     "group": "USA | News & Business",
@@ -14852,8 +14880,8 @@
     "number": 16427
   },
   "PratidinTime.in@SD": {
-    "group": "News | International",
-    "number": 2492
+    "group": "India | Hindi & General",
+    "number": 16545
   },
   "PratidinTime.in@SD#2": {
     "group": "India | Hindi & General",
@@ -15263,6 +15291,10 @@
     "group": "USA | Networks & Entertainment",
     "number": 5715
   },
+  "RTU.ec@SD": {
+    "group": "News | International",
+    "number": 2605
+  },
   "RTVVida.es@SD": {
     "group": "Music",
     "number": 30550
@@ -15423,6 +15455,10 @@
     "group": "Music",
     "number": 30728
   },
+  "RadioOnlineEC.ec@SD": {
+    "group": "Music",
+    "number": 30788
+  },
   "RadioPiterPanTV.it@SD": {
     "group": "Music",
     "number": 30220
@@ -15434,6 +15470,10 @@
   "RadioRealpolitik.ar@SD": {
     "group": "Music",
     "number": 30297
+  },
+  "RadioRocafuerteTV.ec@SD": {
+    "group": "Music",
+    "number": 30790
   },
   "RadioRomania3Net.ro@SD": {
     "group": "Music",
@@ -19142,6 +19182,10 @@
   "WSOCNow.us@SD": {
     "group": "USA | News & Business",
     "number": 10022
+  },
+  "WSport.za@SD": {
+    "group": "Live Sports",
+    "number": 1521
   },
   "WVCULP.us@SD": {
     "group": "Music",
