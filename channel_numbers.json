@@ -2947,6 +2947,10 @@
     "group": "News | International",
     "number": 2266
   },
+  "Antena3Suceava.ro@SD": {
+    "group": "News | International",
+    "number": 2615
+  },
   "AntenaPlayEvents.ro@SD": {
     "group": "Live Sports",
     "number": 1244
@@ -12724,8 +12728,8 @@
     "number": 10099
   },
   "News12PlusLongIsland.us@HD": {
-    "group": "News | International",
-    "number": 2613
+    "group": "USA | News & Business",
+    "number": 10100
   },
   "News12PlusLongIsland.us@HD#2": {
     "group": "USA | News & Business",
@@ -14880,8 +14884,8 @@
     "number": 16427
   },
   "PratidinTime.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16545
+    "group": "News | International",
+    "number": 2613
   },
   "PratidinTime.in@SD#2": {
     "group": "India | Hindi & General",
