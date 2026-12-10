@@ -72,8 +72,8 @@
     "number": 16373
   },
   "(no tvg-id)#6": {
-    "group": "Music",
-    "number": 30792
+    "group": "Pakistan",
+    "number": 22051
   },
   "(no tvg-id)#7": {
     "group": "Music",
@@ -3903,6 +3903,10 @@
     "group": "Movies",
     "number": 24095
   },
+  "BomCine.es@SD": {
+    "group": "Movies",
+    "number": 24654
+  },
   "Bonanza.us@CA": {
     "group": "Movies",
     "number": 24221
@@ -4434,6 +4438,10 @@
   "CBCTV8.bb@SD": {
     "group": "Canada | General & News",
     "number": 3008
+  },
+  "CBFTDT.ca": {
+    "group": "Canada | General & News",
+    "number": 3429
   },
   "CBNEspanol.us@SD": {
     "group": "USA | Networks & Entertainment",
@@ -6192,8 +6200,8 @@
     "number": 2348
   },
   "DailyPostTV.in@SD": {
-    "group": "News | International",
-    "number": 2616
+    "group": "India | Hindi & General",
+    "number": 16700
   },
   "DailyPostTV.in@SD#2": {
     "group": "India | Hindi & General",
@@ -11903,6 +11911,10 @@
     "group": "India | Hindi & General",
     "number": 16302
   },
+  "MolahitsTV.es@SD": {
+    "group": "Music",
+    "number": 30794
+  },
   "Momento24.co@SD": {
     "group": "News | International",
     "number": 2480
@@ -12411,6 +12423,10 @@
     "group": "Live Sports",
     "number": 1026
   },
+  "NEWKMOVIES.us@SD": {
+    "group": "Movies",
+    "number": 24656
+  },
   "NEWKPOP.us@SD": {
     "group": "Music",
     "number": 30786
@@ -12732,8 +12748,8 @@
     "number": 10099
   },
   "News12PlusLongIsland.us@HD": {
-    "group": "USA | News & Business",
-    "number": 10100
+    "group": "News | International",
+    "number": 2616
   },
   "News12PlusLongIsland.us@HD#2": {
     "group": "USA | News & Business",
@@ -16158,6 +16174,10 @@
   "SalsaGordaTelevision.co@SD": {
     "group": "Music",
     "number": 30299
+  },
+  "SalsaLatinaFM.co@SD": {
+    "group": "Music",
+    "number": 30792
   },
   "SalvationTV.in@SD": {
     "group": "India | Hindi & General",
