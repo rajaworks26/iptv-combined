@@ -1,7 +1,7 @@
 {
   "(no tvg-id)": {
-    "group": "News | International",
-    "number": 2492
+    "group": "Canada | General & News",
+    "number": 3427
   },
   "(no tvg-id)#10": {
     "group": "Music",
@@ -44,8 +44,8 @@
     "number": 30713
   },
   "(no tvg-id)#2": {
-    "group": "Canada | General & News",
-    "number": 3427
+    "group": "Canada | Sports & Regional",
+    "number": 4001
   },
   "(no tvg-id)#20": {
     "group": "Music",
@@ -60,20 +60,20 @@
     "number": 30791
   },
   "(no tvg-id)#3": {
-    "group": "Canada | Sports & Regional",
-    "number": 4001
+    "group": "India | Hindi & General",
+    "number": 16768
   },
   "(no tvg-id)#4": {
     "group": "India | Hindi & General",
     "number": 16545
   },
   "(no tvg-id)#5": {
-    "group": "India | Hindi & General",
-    "number": 16373
-  },
-  "(no tvg-id)#6": {
     "group": "Pakistan",
     "number": 22051
+  },
+  "(no tvg-id)#6": {
+    "group": "Music",
+    "number": 30795
   },
   "(no tvg-id)#7": {
     "group": "Music",
@@ -9784,8 +9784,8 @@
     "number": 5503
   },
   "JK24x7News.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16771
+    "group": "News | International",
+    "number": 2490
   },
   "JK24x7News.in@SD#2": {
     "group": "India | Hindi & General",
@@ -12748,8 +12748,8 @@
     "number": 10099
   },
   "News12PlusLongIsland.us@HD": {
-    "group": "News | International",
-    "number": 2616
+    "group": "USA | News & Business",
+    "number": 10100
   },
   "News12PlusLongIsland.us@HD#2": {
     "group": "USA | News & Business",
@@ -18872,8 +18872,8 @@
     "number": 1387
   },
   "VTVNews.in@SD": {
-    "group": "News | International",
-    "number": 2490
+    "group": "India | Hindi & General",
+    "number": 16373
   },
   "VTVNews.in@SD#2": {
     "group": "India | Hindi & General",
