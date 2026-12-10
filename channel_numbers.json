@@ -1,7 +1,7 @@
 {
   "(no tvg-id)": {
-    "group": "Canada | General & News",
-    "number": 3427
+    "group": "News | International",
+    "number": 2614
   },
   "(no tvg-id)#10": {
     "group": "Music",
@@ -44,8 +44,8 @@
     "number": 30713
   },
   "(no tvg-id)#2": {
-    "group": "Canada | Sports & Regional",
-    "number": 4001
+    "group": "Canada | General & News",
+    "number": 3427
   },
   "(no tvg-id)#20": {
     "group": "Music",
@@ -60,20 +60,20 @@
     "number": 30791
   },
   "(no tvg-id)#3": {
-    "group": "India | Hindi & General",
-    "number": 16768
+    "group": "Canada | Sports & Regional",
+    "number": 4001
   },
   "(no tvg-id)#4": {
     "group": "India | Hindi & General",
     "number": 16545
   },
   "(no tvg-id)#5": {
-    "group": "Pakistan",
-    "number": 22051
+    "group": "India | Hindi & General",
+    "number": 16768
   },
   "(no tvg-id)#6": {
-    "group": "Music",
-    "number": 30795
+    "group": "Pakistan",
+    "number": 22051
   },
   "(no tvg-id)#7": {
     "group": "Music",
@@ -2008,8 +2008,8 @@
     "number": 2053
   },
   "ANBNews.in@SD": {
-    "group": "News | International",
-    "number": 2495
+    "group": "India | Hindi & General",
+    "number": 16373
   },
   "ANBNews.in@SD#2": {
     "group": "India | Hindi & General",
@@ -2386,6 +2386,10 @@
   "Actualidad360.es@SD": {
     "group": "News | International",
     "number": 2043
+  },
+  "AcustikTV.mx@SD": {
+    "group": "News | International",
+    "number": 2495
   },
   "AdhyatmTV.in@SD": {
     "group": "India | Hindi & General",
@@ -8004,8 +8008,8 @@
     "number": 24015
   },
   "GSTV.in@SD": {
-    "group": "News | International",
-    "number": 2614
+    "group": "India | Hindi & General",
+    "number": 16771
   },
   "GSTV.in@SD#2": {
     "group": "India | Hindi & General",
@@ -18872,8 +18876,8 @@
     "number": 1387
   },
   "VTVNews.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16373
+    "group": "News | International",
+    "number": 2492
   },
   "VTVNews.in@SD#2": {
     "group": "India | Hindi & General",
