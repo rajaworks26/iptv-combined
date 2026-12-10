@@ -72,8 +72,8 @@
     "number": 16768
   },
   "(no tvg-id)#6": {
-    "group": "Pakistan",
-    "number": 22051
+    "group": "Music",
+    "number": 30795
   },
   "(no tvg-id)#7": {
     "group": "Music",
@@ -2008,8 +2008,8 @@
     "number": 2053
   },
   "ANBNews.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16373
+    "group": "News | International",
+    "number": 2616
   },
   "ANBNews.in@SD#2": {
     "group": "India | Hindi & General",
@@ -6204,8 +6204,8 @@
     "number": 2348
   },
   "DailyPostTV.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16700
+    "group": "News | International",
+    "number": 2617
   },
   "DailyPostTV.in@SD#2": {
     "group": "India | Hindi & General",
@@ -9378,6 +9378,10 @@
   "INBC2800006GF": {
     "group": "India | Hindi & General",
     "number": 16770
+  },
+  "INBC2800007ZP": {
+    "group": "India | Hindi & General",
+    "number": 16373
   },
   "INBC28000144H": {
     "group": "Music",

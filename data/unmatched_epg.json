@@ -15,11 +15,6 @@
     "tvg_id": "9210a8fbeab66e9d1ce20c187804ee7d"
   },
   {
-    "name": "Baywatch",
-    "group": "Live Sports",
-    "tvg_id": "ab47c5037be851e6a929a4d09daafeac"
-  },
-  {
     "name": "Big 12 Studios",
     "group": "Live Sports",
     "tvg_id": "CA4100001H8"
@@ -28,11 +23,6 @@
     "name": "CHGO Sports",
     "group": "Live Sports",
     "tvg_id": "b238edf1869657abb47970bc9b7bfce1"
-  },
-  {
-    "name": "Cindie TV",
-    "group": "Live Sports",
-    "tvg_id": "42f8b22cbf239c576a05fe9a2f2a8233"
   },
   {
     "name": "DEPORTES ESTRELLATV",
@@ -50,11 +40,6 @@
     "tvg_id": "31d5929928835b90af7bee669e6dd217"
   },
   {
-    "name": "Electric Now",
-    "group": "Live Sports",
-    "tvg_id": "15cc44e50d8453e18f21ea37713319c5"
-  },
-  {
     "name": "FILMEX",
     "group": "Live Sports",
     "tvg_id": "1e2a4ec82eb65f729ad7484337c0bcd4"
@@ -65,29 +50,9 @@
     "tvg_id": "50cd4d6c632d5172834eb5b77fa395c6"
   },
   {
-    "name": "FOX Sports",
-    "group": "Live Sports",
-    "tvg_id": "0fc01f1136055d89bae495ba92eff445"
-  },
-  {
-    "name": "FreeTV Acci\u00f3n",
-    "group": "Live Sports",
-    "tvg_id": "9fc6583c28985e15b3f05b46f5d77957"
-  },
-  {
     "name": "FreeTV Asia",
     "group": "Live Sports",
     "tvg_id": "9b3f0b588b03c9126a053d3eebfc58db"
-  },
-  {
-    "name": "FreeTV Cl\u00e1sico",
-    "group": "Live Sports",
-    "tvg_id": "b29445028909978c06411a954c4b955e"
-  },
-  {
-    "name": "Hagerty",
-    "group": "Live Sports",
-    "tvg_id": "CA290000616"
   },
   {
     "name": "In The Heat of the Night",
@@ -105,16 +70,6 @@
     "tvg_id": "d32267711c6a5cf36520716c96b5b3fa"
   },
   {
-    "name": "Movie Hub Action",
-    "group": "Live Sports",
-    "tvg_id": "c5cbd4129753f5732d7160596440404f"
-  },
-  {
-    "name": "Pam Grier's Soul Flix",
-    "group": "Live Sports",
-    "tvg_id": "e7b30e2a58409242100d0edd2bfebbfd"
-  },
-  {
     "name": "PFL MMA",
     "group": "Live Sports",
     "tvg_id": "e46ac8cd0299b4c5f1403d999a432561"
@@ -123,16 +78,6 @@
     "name": "PHLY Sports",
     "group": "Live Sports",
     "tvg_id": "9ec48964d9b9502396f19fcb3a527074"
-  },
-  {
-    "name": "Stargate",
-    "group": "Live Sports",
-    "tvg_id": "11c7c3660c6b6f18a21838fd404a7a1d"
-  },
-  {
-    "name": "Swerve Sports Talk",
-    "group": "Live Sports",
-    "tvg_id": "8886bc5cea175ba011a228c63b22e0d5"
   },
   {
     "name": "Swerve Women\u2019s Sports",
@@ -160,11 +105,6 @@
     "tvg_id": "CA2900012S9"
   },
   {
-    "name": "Unbeaten Sports",
-    "group": "Live Sports",
-    "tvg_id": "98cafb7f4b01848a967fda4bd2225bd7"
-  },
-  {
     "name": "Universal Westerns",
     "group": "Live Sports",
     "tvg_id": "8346cc0f3d415e39875fca80b67fd951"
@@ -175,9 +115,9 @@
     "tvg_id": "35633f08c98857cb9e85c91eae17c0d5"
   },
   {
-    "name": "Z Nation",
+    "name": "Waypoint TV",
     "group": "Live Sports",
-    "tvg_id": "f99fa811e587e924c1aeebfe3d7f575f"
+    "tvg_id": "CABB2500034Q4"
   },
   {
     "name": "Ace TV",
@@ -185,9 +125,54 @@
     "tvg_id": "IN400056QQ"
   },
   {
+    "name": "Baywatch",
+    "group": "Live Sports",
+    "tvg_id": "ab47c5037be851e6a929a4d09daafeac"
+  },
+  {
+    "name": "Cindie TV",
+    "group": "Live Sports",
+    "tvg_id": "42f8b22cbf239c576a05fe9a2f2a8233"
+  },
+  {
+    "name": "Electric Now",
+    "group": "Live Sports",
+    "tvg_id": "15cc44e50d8453e18f21ea37713319c5"
+  },
+  {
+    "name": "FOX Sports",
+    "group": "Live Sports",
+    "tvg_id": "0fc01f1136055d89bae495ba92eff445"
+  },
+  {
+    "name": "FreeTV Acci\u00f3n",
+    "group": "Live Sports",
+    "tvg_id": "9fc6583c28985e15b3f05b46f5d77957"
+  },
+  {
+    "name": "FreeTV Cl\u00e1sico",
+    "group": "Live Sports",
+    "tvg_id": "b29445028909978c06411a954c4b955e"
+  },
+  {
+    "name": "Hagerty",
+    "group": "Live Sports",
+    "tvg_id": "CA290000616"
+  },
+  {
+    "name": "Movie Hub Action",
+    "group": "Live Sports",
+    "tvg_id": "c5cbd4129753f5732d7160596440404f"
+  },
+  {
     "name": "Outside TV",
     "group": "Live Sports",
     "tvg_id": "CAAJ2700030ON"
+  },
+  {
+    "name": "Pam Grier's Soul Flix",
+    "group": "Live Sports",
+    "tvg_id": "e7b30e2a58409242100d0edd2bfebbfd"
   },
   {
     "name": "People Are Awesome",
@@ -195,14 +180,24 @@
     "tvg_id": "CAAJ34000089L"
   },
   {
-    "name": "TNA Wrestling Channel",
+    "name": "Stargate",
     "group": "Live Sports",
-    "tvg_id": "6d8659091f745b8b864f438f06c56fae"
+    "tvg_id": "11c7c3660c6b6f18a21838fd404a7a1d"
   },
   {
-    "name": "Waypoint TV",
+    "name": "Swerve Sports Talk",
     "group": "Live Sports",
-    "tvg_id": "CABB2500034Q4"
+    "tvg_id": "8886bc5cea175ba011a228c63b22e0d5"
+  },
+  {
+    "name": "Unbeaten Sports",
+    "group": "Live Sports",
+    "tvg_id": "98cafb7f4b01848a967fda4bd2225bd7"
+  },
+  {
+    "name": "WedoTV Cars",
+    "group": "Live Sports",
+    "tvg_id": "IN3300004EI"
   },
   {
     "name": "WedoTV Sports",
@@ -218,6 +213,11 @@
     "name": "PopCorn Central",
     "group": "Live Sports",
     "tvg_id": "a208207740dabd5e846e107b84db9123"
+  },
+  {
+    "name": "Z Nation",
+    "group": "Live Sports",
+    "tvg_id": "f99fa811e587e924c1aeebfe3d7f575f"
   },
   {
     "name": "Fight TV",
@@ -240,9 +240,9 @@
     "tvg_id": "IN3000899C"
   },
   {
-    "name": "WedoTV Cars",
+    "name": "TNA Wrestling Channel",
     "group": "Live Sports",
-    "tvg_id": "IN3300004EI"
+    "tvg_id": "6d8659091f745b8b864f438f06c56fae"
   },
   {
     "name": "Combate Global MMA",
@@ -300,14 +300,29 @@
     "tvg_id": "AmericanNinjaWarrior.us@SD"
   },
   {
+    "name": "Bicolor+ (720p)",
+    "group": "Live Sports",
+    "tvg_id": "BicolorPlus.pe@SD"
+  },
+  {
     "name": "Bicolor+ Premium 2 (720p)",
     "group": "Live Sports",
     "tvg_id": "BicolorPlusPremium2.pe@SD"
   },
   {
-    "name": "Eurovision Sport (1080p)",
+    "name": "Bicolor+ Premium 3 (720p)",
     "group": "Live Sports",
-    "tvg_id": "EurovisionSport.uk@Europe"
+    "tvg_id": "BicolorPlusPremium3.pe@SD"
+  },
+  {
+    "name": "Cowboy+ Sports",
+    "group": "Live Sports",
+    "tvg_id": "647f8d22a2fc3fadb4721685-680ad9f73f3c406c06d7392b"
+  },
+  {
+    "name": "Cricket Gold",
+    "group": "Live Sports",
+    "tvg_id": "647f8d22a2fc3fadb4721685-65e0c8c6d899afe817b9d224"
   },
   {
     "name": "FITE 24/7 (1080p)",
@@ -320,19 +335,24 @@
     "tvg_id": "FloHockey.us@HD"
   },
   {
-    "name": "FloRacing (1080p)",
+    "name": "ge Fast (1080p)",
     "group": "Live Sports",
-    "tvg_id": "FloRacing.us@HD"
+    "tvg_id": "geFast.br@SD"
   },
   {
-    "name": "NBC Sports",
+    "name": "Pickleball TV (1080p) [Geo-blocked]",
     "group": "Live Sports",
-    "tvg_id": "9f230f21-7a07-4b80-b845-77f9327ddad3"
+    "tvg_id": "PickleballTV.us@HD"
   },
   {
     "name": "Racer Network (1080p)",
     "group": "Live Sports",
     "tvg_id": "RacerNetwork.us@SD"
+  },
+  {
+    "name": "Rally TV (1080p)",
+    "group": "Live Sports",
+    "tvg_id": "RallyTV.us@SD"
   },
   {
     "name": "Sports First TV (1080p)",
@@ -345,24 +365,14 @@
     "tvg_id": "W14DKD145.us@SD"
   },
   {
-    "name": "Arryadia HD 2 (1080p)",
+    "name": "Eurovision Sport (1080p)",
     "group": "Live Sports",
-    "tvg_id": "ArryadiaHD2.ma@HD"
+    "tvg_id": "EurovisionSport.uk@Europe"
   },
   {
-    "name": "Bicolor+ (720p)",
+    "name": "FloRacing (1080p)",
     "group": "Live Sports",
-    "tvg_id": "BicolorPlus.pe@SD"
-  },
-  {
-    "name": "Bicolor+ Premium 3 (720p)",
-    "group": "Live Sports",
-    "tvg_id": "BicolorPlusPremium3.pe@SD"
-  },
-  {
-    "name": "ge Fast (1080p)",
-    "group": "Live Sports",
-    "tvg_id": "geFast.br@SD"
+    "tvg_id": "FloRacing.us@HD"
   },
   {
     "name": "KTV Sport Plus (1080p)",
@@ -380,19 +390,19 @@
     "tvg_id": "LacrosseTV.us@SD"
   },
   {
-    "name": "Pickleball Now (720p) [Geo-blocked]",
+    "name": "MadeinBO TV (1080p)",
     "group": "Live Sports",
-    "tvg_id": "PickleballNow.in@SD"
+    "tvg_id": "MadeinBOTV.it@SD"
   },
   {
-    "name": "Pickleball TV (1080p) [Geo-blocked]",
+    "name": "NBC Sports",
     "group": "Live Sports",
-    "tvg_id": "PickleballTV.us@HD"
+    "tvg_id": "9f230f21-7a07-4b80-b845-77f9327ddad3"
   },
   {
-    "name": "Rally TV (1080p)",
+    "name": "NESN (720p)",
     "group": "Live Sports",
-    "tvg_id": "RallyTV.us@SD"
+    "tvg_id": "NESN.us@SD"
   },
   {
     "name": "REV'N Action (720p) [Geo-blocked]",
@@ -430,9 +440,9 @@
     "tvg_id": "Strongman.us@UK"
   },
   {
-    "name": "Tivibu Spor (1080p)",
+    "name": "TRACE Sport Stars",
     "group": "Live Sports",
-    "tvg_id": "TivibuSpor.tr@SD"
+    "tvg_id": "IN8000085E"
   },
   {
     "name": "Vinx TV (1080p)",
@@ -450,19 +460,14 @@
     "tvg_id": "538b24c3-9493-44d5-be7c-482b51734f2c"
   },
   {
-    "name": "NESN (720p)",
-    "group": "Live Sports",
-    "tvg_id": "NESN.us@SD"
-  },
-  {
-    "name": "5Stars (1080p)",
-    "group": "Live Sports",
-    "tvg_id": "5Stars.il@SD"
-  },
-  {
     "name": "ADO TV (720p)",
     "group": "Live Sports",
     "tvg_id": "ADOTV.bj@SD"
+  },
+  {
+    "name": "Arryadia HD 2 (1080p)",
+    "group": "Live Sports",
+    "tvg_id": "ArryadiaHD2.ma@HD"
   },
   {
     "name": "Astrahan.Ru Sport (720p)",
@@ -473,11 +478,6 @@
     "name": "BEK Sports West (720p)",
     "group": "Live Sports",
     "tvg_id": "BEKSports.us@West"
-  },
-  {
-    "name": "Belarus-5 (1080p) [Not 24/7]",
-    "group": "Live Sports",
-    "tvg_id": "Belarus5.by@SD"
   },
   {
     "name": "Colimdo TV (720p)",
@@ -495,29 +495,29 @@
     "tvg_id": "FIFAPlusWomen.uk@English"
   },
   {
-    "name": "Futbol (1080p)",
-    "group": "Live Sports",
-    "tvg_id": "Futbol.tj@SD"
-  },
-  {
     "name": "KTV Sport (1080p)",
     "group": "Live Sports",
     "tvg_id": "KTVSport.kw@SD"
   },
   {
-    "name": "MadeinBO TV (1080p)",
+    "name": "Pickleball Now (720p) [Geo-blocked]",
     "group": "Live Sports",
-    "tvg_id": "MadeinBOTV.it@SD"
+    "tvg_id": "PickleballNow.in@SD"
   },
   {
-    "name": "Sport (Uzbekistan)",
+    "name": "Sqala TV (720p)",
     "group": "Live Sports",
-    "tvg_id": "Sport.uz@SD"
+    "tvg_id": "SqalaTV.pe@SD"
   },
   {
     "name": "Strongman (720p)",
     "group": "Live Sports",
     "tvg_id": "Strongman.us@Germany"
+  },
+  {
+    "name": "TVS Bowling Network (720p)",
+    "group": "Live Sports",
+    "tvg_id": "TVSBowlingNetwork.us@SD"
   },
   {
     "name": "Tour Spot TV (1280p) [Not 24/7]",
@@ -545,9 +545,19 @@
     "tvg_id": "DAZNCombat.uk@SD"
   },
   {
+    "name": "FCK Lovinderne",
+    "group": "Live Sports",
+    "tvg_id": "FCKLovinderne.se@DK"
+  },
+  {
     "name": "FOX Central (1080p)",
     "group": "Live Sports",
     "tvg_id": "FOXCentral.mx@CostaRica"
+  },
+  {
+    "name": "Pluto TV F\u00fatbol",
+    "group": "Live Sports",
+    "tvg_id": "PlutoTVFutbol.us@LatAm"
   },
   {
     "name": "5Gold (1080p)",
@@ -570,6 +580,16 @@
     "tvg_id": "5Plus.il@SD"
   },
   {
+    "name": "5Stars (1080p)",
+    "group": "Live Sports",
+    "tvg_id": "5Stars.il@SD"
+  },
+  {
+    "name": "30A Golf Kingdom (720p)",
+    "group": "Live Sports",
+    "tvg_id": "30AGolfKingdom.us@SD"
+  },
+  {
     "name": "Africa 24 Sport (1080p)",
     "group": "Live Sports",
     "tvg_id": "Africa24Sport.fr@SD"
@@ -585,9 +605,19 @@
     "tvg_id": "BahrainSports2.bh@SD"
   },
   {
+    "name": "Belarus-5 (1080p) [Not 24/7]",
+    "group": "Live Sports",
+    "tvg_id": "Belarus5.by@SD"
+  },
+  {
     "name": "Dong Nai TV 2 (1080p)",
     "group": "Live Sports",
     "tvg_id": "DongNaiTV2.vn@SD"
+  },
+  {
+    "name": "Futbol (1080p)",
+    "group": "Live Sports",
+    "tvg_id": "Futbol.tj@SD"
   },
   {
     "name": "NBA AntenaPlay (576p)",
@@ -615,14 +645,14 @@
     "tvg_id": "RealitateaSportiva.ro@SD"
   },
   {
+    "name": "Sport (Uzbekistan)",
+    "group": "Live Sports",
+    "tvg_id": "Sport.uz@SD"
+  },
+  {
     "name": "Turf Movil (720p)",
     "group": "Live Sports",
     "tvg_id": "TurfMovil.cl@SD"
-  },
-  {
-    "name": "TVS Bowling Network (720p)",
-    "group": "Live Sports",
-    "tvg_id": "TVSBowlingNetwork.us@SD"
   },
   {
     "name": "FTV (Bolivia) (720p)",
@@ -630,9 +660,9 @@
     "tvg_id": "FTV.bo@SD"
   },
   {
-    "name": "Arryadia HD 1 (1080p)",
+    "name": "TVS Sports (720p) [Not 24/7]",
     "group": "Live Sports",
-    "tvg_id": "ArryadiaHD1.ma@HD"
+    "tvg_id": "TVSSports.us@SD"
   },
   {
     "name": "Arryadia HD 3 (1080p)",
@@ -720,11 +750,6 @@
     "tvg_id": "NHLAntenaPlay.ro@SD"
   },
   {
-    "name": "Pluto TV F\u00fatbol",
-    "group": "Live Sports",
-    "tvg_id": "PlutoTVFutbol.us@LatAm"
-  },
-  {
     "name": "Prima Sport Czechia",
     "group": "Live Sports",
     "tvg_id": "PrimaSportCzechia.cz@SD"
@@ -750,27 +775,12 @@
     "tvg_id": "WinPlusFutbol.co@SD"
   },
   {
-    "name": "FIGHT | FIGHT NETWORK",
-    "group": "Live Sports",
-    "tvg_id": ""
-  },
-  {
     "name": "FIGHT | MVMT Culture",
     "group": "Live Sports",
     "tvg_id": ""
   },
   {
-    "name": "MIXER | ACE TV",
-    "group": "Live Sports",
-    "tvg_id": ""
-  },
-  {
     "name": "MIXER | Cornhole TV",
-    "group": "Live Sports",
-    "tvg_id": ""
-  },
-  {
-    "name": "MIXER | Hunt Fish TV",
     "group": "Live Sports",
     "tvg_id": ""
   },
@@ -795,19 +805,14 @@
     "tvg_id": ""
   },
   {
-    "name": "30A Golf Kingdom (720p)",
-    "group": "Live Sports",
-    "tvg_id": "30AGolfKingdom.us@SD"
-  },
-  {
     "name": "Sport Total FM (576i)",
     "group": "Live Sports",
     "tvg_id": "SportTotalFM.ro@SD"
   },
   {
-    "name": "TVS Sports (720p) [Not 24/7]",
+    "name": "Arryadia HD 1 (1080p)",
     "group": "Live Sports",
-    "tvg_id": "TVSSports.us@SD"
+    "tvg_id": "ArryadiaHD1.ma@HD"
   },
   {
     "name": "M Sports (1080p)",
@@ -815,14 +820,14 @@
     "tvg_id": "MSports.pk@SD"
   },
   {
-    "name": "FCK Lovinderne",
+    "name": "VTV6 (720p)",
     "group": "Live Sports",
-    "tvg_id": "FCKLovinderne.se@DK"
+    "tvg_id": "VTV6.vn@HD"
   },
   {
-    "name": "Jordan Sports ARB",
+    "name": "TVR Sport",
     "group": "Live Sports",
-    "tvg_id": "Jordan Sports ARB"
+    "tvg_id": "TVRSport.ro@SD"
   },
   {
     "name": "Volleyball (1080p)",
@@ -835,12 +840,22 @@
     "tvg_id": ""
   },
   {
+    "name": "FIGHT | FIGHT NETWORK",
+    "group": "Live Sports",
+    "tvg_id": ""
+  },
+  {
     "name": "FIGHT | Lucha Plus",
     "group": "Live Sports",
     "tvg_id": ""
   },
   {
     "name": "GOLF | GOLFPASS",
+    "group": "Live Sports",
+    "tvg_id": ""
+  },
+  {
+    "name": "MIXER | ACE TV",
     "group": "Live Sports",
     "tvg_id": ""
   },
@@ -856,6 +871,11 @@
   },
   {
     "name": "MIXER | Horse & Country",
+    "group": "Live Sports",
+    "tvg_id": ""
+  },
+  {
+    "name": "MIXER | Hunt Fish TV",
     "group": "Live Sports",
     "tvg_id": ""
   },
@@ -910,6 +930,26 @@
     "tvg_id": "beINSportsEnglish2.qa@SD"
   },
   {
+    "name": "beIN Sports English 3 (576p)",
+    "group": "Live Sports",
+    "tvg_id": "beINSportsEnglish3.qa@SD"
+  },
+  {
+    "name": "FON TV (1080p)",
+    "group": "Live Sports",
+    "tvg_id": "FONTV.ru@HD"
+  },
+  {
+    "name": "Jordan Sports ARB",
+    "group": "Live Sports",
+    "tvg_id": "Jordan Sports ARB"
+  },
+  {
+    "name": "N Sports",
+    "group": "Live Sports",
+    "tvg_id": "ONTV.mn"
+  },
+  {
     "name": "Turkmenistan Sport (406p) [Not 24/7]",
     "group": "Live Sports",
     "tvg_id": "TurkmenistanSport.tm@SD"
@@ -940,14 +980,14 @@
     "tvg_id": ""
   },
   {
-    "name": "FON TV (1080p)",
-    "group": "Live Sports",
-    "tvg_id": "FONTV.ru@HD"
-  },
-  {
     "name": "MIXER | Strongman Champions League",
     "group": "Live Sports",
     "tvg_id": ""
+  },
+  {
+    "name": "ON Sports HD (720p)",
+    "group": "Live Sports",
+    "tvg_id": "ONSports.vn@HD"
   },
   {
     "name": "RugbyPass TV",
@@ -970,17 +1010,17 @@
     "tvg_id": ""
   },
   {
-    "name": "MIXER | SportsGrid",
-    "group": "Live Sports",
-    "tvg_id": ""
-  },
-  {
     "name": "MTRSPT",
     "group": "Live Sports",
     "tvg_id": ""
   },
   {
     "name": "Roku Sports Channel (1080p)",
+    "group": "Live Sports",
+    "tvg_id": ""
+  },
+  {
+    "name": "T2 Tennis Channel (1080p)",
     "group": "Live Sports",
     "tvg_id": ""
   },
@@ -1000,22 +1040,27 @@
     "tvg_id": ""
   },
   {
-    "name": "VTV6 (720p)",
+    "name": "HTV Sports",
     "group": "Live Sports",
-    "tvg_id": "VTV6.vn@HD"
+    "tvg_id": "HTVSports.vn@SD"
   },
   {
-    "name": "N Sports",
+    "name": "Vinh Long TV 4 (720p)",
     "group": "Live Sports",
-    "tvg_id": "ONTV.mn"
+    "tvg_id": "VinhLongTV4.vn@SD"
   },
   {
-    "name": "beIN Sports English 3 (576p)",
+    "name": "Tivibu Spor (1080p)",
     "group": "Live Sports",
-    "tvg_id": "beINSportsEnglish3.qa@SD"
+    "tvg_id": "TivibuSpor.tr@SD"
   },
   {
     "name": "CR | Cricket Gold",
+    "group": "Live Sports",
+    "tvg_id": ""
+  },
+  {
+    "name": "Horse & Country",
     "group": "Live Sports",
     "tvg_id": ""
   },
@@ -1025,19 +1070,24 @@
     "tvg_id": ""
   },
   {
+    "name": "MIXER | SportsGrid",
+    "group": "Live Sports",
+    "tvg_id": ""
+  },
+  {
     "name": "Shooting Sports Life (1080p)",
     "group": "Live Sports",
     "tvg_id": ""
   },
   {
-    "name": "T2 Tennis Channel (1080p)",
+    "name": "TJK TV (1080p)",
     "group": "Live Sports",
-    "tvg_id": ""
+    "tvg_id": "TJKTV.tr@SD"
   },
   {
-    "name": "ON Sports HD (720p)",
+    "name": "Sportivnyy (1080p)",
     "group": "Live Sports",
-    "tvg_id": "ONSports.vn@HD"
+    "tvg_id": "Sportivnyy.ru@SD"
   },
   {
     "name": "Equidia Racing Mag (1080p)",
@@ -1050,21 +1100,6 @@
     "tvg_id": ""
   },
   {
-    "name": "Horse & Country",
-    "group": "Live Sports",
-    "tvg_id": ""
-  },
-  {
-    "name": "MRTV Sports [Not 24/7]",
-    "group": "Live Sports",
-    "tvg_id": "MRTVSports.mm@SD"
-  },
-  {
-    "name": "TJK TV (1080p)",
-    "group": "Live Sports",
-    "tvg_id": "TJKTV.tr@SD"
-  },
-  {
     "name": "Bein Sports Extra 2",
     "group": "Live Sports",
     "tvg_id": ""
@@ -1075,22 +1110,12 @@
     "tvg_id": ""
   },
   {
-    "name": "HTV Sports",
-    "group": "Live Sports",
-    "tvg_id": "HTVSports.vn@SD"
-  },
-  {
-    "name": "Al Iraqia Sport (720p)",
-    "group": "Live Sports",
-    "tvg_id": "AlIraqiaSport.iq@SD"
-  },
-  {
     "name": "TSN Tele Sondrio News",
     "group": "Live Sports",
     "tvg_id": ""
   },
   {
-    "name": "DAZN Ringside",
+    "name": "DAZN Ringside (684p)",
     "group": "Live Sports",
     "tvg_id": ""
   },
@@ -1115,11 +1140,6 @@
     "tvg_id": "8ba514251e1a58b7b53368177baa1041"
   },
   {
-    "name": "News 12 New York",
-    "group": "News | International",
-    "tvg_id": "6abe7dcc96d5d834853c8d1c93d97230"
-  },
-  {
     "name": "Newsmax 2",
     "group": "News | International",
     "tvg_id": "28844a800a4e54909eec9695aa3762b2"
@@ -1130,19 +1150,9 @@
     "tvg_id": "e29e205ea1fb529f996ad862a2d6724e"
   },
   {
-    "name": "ABC7 Sarasota",
-    "group": "News | International",
-    "tvg_id": "50b18dea9c5c51568c1343fcd3d88ec9"
-  },
-  {
     "name": "Arizona's Family",
     "group": "News | International",
     "tvg_id": "ec2faed50af3503e934f0c342a7952fe"
-  },
-  {
-    "name": "Atlanta News First",
-    "group": "News | International",
-    "tvg_id": "1672824c4fd55e5dbfcb57f147910270"
   },
   {
     "name": "C4 en Alerta",
@@ -1160,6 +1170,26 @@
     "tvg_id": "d0d9af56b7735c318b66afe21089d028"
   },
   {
+    "name": "News 12 New York",
+    "group": "News | International",
+    "tvg_id": "6abe7dcc96d5d834853c8d1c93d97230"
+  },
+  {
+    "name": "WBTV News 3",
+    "group": "News | International",
+    "tvg_id": "bf7ee95e6a905222a1d24174120cc106"
+  },
+  {
+    "name": "ABC7 Sarasota",
+    "group": "News | International",
+    "tvg_id": "50b18dea9c5c51568c1343fcd3d88ec9"
+  },
+  {
+    "name": "Atlanta News First",
+    "group": "News | International",
+    "tvg_id": "1672824c4fd55e5dbfcb57f147910270"
+  },
+  {
     "name": "First Alert 4 St. Louis",
     "group": "News | International",
     "tvg_id": "e8f8972f377a598590592ecd079e7cc4"
@@ -1170,19 +1200,19 @@
     "tvg_id": "ceb64d994c7756c2a8f09ace94c3e43f"
   },
   {
-    "name": "WBTV News 3",
-    "group": "News | International",
-    "tvg_id": "bf7ee95e6a905222a1d24174120cc106"
-  },
-  {
     "name": "WSMV 4 News",
     "group": "News | International",
     "tvg_id": "d53b1fb8c41f574387cde82d084515ea"
   },
   {
-    "name": "Al Jazeera \u0627\u0644\u0639\u0631\u0628\u064a\u0629",
+    "name": "Abante TV (1080p)",
     "group": "News | International",
-    "tvg_id": "AlJazeeraChannel.qa"
+    "tvg_id": "AbanteTV.ph@HD"
+  },
+  {
+    "name": "Bilyonaryo News Channel (1080p) [Geo-blocked]",
+    "group": "News | International",
+    "tvg_id": "BilyonaryoNewsChannel.ph@SD"
   },
   {
     "name": "Canal 33 Tijuana (720p)",
@@ -1195,24 +1225,9 @@
     "tvg_id": "4f059328-a08e-41c0-aa0e-fb11eb69da7e"
   },
   {
-    "name": "DW \u0627\u0644\u0639\u0631\u0628\u064a\u0629",
-    "group": "News | International",
-    "tvg_id": "DWArabic.de"
-  },
-  {
-    "name": "First Channel News (1080p)",
-    "group": "News | International",
-    "tvg_id": "FirstChannelNews.am@SD"
-  },
-  {
     "name": "LN24SA (1080p)",
     "group": "News | International",
     "tvg_id": "LN24SA.za@SD"
-  },
-  {
-    "name": "Medi1TV Maghreb (1080p)",
-    "group": "News | International",
-    "tvg_id": "Medi1TVMaghreb.ma@SD"
   },
   {
     "name": "Meganoticias Ahora (1080p)",
@@ -1220,19 +1235,19 @@
     "tvg_id": "MeganoticiasAhora.cl@SD"
   },
   {
+    "name": "Mihan TV",
+    "group": "News | International",
+    "tvg_id": "MihanTV.ir@SD"
+  },
+  {
     "name": "NowMedia Television (1080p)",
     "group": "News | International",
     "tvg_id": "NowMediaTelevision.us@HD"
   },
   {
-    "name": "Salem News Channel (1080p)",
+    "name": "Salem News Channel (1080p) [Geo-blocked]",
     "group": "News | International",
     "tvg_id": "SalemNewsChannel.us@SD"
-  },
-  {
-    "name": "Sky News Arabia Vertical (1080p)",
-    "group": "News | International",
-    "tvg_id": "SkyNewsArabiaVertical.ae@HD"
   },
   {
     "name": "UN Web TV (540p)",
@@ -1245,14 +1260,14 @@
     "tvg_id": "VEJAPlusTV.br@HD"
   },
   {
-    "name": "Abante TV (1080p)",
-    "group": "News | International",
-    "tvg_id": "AbanteTV.ph@HD"
-  },
-  {
     "name": "Acustik TV (720p)",
     "group": "News | International",
     "tvg_id": "AcustikTV.mx@SD"
+  },
+  {
+    "name": "Al Jazeera Mubasher 24 (1080p)",
+    "group": "News | International",
+    "tvg_id": "AlJazeeraMubasher24.qa@SD"
   },
   {
     "name": "Al Jazeera Mubasher Broadcast 2 (1080p)",
@@ -1260,14 +1275,14 @@
     "tvg_id": "AlJazeeraMubasherBroadcast2.qa@SD"
   },
   {
+    "name": "Al Jazeera \u0627\u0644\u0639\u0631\u0628\u064a\u0629",
+    "group": "News | International",
+    "tvg_id": "AlJazeeraChannel.qa"
+  },
+  {
     "name": "Al Mashhad (1080p)",
     "group": "News | International",
     "tvg_id": "AlMashhad.ae@SD"
-  },
-  {
-    "name": "Al Yaum TV (1080p)",
-    "group": "News | International",
-    "tvg_id": "AlYaumTV.ae@SD"
   },
   {
     "name": "AMX Noticias (720p) [Not 24/7]",
@@ -1285,9 +1300,9 @@
     "tvg_id": "(no tvg-id)"
   },
   {
-    "name": "Bilyonaryo News Channel (1080p) [Geo-blocked]",
+    "name": "Asharq Radio (1080p)",
     "group": "News | International",
-    "tvg_id": "BilyonaryoNewsChannel.ph@SD"
+    "tvg_id": "AsharqRadio.sa@SD"
   },
   {
     "name": "Brian TV (720p) [Not 24/7]",
@@ -1300,19 +1315,14 @@
     "tvg_id": "Canal38.br@SD"
   },
   {
-    "name": "Canal E (720p)",
-    "group": "News | International",
-    "tvg_id": "CanalE.ar@SD"
-  },
-  {
-    "name": "Europe 1 TV (1080p)",
-    "group": "News | International",
-    "tvg_id": "Europe1TV.fr@HD"
-  },
-  {
     "name": "Expressen TV (1080p)",
     "group": "News | International",
     "tvg_id": "ExpressenTV.se@SD"
+  },
+  {
+    "name": "First Channel News (1080p)",
+    "group": "News | International",
+    "tvg_id": "FirstChannelNews.am@SD"
   },
   {
     "name": "Free Speech TV (720p)",
@@ -1340,14 +1350,24 @@
     "tvg_id": "KurdsatNews.iq@SD"
   },
   {
-    "name": "Mihan TV",
+    "name": "Medi1TV Maghreb (1080p)",
     "group": "News | International",
-    "tvg_id": "MihanTV.ir@SD"
+    "tvg_id": "Medi1TVMaghreb.ma@SD"
   },
   {
-    "name": "Mirame TV (1080p)",
+    "name": "Mega News",
     "group": "News | International",
-    "tvg_id": "MirameTV.es@SD"
+    "tvg_id": "MegaChannel.gr"
+  },
+  {
+    "name": "Mekameleen TV (1080p)",
+    "group": "News | International",
+    "tvg_id": "MekameleenTV.tr@SD"
+  },
+  {
+    "name": "Naftemporiki TV (1080p)",
+    "group": "News | International",
+    "tvg_id": "NaftemporikiTV.gr@HD"
   },
   {
     "name": "Plena TV (720p)",
@@ -1355,19 +1375,19 @@
     "tvg_id": "PlenaTV.br@SD"
   },
   {
-    "name": "RCV TV (712p)",
+    "name": "Red TV Lebanon (1080p)",
     "group": "News | International",
-    "tvg_id": "RCVTV.hn@SD"
-  },
-  {
-    "name": "Redseat The First (720p)",
-    "group": "News | International",
-    "tvg_id": "RedseatTheFirst.us@SD"
+    "tvg_id": "RedTVLebanon.lb@HD"
   },
   {
     "name": "Shams TV (Iraq) (1080p)",
     "group": "News | International",
     "tvg_id": "ShamsTV.iq@SD"
+  },
+  {
+    "name": "Sky News Arabia Vertical (1080p)",
+    "group": "News | International",
+    "tvg_id": "SkyNewsArabiaVertical.ae@HD"
   },
   {
     "name": "Sterk TV (1080p)",
@@ -1395,6 +1415,16 @@
     "tvg_id": "3CatInfo.es@SD"
   },
   {
+    "name": "4Dmas Noticias TV (1080p) [Not 24/7]",
+    "group": "News | International",
+    "tvg_id": "4DmasNoticiasTV.py@SD"
+  },
+  {
+    "name": "24 Horas Catalunya (720p)",
+    "group": "News | International",
+    "tvg_id": "24HorasCatalunya.es@SD"
+  },
+  {
     "name": "A24 Paraguay (1080p)",
     "group": "News | International",
     "tvg_id": "A24Paraguay.py@SD"
@@ -1410,19 +1440,14 @@
     "tvg_id": "AfricanewsFrench.fr@SD"
   },
   {
-    "name": "Al Jazeera Mubasher 24 (1080p)",
-    "group": "News | International",
-    "tvg_id": "AlJazeeraMubasher24.qa@SD"
-  },
-  {
     "name": "Al Najah News (720p)",
     "group": "News | International",
     "tvg_id": "AlNajahNews.ps@SD"
   },
   {
-    "name": "Asharq Radio (1080p)",
+    "name": "Al Yaum TV (1080p)",
     "group": "News | International",
-    "tvg_id": "AsharqRadio.sa@SD"
+    "tvg_id": "AlYaumTV.ae@SD"
   },
   {
     "name": "Atacama Noticias (720p) [Not 24/7]",
@@ -1435,9 +1460,24 @@
     "tvg_id": "AtlanticoTelevision.es@HD"
   },
   {
+    "name": "Canal 24 Horas Canarias (720p)",
+    "group": "News | International",
+    "tvg_id": "24HorasCanarias.es@SD"
+  },
+  {
+    "name": "Canal E (720p)",
+    "group": "News | International",
+    "tvg_id": "CanalE.ar@SD"
+  },
+  {
     "name": "Catamarca TV (720p)",
     "group": "News | International",
     "tvg_id": "CatamarcaTV.ar@SD"
+  },
+  {
+    "name": "Channel8 (720p)",
+    "group": "News | International",
+    "tvg_id": "Channel8.iq@SD"
   },
   {
     "name": "Channel 24 (1080p)",
@@ -1468,6 +1508,16 @@
     "name": "Etna Espresso Channel (720p)",
     "group": "News | International",
     "tvg_id": "EtnaEspressoChannel.it@SD"
+  },
+  {
+    "name": "Europe 1 TV (1080p)",
+    "group": "News | International",
+    "tvg_id": "Europe1TV.fr@HD"
+  },
+  {
+    "name": "Filinfo TV (720p)",
+    "group": "News | International",
+    "tvg_id": "FilinfoTV.bf@SD"
   },
   {
     "name": "Finans Turk TV (720p)",
@@ -1510,29 +1560,29 @@
     "tvg_id": "LiraTV.it@SD"
   },
   {
-    "name": "Mega News",
-    "group": "News | International",
-    "tvg_id": "MegaChannel.gr"
-  },
-  {
-    "name": "Mekameleen TV (1080p)",
-    "group": "News | International",
-    "tvg_id": "MekameleenTV.tr@SD"
-  },
-  {
     "name": "Miracle Channel (1080p)",
     "group": "News | International",
     "tvg_id": "MiracleChannel.se@SD"
   },
   {
-    "name": "Naftemporiki TV (1080p)",
+    "name": "Mirame TV (1080p)",
     "group": "News | International",
-    "tvg_id": "NaftemporikiTV.gr@HD"
+    "tvg_id": "MirameTV.es@SD"
+  },
+  {
+    "name": "NAN TV",
+    "group": "News | International",
+    "tvg_id": "NANTV.bd@SD"
   },
   {
     "name": "NCTV (1080p)",
     "group": "News | International",
     "tvg_id": "NCTV.cl@SD"
+  },
+  {
+    "name": "Newsmax Balkans (1080p)",
+    "group": "News | International",
+    "tvg_id": "NewsmaxBalkans.ba@SD"
   },
   {
     "name": "Noticiero 90 Minutos (1080p)",
@@ -1550,14 +1600,14 @@
     "tvg_id": "ObservatorNews.ro@SD"
   },
   {
-    "name": "Red TV Lebanon (1080p)",
+    "name": "SABC Lehae [Geo-blocked]",
     "group": "News | International",
-    "tvg_id": "RedTVLebanon.lb@HD"
+    "tvg_id": "SABCLehae.za@SD"
   },
   {
-    "name": "RSelvaTV (720p)",
+    "name": "SABC News (720p) [Geo-blocked]",
     "group": "News | International",
-    "tvg_id": "RSelvaTV.pe@SD"
+    "tvg_id": "SABCNews.za@SD"
   },
   {
     "name": "SBT News (720p)",
@@ -1590,14 +1640,14 @@
     "tvg_id": "SucesoTV.py@SD"
   },
   {
-    "name": "T13 En Vivo (1080p)",
+    "name": "Times Brasil (720p)",
     "group": "News | International",
-    "tvg_id": "T13EnVivo.cl@SD"
+    "tvg_id": "TimesBrasil.br@SD"
   },
   {
-    "name": "TOI Global (1080p)",
+    "name": "Tolk (720p)",
     "group": "News | International",
-    "tvg_id": "TOIGlobal.in@SD"
+    "tvg_id": "Tolk.ru@HD"
   },
   {
     "name": "TV Sim Colatina (720p)",
@@ -1640,6 +1690,16 @@
     "tvg_id": "CitricoTV.do@SD"
   },
   {
+    "name": "Latina Noticias 24/7 (1080p)",
+    "group": "News | International",
+    "tvg_id": "LatinaNoticias247.pe@SD"
+  },
+  {
+    "name": "TVN24 (720p) [Not 24/7]",
+    "group": "News | International",
+    "tvg_id": "TVN24.do@SD"
+  },
+  {
     "name": "ACN TV (1080p)",
     "group": "News | International",
     "tvg_id": "ACNTV.cm@SD"
@@ -1648,11 +1708,6 @@
     "name": "Big TV 24x7 (576i)",
     "group": "News | International",
     "tvg_id": "BigTV24x7.in@SD"
-  },
-  {
-    "name": "Buendia TV (1080p)",
-    "group": "News | International",
-    "tvg_id": "BuendiaTV.hn@SD"
   },
   {
     "name": "Canal Sur Noticias",
@@ -1675,9 +1730,9 @@
     "tvg_id": "EuroTV.gr@SD"
   },
   {
-    "name": "Newsmax Balkans (1080p)",
+    "name": "News24 World",
     "group": "News | International",
-    "tvg_id": "NewsmaxBalkans.ba@SD"
+    "tvg_id": "News24World.au@SD"
   },
   {
     "name": "PSN (288p)",
@@ -1695,14 +1750,14 @@
     "tvg_id": "UNETV.hn@SD"
   },
   {
-    "name": "24 Horas Catalunya (720p)",
+    "name": "VTV (Maldives)",
     "group": "News | International",
-    "tvg_id": "24HorasCatalunya.es@SD"
+    "tvg_id": "VTV.mv@SD"
   },
   {
-    "name": "24 Kanal (720p)",
+    "name": "Advocate Broadcasting Network (576p)",
     "group": "News | International",
-    "tvg_id": "24Kanal.ua@SD"
+    "tvg_id": "AdvocateBroadcastingNetwork.ng@SD"
   },
   {
     "name": "Africa 24 English (1080p)",
@@ -1730,11 +1785,6 @@
     "tvg_id": "Carivision.do@SD"
   },
   {
-    "name": "Channel8 (720p)",
-    "group": "News | International",
-    "tvg_id": "Channel8.iq@SD"
-  },
-  {
     "name": "Contivision (720p)",
     "group": "News | International",
     "tvg_id": "Contivision.cl@SD"
@@ -1748,16 +1798,6 @@
     "name": "Dong Nai TV 1 (1080p)",
     "group": "News | International",
     "tvg_id": "DongNaiTV1.vn@SD"
-  },
-  {
-    "name": "Euronews (720p)",
-    "group": "News | International",
-    "tvg_id": "Euronews.pl@FAST"
-  },
-  {
-    "name": "Euronews Greek (720p)",
-    "group": "News | International",
-    "tvg_id": "EuronewsGreek.fr@SD"
   },
   {
     "name": "Extra ProNews (576p)",
@@ -1810,9 +1850,9 @@
     "tvg_id": "PalestineAlYawm.lb@SD"
   },
   {
-    "name": "Panorama TV (720p)",
+    "name": "PBO (720p)",
     "group": "News | International",
-    "tvg_id": "PanoramaTV.al@SD"
+    "tvg_id": "PBO.pe@SD"
   },
   {
     "name": "Qosqo Times (720p)",
@@ -1820,19 +1860,24 @@
     "tvg_id": "QosqoTimes.pe@SD"
   },
   {
-    "name": "SABC Lehae [Geo-blocked]",
+    "name": "RCV TV (712p)",
     "group": "News | International",
-    "tvg_id": "SABCLehae.za@SD"
+    "tvg_id": "RCVTV.hn@SD"
   },
   {
-    "name": "SABC News (720p) [Geo-blocked]",
+    "name": "Redseat The First (720p)",
     "group": "News | International",
-    "tvg_id": "SABCNews.za@SD"
+    "tvg_id": "RedseatTheFirst.us@SD"
   },
   {
-    "name": "Sky News Extra 1 (540p)",
+    "name": "RSelvaTV (720p)",
     "group": "News | International",
-    "tvg_id": "SkyNewsExtra1.au@SD"
+    "tvg_id": "RSelvaTV.pe@SD"
+  },
+  {
+    "name": "T13 En Vivo (1080p)",
+    "group": "News | International",
+    "tvg_id": "T13EnVivo.cl@SD"
   },
   {
     "name": "Telegela 647 (720p)",
@@ -1840,14 +1885,9 @@
     "tvg_id": "Telegela647.it@SD"
   },
   {
-    "name": "Times Brasil (720p)",
+    "name": "TOI Global (1080p)",
     "group": "News | International",
-    "tvg_id": "TimesBrasil.br@SD"
-  },
-  {
-    "name": "Tolk (720p)",
-    "group": "News | International",
-    "tvg_id": "Tolk.ru@HD"
+    "tvg_id": "TOIGlobal.in@SD"
   },
   {
     "name": "TVideoNews (720p) [Not 24/7]",
@@ -1860,19 +1900,14 @@
     "tvg_id": "UzReportTV.uz@SD"
   },
   {
+    "name": "Weathernews (720p)",
+    "group": "News | International",
+    "tvg_id": "Weathernews.jp@SD"
+  },
+  {
     "name": "\u0110\u1ed3ng Nai 1 (480p) [Not 24/7]",
     "group": "News | International",
     "tvg_id": "DongNaiTV1.vn@SD"
-  },
-  {
-    "name": "Almeria 24h TV (1080p)",
-    "group": "News | International",
-    "tvg_id": "Almeria24hTV.es@SD"
-  },
-  {
-    "name": "Canal 24 Horas Canarias (720p)",
-    "group": "News | International",
-    "tvg_id": "24HorasCanarias.es@SD"
   },
   {
     "name": "Conecta2TV (720p) [Not 24/7]",
@@ -1885,24 +1920,9 @@
     "tvg_id": "ElCentroTV.cl@SD"
   },
   {
-    "name": "Filinfo TV (720p)",
+    "name": "El Pinguino TV (720p)",
     "group": "News | International",
-    "tvg_id": "FilinfoTV.bf@SD"
-  },
-  {
-    "name": "Latina Noticias 24/7 (1080p)",
-    "group": "News | International",
-    "tvg_id": "LatinaNoticias247.pe@SD"
-  },
-  {
-    "name": "NAN TV",
-    "group": "News | International",
-    "tvg_id": "NANTV.bd@SD"
-  },
-  {
-    "name": "PBO (1080p)",
-    "group": "News | International",
-    "tvg_id": "PBO.pe@SD"
+    "tvg_id": "ElPinguinoTV.cl@SD"
   },
   {
     "name": "Prensa Latina TV (1080p)",
@@ -1910,9 +1930,19 @@
     "tvg_id": "PrensaLatinaTV.cu@SD"
   },
   {
+    "name": "RT Balkan (1080p)",
+    "group": "News | International",
+    "tvg_id": "RTBalkan.ru@SD"
+  },
+  {
     "name": "Unifranz (720p)",
     "group": "News | International",
     "tvg_id": "Unifranz.bo@HD"
+  },
+  {
+    "name": "Voice of Lebanon (1080p)",
+    "group": "News | International",
+    "tvg_id": "VoiceofLebanon.lb@SD"
   },
   {
     "name": "Haiti News Channel (1080p) [Not 24/7]",
@@ -1950,14 +1980,39 @@
     "tvg_id": "AntikInfoTV.sk@HD"
   },
   {
+    "name": "Balafon TV [Geo-blocked]",
+    "group": "News | International",
+    "tvg_id": "BalafonTV.cm@SD"
+  },
+  {
+    "name": "Buendia TV (1080p)",
+    "group": "News | International",
+    "tvg_id": "BuendiaTV.hn@SD"
+  },
+  {
     "name": "De Ultimo Minuto TV",
     "group": "News | International",
     "tvg_id": "DeUltimoMinutoTV.do@SD"
   },
   {
+    "name": "DVB TV (720p) [Geo-blocked]",
+    "group": "News | International",
+    "tvg_id": "DVBTV.mm@SD"
+  },
+  {
+    "name": "Ecotel TV (720p)",
+    "group": "News | International",
+    "tvg_id": "EcotelTV.ec@SD"
+  },
+  {
     "name": "Euronews Romania (576p)",
     "group": "News | International",
     "tvg_id": "EuronewsRomania.ro@SD"
+  },
+  {
+    "name": "FZTV-1 News \u65b0\u95fb\u7efc\u5408\u9891\u9053",
+    "group": "News | International",
+    "tvg_id": "FZTV1.cn"
   },
   {
     "name": "IraneFarda TV (720p)",
@@ -1968,16 +2023,6 @@
     "name": "Kapaz TV",
     "group": "News | International",
     "tvg_id": "KapazTV.az@SD"
-  },
-  {
-    "name": "like Gecko) Chrome/149.0.0.0 Safari/537.3\" group-title=\"News\",Euronews Bulgaria",
-    "group": "News | International",
-    "tvg_id": "EuronewsBulgaria.bg@SD"
-  },
-  {
-    "name": "Madhimugam TV (576p)",
-    "group": "News | International",
-    "tvg_id": "MadhimugamTV.in@SD"
   },
   {
     "name": "Mercurio Noticias",
@@ -1995,9 +2040,9 @@
     "tvg_id": "MoonTV.in@SD"
   },
   {
-    "name": "News24 World",
+    "name": "Newsmax Polska (576i)",
     "group": "News | International",
-    "tvg_id": "News24World.au@SD"
+    "tvg_id": "NewsmaxPolska.pl@SD"
   },
   {
     "name": "Norte Informativo TV (240p)",
@@ -2025,14 +2070,19 @@
     "tvg_id": "PuranoticiaTV.cl@SD"
   },
   {
+    "name": "Quantica TV",
+    "group": "News | International",
+    "tvg_id": "QuanticaTV.ar@SD"
+  },
+  {
     "name": "RTU (1080p)",
     "group": "News | International",
     "tvg_id": "RTU.ec@SD"
   },
   {
-    "name": "TVK Stella (576p)",
+    "name": "Top News (720p)",
     "group": "News | International",
-    "tvg_id": "TVKStella.pl@SD"
+    "tvg_id": "TopNews.th@SD"
   },
   {
     "name": "Vergina TV (1080p)",
@@ -2045,14 +2095,19 @@
     "tvg_id": "VestiFM.ru@HD"
   },
   {
+    "name": "VIVE TV (1080p)",
+    "group": "News | International",
+    "tvg_id": "VIVETV.ar@HD"
+  },
+  {
     "name": "VNP",
     "group": "News | International",
     "tvg_id": "VNP.pe@SD"
   },
   {
-    "name": "AL24 News",
+    "name": "News24 Weather",
     "group": "News | International",
-    "tvg_id": "AL24News.dz@SD"
+    "tvg_id": "News24Weather.au@SD"
   },
   {
     "name": "RDN (1080p) [Not 24/7]",
@@ -2075,9 +2130,9 @@
     "tvg_id": ""
   },
   {
-    "name": "Advocate Broadcasting Network (576p)",
+    "name": "24 Kanal (720p)",
     "group": "News | International",
-    "tvg_id": "AdvocateBroadcastingNetwork.ng@SD"
+    "tvg_id": "24Kanal.ua@SD"
   },
   {
     "name": "CCTV+ 2 (600p) [Not 24/7]",
@@ -2093,6 +2148,16 @@
     "name": "D\u0130M TV (720p) [Geo-blocked]",
     "group": "News | International",
     "tvg_id": "DimTV.tr@SD"
+  },
+  {
+    "name": "Euronews (720p)",
+    "group": "News | International",
+    "tvg_id": "Euronews.pl@FAST"
+  },
+  {
+    "name": "Euronews Greek (720p)",
+    "group": "News | International",
+    "tvg_id": "EuronewsGreek.fr@SD"
   },
   {
     "name": "Lenca TV (720p) [Not 24/7]",
@@ -2115,6 +2180,11 @@
     "tvg_id": "MaanTV.ps@SD"
   },
   {
+    "name": "Madhimugam TV (576p)",
+    "group": "News | International",
+    "tvg_id": "MadhimugamTV.in@SD"
+  },
+  {
     "name": "News Central",
     "group": "News | International",
     "tvg_id": "NewsCentral.ng@SD"
@@ -2128,6 +2198,11 @@
     "name": "News Live Bangla (576p)",
     "group": "News | International",
     "tvg_id": "NewsLiveBangla.in@SD"
+  },
+  {
+    "name": "Sky News Extra 1 (540p)",
+    "group": "News | International",
+    "tvg_id": "SkyNewsExtra1.au@SD"
   },
   {
     "name": "Sky News Extra 2 (540p) [Not 24/7]",
@@ -2150,19 +2225,9 @@
     "tvg_id": "UN24.ve@untv720"
   },
   {
-    "name": "Weathernews (720p)",
-    "group": "News | International",
-    "tvg_id": "Weathernews.jp@SD"
-  },
-  {
     "name": "Haber61 TV (720p) [Not 24/7]",
     "group": "News | International",
     "tvg_id": "Haber61TV.tr@SD"
-  },
-  {
-    "name": "I News (1080p)",
-    "group": "News | International",
-    "tvg_id": "INews.iq@SD"
   },
   {
     "name": "Life TV (Turkiye) (720p) [Not 24/7]",
@@ -2185,14 +2250,9 @@
     "tvg_id": "SK1.ua@SD"
   },
   {
-    "name": "Super Express TV (1080p)",
+    "name": "ADN TV (720p)",
     "group": "News | International",
-    "tvg_id": "SuperExpressTV.pl@FAST"
-  },
-  {
-    "name": "Voice of Lebanon (1080p)",
-    "group": "News | International",
-    "tvg_id": "VoiceofLebanon.lb@SD"
+    "tvg_id": "ADNTV.cl@SD"
   },
   {
     "name": "Altaghier TV (1080p)",
@@ -2205,19 +2265,9 @@
     "tvg_id": "ApostropheTV.ua@SD"
   },
   {
-    "name": "Balafon TV [Geo-blocked]",
-    "group": "News | International",
-    "tvg_id": "BalafonTV.cm@SD"
-  },
-  {
     "name": "Benin Web TV (720p)",
     "group": "News | International",
     "tvg_id": "BeninWebTV.bj@SD"
-  },
-  {
-    "name": "BTB Info (1080p)",
-    "group": "News | International",
-    "tvg_id": "BTBInfo.pl@SD"
   },
   {
     "name": "Canal TDC",
@@ -2235,9 +2285,9 @@
     "tvg_id": "DottoTV.ro@SD"
   },
   {
-    "name": "Ecotel TV (720p)",
+    "name": "Ekushey TV (480p)",
     "group": "News | International",
-    "tvg_id": "EcotelTV.ec@SD"
+    "tvg_id": "EkusheyTV.bd@SD"
   },
   {
     "name": "For You TV",
@@ -2245,14 +2295,9 @@
     "tvg_id": "ForYouTV.cm@SD"
   },
   {
-    "name": "FZTV-1 News \u65b0\u95fb\u7efc\u5408\u9891\u9053",
+    "name": "like Gecko) Chrome/149.0.0.0 Safari/537.3\" group-title=\"News\",Euronews Bulgaria",
     "group": "News | International",
-    "tvg_id": "FZTV1.cn"
-  },
-  {
-    "name": "Lanzhou Comprehensive News Channel",
-    "group": "News | International",
-    "tvg_id": "LanzhouComprehensiveNewsChannel.cn@SD"
+    "tvg_id": "EuronewsBulgaria.bg@SD"
   },
   {
     "name": "like Gecko) Chrome/155.0.0.0 Safari/537.36 Edg/155.0.0.0\" group-title=\"News\",Antena 3 CNN (1080p)",
@@ -2285,11 +2330,6 @@
     "tvg_id": "News1.th@SD"
   },
   {
-    "name": "Newsmax Polska (576i)",
-    "group": "News | International",
-    "tvg_id": "NewsmaxPolska.pl@SD"
-  },
-  {
     "name": "PROTV News (1080p)",
     "group": "News | International",
     "tvg_id": "PROTVNews.ro@SD"
@@ -2305,19 +2345,19 @@
     "tvg_id": "RepublikaNewsTV.ro@SD"
   },
   {
+    "name": "Sahara 24 (1080p)",
+    "group": "News | International",
+    "tvg_id": "Sahara24.mr@HD"
+  },
+  {
     "name": "Seraj TV (1080i)",
     "group": "News | International",
     "tvg_id": "SerajTV.ps@SD"
   },
   {
-    "name": "TeleMoldova + [Geo-blocked]",
+    "name": "TVK Stella (576p)",
     "group": "News | International",
-    "tvg_id": "TeleMoldovaPlus.ro@SD"
-  },
-  {
-    "name": "Top News (720p)",
-    "group": "News | International",
-    "tvg_id": "TopNews.th@SD"
+    "tvg_id": "TVKStella.pl@SD"
   },
   {
     "name": "VR Live (720p)",
@@ -2325,19 +2365,19 @@
     "tvg_id": "VRLive.in@SD"
   },
   {
-    "name": "VTV (Maldives)",
-    "group": "News | International",
-    "tvg_id": "VTV.mv@SD"
-  },
-  {
     "name": "7 Info",
     "group": "News | International",
     "tvg_id": "7Info.ci@SD"
   },
   {
-    "name": "DVB TV (720p) [Geo-blocked]",
+    "name": "AL24 News",
     "group": "News | International",
-    "tvg_id": "DVBTV.mm@SD"
+    "tvg_id": "AL24News.dz@SD"
+  },
+  {
+    "name": "CNEWS PRIME (1080p)",
+    "group": "News | International",
+    "tvg_id": "CNEWSPRIME.fr@HD"
   },
   {
     "name": "J3NEWS TV",
@@ -2348,16 +2388,6 @@
     "name": "Multivision Federal",
     "group": "News | International",
     "tvg_id": "MultivisionFederal.ar@SD"
-  },
-  {
-    "name": "News24 Weather",
-    "group": "News | International",
-    "tvg_id": "News24Weather.au@SD"
-  },
-  {
-    "name": "Quantica TV",
-    "group": "News | International",
-    "tvg_id": "QuanticaTV.ar@SD"
   },
   {
     "name": "Radio Ancon (720p)",
@@ -2375,17 +2405,7 @@
     "tvg_id": "SuaraSurabayaVisualRadio.id@Surabaya"
   },
   {
-    "name": "VIVE TV (1080p)",
-    "group": "News | International",
-    "tvg_id": "VIVETV.ar@HD"
-  },
-  {
     "name": "Breaking News",
-    "group": "News | International",
-    "tvg_id": ""
-  },
-  {
-    "name": "Jago News 24",
     "group": "News | International",
     "tvg_id": ""
   },
@@ -2405,14 +2425,14 @@
     "tvg_id": "PervyyRespublikanskiy.ru@SD"
   },
   {
-    "name": "RT Balkan (1080p)",
+    "name": "Super Express TV (1080p)",
     "group": "News | International",
-    "tvg_id": "RTBalkan.ru@SD"
+    "tvg_id": "SuperExpressTV.pl@FAST"
   },
   {
-    "name": "ADN TV (720p)",
+    "name": "TV Brusque (720p)",
     "group": "News | International",
-    "tvg_id": "ADNTV.cl@SD"
+    "tvg_id": "TVBrusque.br@SD"
   },
   {
     "name": "Chuxiong News Channel [Not 24/7]",
@@ -2420,9 +2440,9 @@
     "tvg_id": "ChuxiongNewsChannel.cn@SD"
   },
   {
-    "name": "Ekushey TV (480p)",
+    "name": "Eagle News HD",
     "group": "News | International",
-    "tvg_id": "EkusheyTV.bd@SD"
+    "tvg_id": "EagleNews.mn"
   },
   {
     "name": "Harbin Comprehensive News Channel",
@@ -2435,24 +2455,24 @@
     "tvg_id": "InformatiaTV.ro@SD"
   },
   {
+    "name": "Lanzhou Comprehensive News Channel",
+    "group": "News | International",
+    "tvg_id": "LanzhouComprehensiveNewsChannel.cn@SD"
+  },
+  {
     "name": "Canal Metropolitano de Noticias",
     "group": "News | International",
     "tvg_id": "CanalMetropolitanodeNoticias.br@SD"
   },
   {
+    "name": "Jingmen Comprehensive News Channel",
+    "group": "News | International",
+    "tvg_id": "JingmenComprehensiveNewsChannel.cn@SD"
+  },
+  {
     "name": "QTV-1",
     "group": "News | International",
     "tvg_id": "QTV1.cn@SD"
-  },
-  {
-    "name": "Sahara 24 (1080p)",
-    "group": "News | International",
-    "tvg_id": "Sahara24.mr@HD"
-  },
-  {
-    "name": "TCM 10 HD (1080p)",
-    "group": "News | International",
-    "tvg_id": "TCM10HD.br@SD"
   },
   {
     "name": "IN | ABP Ananda",
@@ -2475,28 +2495,8 @@
     "tvg_id": "TelevisiondelEste.do@SD"
   },
   {
-    "name": "Breaking News by LeadStory (1080p)",
-    "group": "News | International",
-    "tvg_id": ""
-  },
-  {
     "name": "City News 24/7",
     "group": "News | International",
     "tvg_id": ""
-  },
-  {
-    "name": "TV Brusque (720p)",
-    "group": "News | International",
-    "tvg_id": "TVBrusque.br@SD"
-  },
-  {
-    "name": "IN | Zee 24 Ghanta",
-    "group": "News | International",
-    "tvg_id": ""
-  },
-  {
-    "name": "Govorit Moskva (720p)",
-    "group": "News | International",
-    "tvg_id": "GovoritMoskva.ru@SD"
   }
 ]
