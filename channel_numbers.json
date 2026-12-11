@@ -1,7 +1,7 @@
 {
   "(no tvg-id)": {
-    "group": "News | International",
-    "number": 2614
+    "group": "Canada | General & News",
+    "number": 3427
   },
   "(no tvg-id)#10": {
     "group": "Music",
@@ -44,8 +44,8 @@
     "number": 30713
   },
   "(no tvg-id)#2": {
-    "group": "Canada | General & News",
-    "number": 3427
+    "group": "Canada | Sports & Regional",
+    "number": 4001
   },
   "(no tvg-id)#20": {
     "group": "Music",
@@ -60,16 +60,16 @@
     "number": 30791
   },
   "(no tvg-id)#3": {
-    "group": "Canada | Sports & Regional",
-    "number": 4001
+    "group": "India | Hindi & General",
+    "number": 16700
   },
   "(no tvg-id)#4": {
     "group": "India | Hindi & General",
     "number": 16545
   },
   "(no tvg-id)#5": {
-    "group": "India | Hindi & General",
-    "number": 16768
+    "group": "Music",
+    "number": 30798
   },
   "(no tvg-id)#6": {
     "group": "Music",
@@ -398,6 +398,10 @@
   "4TVNews.in@SD#2": {
     "group": "India | Hindi & General",
     "number": 16477
+  },
+  "4Y.lv@SD": {
+    "group": "Movies",
+    "number": 24661
   },
   "4d5c3f29-c835-4920-8fa0-c0bafeaa31ed": {
     "group": "Movies",
@@ -1975,6 +1979,10 @@
     "group": "Movies",
     "number": 24604
   },
+  "AMCEurope.uk@Ukraine": {
+    "group": "Movies",
+    "number": 24662
+  },
   "AMCLatinAmerica.us@Brazil": {
     "group": "USA | Networks & Entertainment",
     "number": 5960
@@ -2154,6 +2162,10 @@
   "ATXN3.us@SD": {
     "group": "USA | Networks & Entertainment",
     "number": 5267
+  },
+  "AVI.us@SD": {
+    "group": "USA | Networks & Entertainment",
+    "number": 5996
   },
   "AVIRewind.us@SD": {
     "group": "Movies",
@@ -2798,6 +2810,10 @@
   "AlwaysFunnyVideos.us@SD": {
     "group": "USA | Networks & Entertainment",
     "number": 5470
+  },
+  "AlzargaTV.sd@SD": {
+    "group": "News | International",
+    "number": 2620
   },
   "AmazingDiscoveriesTV.ca@SD": {
     "group": "Canada | General & News",
@@ -3502,6 +3518,10 @@
   "BTV.id@SD": {
     "group": "News | International",
     "number": 2145
+  },
+  "BTVNews.kh@SD": {
+    "group": "News | International",
+    "number": 2619
   },
   "BUTV10.us@SD": {
     "group": "USA | Networks & Entertainment",
@@ -6204,8 +6224,8 @@
     "number": 2348
   },
   "DailyPostTV.in@SD": {
-    "group": "News | International",
-    "number": 2617
+    "group": "India | Hindi & General",
+    "number": 16768
   },
   "DailyPostTV.in@SD#2": {
     "group": "India | Hindi & General",
@@ -6775,6 +6795,10 @@
     "group": "Movies",
     "number": 24011
   },
+  "EchoroukNews.dz@SD": {
+    "group": "News | International",
+    "number": 2614
+  },
   "EcotelTV.ec@SD": {
     "group": "News | International",
     "number": 2478
@@ -6818,6 +6842,10 @@
   "ElRadio9090FM.eg@SD": {
     "group": "Music",
     "number": 30323
+  },
+  "ElSolNetworkTV.ec@SD": {
+    "group": "Music",
+    "number": 30799
   },
   "ElbesharaGTV.us@SD": {
     "group": "USA | Networks & Entertainment",
@@ -7447,6 +7475,18 @@
     "group": "Live Sports",
     "number": 1210
   },
+  "FXM.us@East": {
+    "group": "Movies",
+    "number": 24663
+  },
+  "FXX.us@East": {
+    "group": "USA | Networks & Entertainment",
+    "number": 5997
+  },
+  "FYI.us@East": {
+    "group": "USA | Networks & Entertainment",
+    "number": 5998
+  },
   "FZTV1.cn": {
     "group": "News | International",
     "number": 2446
@@ -7622,6 +7662,10 @@
   "FilmPlus.cz@SD": {
     "group": "Movies",
     "number": 24278
+  },
+  "FilmPlus.hu@SD": {
+    "group": "Movies",
+    "number": 24657
   },
   "FilmRiseForensicFiles.us@SD": {
     "group": "Movies",
@@ -8762,6 +8806,10 @@
   "HopeChannelNorthAmerica.us@SD": {
     "group": "USA | Networks & Entertainment",
     "number": 5118
+  },
+  "HorizonsWild.us@SD": {
+    "group": "USA | Documentary & Lifestyle",
+    "number": 14073
   },
   "HornbillTV.in@SD": {
     "group": "News | International",
@@ -10623,6 +10671,10 @@
     "group": "News | International",
     "number": 2295
   },
+  "LifetimeMovies.us@East": {
+    "group": "Movies",
+    "number": 24658
+  },
   "LifevisionTV.us@SD": {
     "group": "USA | Networks & Entertainment",
     "number": 5861
@@ -10783,6 +10835,10 @@
     "group": "Live Sports",
     "number": 1445
   },
+  "M6International.fr@SD": {
+    "group": "Canada | General & News",
+    "number": 3430
+  },
   "M6Music.fr@SD": {
     "group": "Music",
     "number": 30342
@@ -10862,6 +10918,10 @@
   "MEGOGOSport.ua@SD": {
     "group": "Live Sports",
     "number": 1520
+  },
+  "MGGTV.fr@SD": {
+    "group": "Live Sports",
+    "number": 1328
   },
   "MHOne.in@SD": {
     "group": "India | Punjabi & Regional",
@@ -11726,6 +11786,22 @@
   "MelodyFM.jo@SD": {
     "group": "Music",
     "number": 30121
+  },
+  "MemoriasTVClassic.co@SD": {
+    "group": "Music",
+    "number": 30802
+  },
+  "MemoriasTVFilm.co@SD": {
+    "group": "Movies",
+    "number": 24659
+  },
+  "MemoriasTVTropical.co@SD": {
+    "group": "Music",
+    "number": 30803
+  },
+  "MemoriasdelCorazon.co@SD": {
+    "group": "Music",
+    "number": 30801
   },
   "MercurioNoticias.ar@SD": {
     "group": "News | International",
@@ -13323,6 +13399,10 @@
     "group": "News | International",
     "number": 2378
   },
+  "OcioNewsTV.es@HD": {
+    "group": "News | International",
+    "number": 2618
+  },
   "Ocko.cz@SD": {
     "group": "Music",
     "number": 30595
@@ -14775,6 +14855,10 @@
     "group": "USA | Networks & Entertainment",
     "number": 5810
   },
+  "PocketFilms.in@SD": {
+    "group": "Movies",
+    "number": 24660
+  },
   "PoconoTelevisionNetwork.us@HD": {
     "group": "USA | Documentary & Lifestyle",
     "number": 14021
@@ -15074,6 +15158,10 @@
   "PunjabiTV.in@SD": {
     "group": "India | Punjabi & Regional",
     "number": 18028
+  },
+  "PuntoRojoRadio.ec@SD": {
+    "group": "Music",
+    "number": 30796
   },
   "PuranoticiaTV.cl@SD": {
     "group": "News | International",
@@ -15379,6 +15467,10 @@
     "group": "USA | Networks & Entertainment",
     "number": 5404
   },
+  "RadioAlegria985FM.ec@SD": {
+    "group": "Music",
+    "number": 30800
+  },
   "RadioAncon.pa@SD": {
     "group": "News | International",
     "number": 2385
@@ -15570,6 +15662,10 @@
   "RadiolaTV.co@SD": {
     "group": "Music",
     "number": 30545
+  },
+  "Radionica.co@SD": {
+    "group": "Music",
+    "number": 30797
   },
   "RadioyTelevisionMarti.us@SD": {
     "group": "USA | Networks & Entertainment",
@@ -18259,6 +18355,10 @@
     "group": "USA | Networks & Entertainment",
     "number": 5660
   },
+  "ThePOINT.gu@SD": {
+    "group": "News | International",
+    "number": 2617
+  },
   "ThePeninsulaChannel.us@SD": {
     "group": "USA | Networks & Entertainment",
     "number": 5661
@@ -18886,6 +18986,10 @@
   "VTVNews.in@SD#2": {
     "group": "India | Hindi & General",
     "number": 16353
+  },
+  "VTVPlus.uy@SD": {
+    "group": "Live Sports",
+    "number": 1522
   },
   "VaanavilTV.in@SD": {
     "group": "Music",
