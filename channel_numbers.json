@@ -1,7 +1,7 @@
 {
   "(no tvg-id)": {
-    "group": "Canada | General & News",
-    "number": 3427
+    "group": "News | International",
+    "number": 2621
   },
   "(no tvg-id)#10": {
     "group": "Music",
@@ -44,8 +44,8 @@
     "number": 30713
   },
   "(no tvg-id)#2": {
-    "group": "Canada | Sports & Regional",
-    "number": 4001
+    "group": "Canada | General & News",
+    "number": 3427
   },
   "(no tvg-id)#20": {
     "group": "Music",
@@ -60,16 +60,16 @@
     "number": 30791
   },
   "(no tvg-id)#3": {
-    "group": "India | Hindi & General",
-    "number": 16700
+    "group": "Canada | Sports & Regional",
+    "number": 4001
   },
   "(no tvg-id)#4": {
     "group": "India | Hindi & General",
     "number": 16545
   },
   "(no tvg-id)#5": {
-    "group": "Music",
-    "number": 30798
+    "group": "India | Hindi & General",
+    "number": 16700
   },
   "(no tvg-id)#6": {
     "group": "Music",
@@ -3314,6 +3314,10 @@
   "BBCHomeGarden.us@SD": {
     "group": "USA | Documentary & Lifestyle",
     "number": 14006
+  },
+  "BBCNews.uk": {
+    "group": "News | International",
+    "number": 2623
   },
   "BBCNews.uk@Europe": {
     "group": "News | International",
@@ -8052,8 +8056,8 @@
     "number": 24015
   },
   "GSTV.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16771
+    "group": "News | International",
+    "number": 2624
   },
   "GSTV.in@SD#2": {
     "group": "India | Hindi & General",
@@ -8098,6 +8102,10 @@
   "Galavision.us@WestHD": {
     "group": "USA | Networks & Entertainment",
     "number": 5107
+  },
+  "GalaxyTV.ng@SD": {
+    "group": "News | International",
+    "number": 2622
   },
   "GalxyTV.us@SD": {
     "group": "USA | Networks & Entertainment",
@@ -10202,6 +10210,10 @@
   "KappaTV.in@SD": {
     "group": "India | Hindi & General",
     "number": 16387
+  },
+  "Karibena.pe@SD": {
+    "group": "Music",
+    "number": 30798
   },
   "KarnatakaNewsBeat.in@SD": {
     "group": "India | Hindi & General",
@@ -17522,6 +17534,10 @@
   "TNTSports.ar@HD": {
     "group": "Live Sports",
     "number": 1334
+  },
+  "TNTSports.ar@SD": {
+    "group": "Live Sports",
+    "number": 1523
   },
   "TNTSports.cl@SD": {
     "group": "Live Sports",
