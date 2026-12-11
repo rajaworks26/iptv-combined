@@ -1595,6 +1595,14 @@
     "group": "Canada | General & News",
     "number": 3247
   },
+  "6ae3b4a8505ec1414275274b": {
+    "group": "Canada | General & News",
+    "number": 3486
+  },
+  "6ae3b529426c6f0841f7fd9a": {
+    "group": "Canada | General & News",
+    "number": 3487
+  },
   "6ae9d1faa0c7adad77acf7e4": {
     "group": "Canada | General & News",
     "number": 3294
@@ -9487,6 +9495,10 @@
     "group": "India | Hindi & General",
     "number": 16090
   },
+  "IN4600012BD": {
+    "group": "India | Hindi & General",
+    "number": 16771
+  },
   "IN4600016DM": {
     "group": "India | Hindi & General",
     "number": 16329
@@ -15454,6 +15466,10 @@
   "QVC3.us@SD": {
     "group": "USA | Networks & Entertainment",
     "number": 5402
+  },
+  "QazSport.kz@SD": {
+    "group": "Live Sports",
+    "number": 1524
   },
   "QelloConcertsbyStingray.ca@SD": {
     "group": "Music",
