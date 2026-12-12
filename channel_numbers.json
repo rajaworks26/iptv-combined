@@ -8288,8 +8288,8 @@
     "number": 24015
   },
   "GSTV.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16773
+    "group": "News | International",
+    "number": 2624
   },
   "GSTV.in@SD#2": {
     "group": "India | Hindi & General",
@@ -8760,8 +8760,8 @@
     "number": 30742
   },
   "HNN24x7.in@SD": {
-    "group": "News | International",
-    "number": 2597
+    "group": "India | Hindi & General",
+    "number": 16773
   },
   "HNN24x7.in@SD#2": {
     "group": "India | Hindi & General",
@@ -9342,6 +9342,10 @@
   "IN3800002VK": {
     "group": "India | Hindi & General",
     "number": 16345
+  },
+  "IN38000050P": {
+    "group": "Music",
+    "number": 30806
   },
   "IN38000072R": {
     "group": "Movies",
@@ -20238,6 +20242,10 @@
   "d32267711c6a5cf36520716c96b5b3fa": {
     "group": "Live Sports",
     "number": 1103
+  },
+  "d3f36d4a35fa5f40a24b96a51556b9b5": {
+    "group": "News | International",
+    "number": 2597
   },
   "d53b1fb8c41f574387cde82d084515ea": {
     "group": "News | International",
