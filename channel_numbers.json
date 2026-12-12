@@ -1303,6 +1303,10 @@
     "group": "Canada | General & News",
     "number": 3414
   },
+  "65cf8bdaa25d5e00081e1e5d": {
+    "group": "Canada | General & News",
+    "number": 3490
+  },
   "6601948129adfd0008a1c0ba": {
     "group": "Canada | General & News",
     "number": 3244
@@ -1386,6 +1390,10 @@
   "681b196b896dcc617f8558fe": {
     "group": "Canada | General & News",
     "number": 3354
+  },
+  "6850335b5965a2fd49f7e36d": {
+    "group": "Canada | General & News",
+    "number": 3489
   },
   "6874ac742704ca31d815b8ed": {
     "group": "Canada | General & News",
@@ -3823,6 +3831,10 @@
     "group": "Music",
     "number": 30772
   },
+  "BalleBalle.in@HD": {
+    "group": "Music",
+    "number": 30807
+  },
   "BalleBalle.in@SD": {
     "group": "Music",
     "number": 30000
@@ -4004,8 +4016,8 @@
     "number": 16661
   },
   "BharatExpress.in@SD": {
-    "group": "News | International",
-    "number": 2272
+    "group": "India | Hindi & General",
+    "number": 16774
   },
   "BharatExpress.in@SD#2": {
     "group": "India | Hindi & General",
@@ -10132,8 +10144,8 @@
     "number": 2359
   },
   "JantaTV.in@SD": {
-    "group": "News | International",
-    "number": 2587
+    "group": "India | Hindi & General",
+    "number": 16773
   },
   "JantaTV.in@SD#2": {
     "group": "India | Hindi & General",
@@ -13088,8 +13100,8 @@
     "number": 10099
   },
   "News12PlusLongIsland.us@HD": {
-    "group": "USA | News & Business",
-    "number": 10100
+    "group": "News | International",
+    "number": 2272
   },
   "News12PlusLongIsland.us@HD#2": {
     "group": "USA | News & Business",
