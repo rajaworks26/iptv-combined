@@ -6395,6 +6395,10 @@
     "group": "India | Hindi & General",
     "number": 16447
   },
+  "DDSports.in@HD": {
+    "group": "Live Sports",
+    "number": 1526
+  },
   "DDSports.in@SD": {
     "group": "Live Sports",
     "number": 1068
@@ -9399,6 +9403,10 @@
     "group": "Music",
     "number": 30806
   },
+  "IN3800006RD": {
+    "group": "Music",
+    "number": 30812
+  },
   "IN38000072R": {
     "group": "Movies",
     "number": 24596
@@ -9742,6 +9750,10 @@
   "INBD13000043W": {
     "group": "India | Hindi & General",
     "number": 16015
+  },
+  "INBD13000053R": {
+    "group": "India | Hindi & General",
+    "number": 16768
   },
   "INBD1300007ST": {
     "group": "India | Hindi & General",
@@ -14106,6 +14118,10 @@
   "PTCPunjabi.in@HD": {
     "group": "India | Punjabi & Regional",
     "number": 18007
+  },
+  "PTCPunjabi.in@SD": {
+    "group": "India | Punjabi & Regional",
+    "number": 18061
   },
   "PTCPunjabiCanada.ca@SD": {
     "group": "Canada | General & News",
@@ -19392,8 +19408,8 @@
     "number": 5832
   },
   "VelichamTV.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16768
+    "group": "News | International",
+    "number": 2628
   },
   "VelichamTV.in@SD#2": {
     "group": "India | Hindi & General",
