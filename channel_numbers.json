@@ -187,6 +187,10 @@
     "group": "Pakistan",
     "number": 22032
   },
+  "24TV.tr@SD": {
+    "group": "News | International",
+    "number": 2587
+  },
   "257afd66cee15a1ca2125fc377e87cc2": {
     "group": "Live Sports",
     "number": 1132
@@ -482,6 +486,10 @@
   "5cbb91d07dbd5b92ae3ef3e37be7f2ce": {
     "group": "News | International",
     "number": 2146
+  },
+  "60DaysInbyAE.us@SD": {
+    "group": "USA | Networks & Entertainment",
+    "number": 6001
   },
   "624f67e783acee9909159694148f04bc": {
     "group": "Movies",
@@ -2975,6 +2983,10 @@
     "group": "News | International",
     "number": 2052
   },
+  "AlkalemaTV.us@SD": {
+    "group": "USA | Networks & Entertainment",
+    "number": 5999
+  },
   "AlkarmaTVAustralia.us@SD": {
     "group": "USA | Networks & Entertainment",
     "number": 5255
@@ -5063,6 +5075,10 @@
     "group": "News | International",
     "number": 2229
   },
+  "CNMNoticias.ar@HD": {
+    "group": "News | International",
+    "number": 2626
+  },
   "CNN.us@SD": {
     "group": "USA | News & Business",
     "number": 10027
@@ -5586,6 +5602,10 @@
   "CineLatino.mx@SD": {
     "group": "Movies",
     "number": 24139
+  },
+  "CineMaraton.ro@SD": {
+    "group": "Movies",
+    "number": 24669
   },
   "CineNanar.fr@SD": {
     "group": "Movies",
@@ -6472,8 +6492,8 @@
     "number": 2348
   },
   "DailyPostTV.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16768
+    "group": "News | International",
+    "number": 2627
   },
   "DailyPostTV.in@SD#2": {
     "group": "India | Hindi & General",
@@ -7899,6 +7919,10 @@
     "group": "Movies",
     "number": 24655
   },
+  "FilmMania.hu@Romania": {
+    "group": "Movies",
+    "number": 24670
+  },
   "FilmMania.hu@SD": {
     "group": "Movies",
     "number": 24567
@@ -8222,6 +8246,10 @@
   "FreeSpeechTV.us@SD#2": {
     "group": "USA | News & Business",
     "number": 10031
+  },
+  "FreeTVMoviesFeelGood.il@SD": {
+    "group": "Movies",
+    "number": 24668
   },
   "Freeform.us@East": {
     "group": "USA | Networks & Entertainment",
@@ -8707,6 +8735,10 @@
     "group": "Movies",
     "number": 24060
   },
+  "HBO2CentralEurope.hu@HD": {
+    "group": "Movies",
+    "number": 24664
+  },
   "HBO2LatinAmerica.us@SD": {
     "group": "Movies",
     "number": 24616
@@ -8715,6 +8747,10 @@
     "group": "Movies",
     "number": 24266
   },
+  "HBO3CentralEurope.hu@HD": {
+    "group": "Movies",
+    "number": 24665
+  },
   "HBOAsia.sg@Taiwan": {
     "group": "Movies",
     "number": 24268
@@ -8722,6 +8758,10 @@
   "HBOAsia.sg@Vietnam": {
     "group": "Movies",
     "number": 24593
+  },
+  "HBOCentralEurope.hu@HD": {
+    "group": "Movies",
+    "number": 24666
   },
   "HBOHits.us@EastHD": {
     "group": "Movies",
@@ -10144,8 +10184,8 @@
     "number": 2359
   },
   "JantaTV.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16773
+    "group": "News | International",
+    "number": 2272
   },
   "JantaTV.in@SD#2": {
     "group": "India | Hindi & General",
@@ -10466,6 +10506,10 @@
   "KappaTV.in@SD": {
     "group": "India | Hindi & General",
     "number": 16387
+  },
+  "KaraokeChannel.il@SD": {
+    "group": "Music",
+    "number": 30809
   },
   "Karibena.pe@SD": {
     "group": "Music",
@@ -11151,6 +11195,10 @@
     "group": "USA | Networks & Entertainment",
     "number": 5376
   },
+  "MBCMax.sa@SD": {
+    "group": "Movies",
+    "number": 24667
+  },
   "MBCMood.sa@HD": {
     "group": "Music",
     "number": 30007
@@ -11166,6 +11214,10 @@
   "MBTV.us@SD": {
     "group": "USA | Networks & Entertainment",
     "number": 5377
+  },
+  "MCMTop.fr@SD": {
+    "group": "Music",
+    "number": 30810
   },
   "MCN6ArtsChannel.us@SD": {
     "group": "USA | Networks & Entertainment",
@@ -13100,8 +13152,8 @@
     "number": 10099
   },
   "News12PlusLongIsland.us@HD": {
-    "group": "News | International",
-    "number": 2272
+    "group": "USA | News & Business",
+    "number": 10100
   },
   "News12PlusLongIsland.us@HD#2": {
     "group": "USA | News & Business",
@@ -13814,6 +13866,10 @@
   "OplotTV.ru@SD": {
     "group": "News | International",
     "number": 2598
+  },
+  "OptiradioFM.ve@SD": {
+    "group": "Music",
+    "number": 30808
   },
   "OraNews.al@SD": {
     "group": "News | International",
@@ -15867,6 +15923,10 @@
     "group": "Music",
     "number": 30221
   },
+  "RadioPuntoRojo897FMGuayaquil.ec@SD": {
+    "group": "Music",
+    "number": 30811
+  },
   "RadioRealpolitik.ar@SD": {
     "group": "Music",
     "number": 30297
@@ -16486,6 +16546,10 @@
   "Saang.in@SD": {
     "group": "India | Hindi & General",
     "number": 16331
+  },
+  "SabanTV.tr@SD": {
+    "group": "Movies",
+    "number": 24671
   },
   "SaborTV.cl@SD": {
     "group": "Music",
@@ -19099,6 +19163,10 @@
     "group": "Live Sports",
     "number": 1047
   },
+  "UncionTV.us@SD": {
+    "group": "USA | Networks & Entertainment",
+    "number": 6000
+  },
   "UniMas.us@KFTRDT": {
     "group": "USA | Networks & Entertainment",
     "number": 5230
@@ -20182,6 +20250,10 @@
   "beINSPORTSXTRAenEspanol.us@SD": {
     "group": "Live Sports",
     "number": 1003
+  },
+  "beINSports.qa@MENA": {
+    "group": "Live Sports",
+    "number": 1525
   },
   "beINSports1.qa@France": {
     "group": "Live Sports",
