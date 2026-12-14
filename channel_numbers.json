@@ -6419,6 +6419,10 @@
     "group": "India | Hindi & General",
     "number": 16448
   },
+  "DDUttarPradesh.in@SD": {
+    "group": "India | Hindi & General",
+    "number": 16776
+  },
   "DDUttarakhand.in@SD": {
     "group": "India | Hindi & General",
     "number": 16449
@@ -6496,8 +6500,8 @@
     "number": 2348
   },
   "DailyPostTV.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16773
+    "group": "News | International",
+    "number": 2303
   },
   "DailyPostTV.in@SD#2": {
     "group": "India | Hindi & General",
@@ -10580,8 +10584,8 @@
     "number": 16389
   },
   "KhabrainAbhiTak.in@SD": {
-    "group": "News | International",
-    "number": 2175
+    "group": "India | Hindi & General",
+    "number": 16774
   },
   "KhabrainAbhiTak.in@SD#2": {
     "group": "India | Hindi & General",
@@ -12075,6 +12079,10 @@
     "group": "USA | Networks & Entertainment",
     "number": 5134
   },
+  "MediavisionTV.in@SD": {
+    "group": "India | Hindi & General",
+    "number": 16775
+  },
   "MegaBox.ni@SD": {
     "group": "Music",
     "number": 30455
@@ -13124,8 +13132,8 @@
     "number": 2507
   },
   "News11.in@SD": {
-    "group": "News | International",
-    "number": 2303
+    "group": "India | Hindi & General",
+    "number": 16773
   },
   "News11.in@SD#2": {
     "group": "India | Hindi & General",
@@ -13582,6 +13590,10 @@
   "NoorTV.uk@SD": {
     "group": "Pakistan",
     "number": 22014
+  },
+  "NopolaNews.fi@SD": {
+    "group": "News | International",
+    "number": 2175
   },
   "NorCastWeather.us@HD": {
     "group": "USA | Networks & Entertainment",
@@ -21094,6 +21106,10 @@
   "local:d44e68f3eb951f12": {
     "group": "News | International",
     "number": 2511
+  },
+  "local:d642d924ff3dbc66": {
+    "group": "Live Sports",
+    "number": 1538
   },
   "local:d684fb769242b3f0": {
     "group": "Music",
