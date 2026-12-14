@@ -6496,8 +6496,8 @@
     "number": 2348
   },
   "DailyPostTV.in@SD": {
-    "group": "News | International",
-    "number": 2627
+    "group": "India | Hindi & General",
+    "number": 16773
   },
   "DailyPostTV.in@SD#2": {
     "group": "India | Hindi & General",
@@ -20259,6 +20259,22 @@
     "group": "Movies",
     "number": 24291
   },
+  "beINMovies1Premiere.qa@SD": {
+    "group": "Movies",
+    "number": 24672
+  },
+  "beINMovies2Action.qa@SD": {
+    "group": "Movies",
+    "number": 24673
+  },
+  "beINMovies3Drama.qa@SD": {
+    "group": "Movies",
+    "number": 24674
+  },
+  "beINMovies4Family.qa@SD": {
+    "group": "Movies",
+    "number": 24675
+  },
   "beINSPORTSXTRA.us@SD": {
     "group": "Live Sports",
     "number": 1002
@@ -20275,9 +20291,41 @@
     "group": "Live Sports",
     "number": 1483
   },
+  "beINSports1.qa@MENA": {
+    "group": "Live Sports",
+    "number": 1535
+  },
   "beINSports1Turk.tr@SD": {
     "group": "Live Sports",
     "number": 1442
+  },
+  "beINSports2.qa@MENA": {
+    "group": "Live Sports",
+    "number": 1536
+  },
+  "beINSports3.qa@MENA": {
+    "group": "Live Sports",
+    "number": 1537
+  },
+  "beINSports4.qa@MENA": {
+    "group": "Live Sports",
+    "number": 1527
+  },
+  "beINSports5.qa@MENA": {
+    "group": "Live Sports",
+    "number": 1528
+  },
+  "beINSports6.qa@MENA": {
+    "group": "Live Sports",
+    "number": 1529
+  },
+  "beINSports7.qa@MENA": {
+    "group": "Live Sports",
+    "number": 1530
+  },
+  "beINSports8.qa@MENA": {
+    "group": "Live Sports",
+    "number": 1531
   },
   "beINSportsEnglish1.qa@SD": {
     "group": "Live Sports",
@@ -20291,6 +20339,10 @@
     "group": "Live Sports",
     "number": 1515
   },
+  "beINSportsNews.qa@SD": {
+    "group": "Live Sports",
+    "number": 1532
+  },
   "beINSportsUSA.us@SD": {
     "group": "Live Sports",
     "number": 1423
@@ -20298,6 +20350,14 @@
   "beINSportsUSA.us@SD#2": {
     "group": "Live Sports",
     "number": 1424
+  },
+  "beINSportsXtra1.qa@SD": {
+    "group": "Live Sports",
+    "number": 1533
+  },
+  "beINSportsXtra2.qa@SD": {
+    "group": "Live Sports",
+    "number": 1534
   },
   "bf7ee95e6a905222a1d24174120cc106": {
     "group": "News | International",
