@@ -8820,8 +8820,8 @@
     "number": 30742
   },
   "HNN24x7.in@SD": {
-    "group": "News | International",
-    "number": 2625
+    "group": "India | Hindi & General",
+    "number": 16777
   },
   "HNN24x7.in@SD#2": {
     "group": "India | Hindi & General",
@@ -12539,6 +12539,10 @@
     "group": "Music",
     "number": 30516
   },
+  "MusicChannel.ro@SD": {
+    "group": "Music",
+    "number": 30813
+  },
   "MusicIL.il@SD": {
     "group": "Music",
     "number": 30593
@@ -13284,8 +13288,8 @@
     "number": 2584
   },
   "News24.in@SD": {
-    "group": "News | International",
-    "number": 2476
+    "group": "India | Hindi & General",
+    "number": 16774
   },
   "News24.in@SD#2": {
     "group": "India | Hindi & General",
