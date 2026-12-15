@@ -1,6 +1,4 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/rajaworks26/iptv-combined/epg/combined.xml.gz"
-#EXTINF: tvg-logo="https://msports.pk/wp-content/uploads/2026/02/m-sports-300.png"  tvg-id="MSports.pk@SD"  tvg-name="M Sports"  tvg-chno="1180"  group-title="Live Sports" -1,M Sports
-https://cdn.rabta.stream/M-Sports/index.m3u8
 #EXTINF: tvg-logo="https://img.icons8.com/color/240/canada-circular.png"  tvg-id="(no tvg-id)"  tvg-name="Urdu TV Toronto [720p]"  tvg-chno="4001"  group-title="Canada | Sports & Regional" -1,Urdu TV Toronto [720p]
 http://cdn4.live247stream.com/urdu/tv/playlist.m3u8?no_cache=0.12008277603516793&checkedby
 #EXTINF: tvg-logo="https://i.imgur.com/Y9ScPIl.png"  tvg-id="ABNUrdu.us@SD"  tvg-name="ABN Urdu (540p)"  tvg-chno="5575"  group-title="USA | Networks & Entertainment" -1,ABN Urdu (540p)
@@ -13,7 +11,7 @@ https://n18syndication.akamaized.net/bpk-tv/News18_Urdu_NW18_MOB/output01/master
 https://dzkyvlfyge.erbvr.com/PeaceTvUrdu/index.m3u8
 #EXTINF: tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/1423354137DD_URDU______720x960.webp"  tvg-name="ENT | DD URDU"  tvg-chno="16625"  group-title="India | Hindi & General" -1,ENT | DD URDU
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/9b91e9007e754db39a8b32c6bfc5b24a/index.m3u8
-#EXTINF: tvg-logo="https://i.imgur.com/DlKgIuQ.png"  tvg-id="NoorTV.uk@SD"  tvg-name="Noor TV (United Kingdom) [720p]"  tvg-chno="22014"  group-title="Pakistan" -1,Noor TV (United Kingdom) [720p]
+#EXTINF: tvg-logo="https://i.imgur.com/DlKgIuQ.png"  tvg-id="NoorTV.uk@SD"  tvg-name="Noor TV (United Kingdom)"  tvg-chno="22014"  group-title="Pakistan" -1,Noor TV (United Kingdom)
 https://sscsott.com/srt/noortvuk/index.m3u8
 #EXTINF: tvg-logo="https://i.imgur.com/c0fvKia.png"  tvg-id="FazalTV.pk@SD"  tvg-name="Fazal TV [1080p]"  tvg-chno="22000"  group-title="Pakistan" -1,Fazal TV [1080p]
 http://cdn9.live247stream.com/punjabitvcanada/tv/playlist.m3u8
@@ -23,6 +21,8 @@ https://livecdn.live247stream.com/discoverpakistan/web/playlist.m3u8
 https://livecdn.live247stream.com/grace/tv/playlist.m3u8
 #EXTINF: tvg-logo="https://i.imgur.com/x9xPR2h.png"  tvg-id="JoshuaTV.pk@SD"  tvg-name="Joshua TV [1080p]"  tvg-chno="22005"  group-title="Pakistan" -1,Joshua TV [1080p]
 https://livecdn.live247stream.com/joshua/tv/playlist.m3u8
+#EXTINF: tvg-logo="https://i.imgur.com/dujrwRE.png"  tvg-id="KingTV.pk@SD"  tvg-name="King TV [Not 24/7] [720p]"  tvg-chno="22011"  group-title="Pakistan" -1,King TV [Not 24/7] [720p]
+https://streamer12.vdn.dstreamone.net/kingtv/kingtv/playlist.m3u8
 #EXTINF: tvg-logo="https://i.imgur.com/lmVeQQX.png"  tvg-id="MTA4Africa.uk@SD"  tvg-name="MTA4 Africa [1080p]"  tvg-chno="22001"  group-title="Pakistan" -1,MTA4 Africa [1080p]
 https://chlivemta.akamaized.net/hls/live/2010555/mtaafrica1/playlist.m3u8
 #EXTINF: tvg-logo="https://i.imgur.com/9Cobb2i.png"  tvg-id="MTA5Africa.uk@SD"  tvg-name="MTA5 Africa [1080p]"  tvg-chno="22002"  group-title="Pakistan" -1,MTA5 Africa [1080p]
@@ -35,8 +35,6 @@ http://ur.imamhossaintv.com/live/ih4.m3u8
 https://livecdn.live247stream.com/isaac/tv/playlist.m3u8
 #EXTINF: tvg-logo="https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Jeremiah%20TV.jpeg"  tvg-id="JeremiahTV.pk@SD"  tvg-name="Jeremiah TV [720p]"  tvg-chno="22043"  group-title="Pakistan" -1,Jeremiah TV [720p]
 https://x.streamablecloud.com/stream/hls/jeremiahtv/index.m3u8
-#EXTINF: tvg-logo="https://i.imgur.com/dujrwRE.png"  tvg-id="KingTV.pk@SD"  tvg-name="King TV [Not 24/7] [720p]"  tvg-chno="22011"  group-title="Pakistan" -1,King TV [Not 24/7] [720p]
-https://streamer12.vdn.dstreamone.net/kingtv/kingtv/playlist.m3u8
 #EXTINF: tvg-logo="https://mnews.pk/wp-content/uploads/2025/10/mnews-logo-news.png"  tvg-id="MNews.pk@SD"  tvg-name="M News [1080p]"  tvg-chno="22012"  group-title="Pakistan" -1,M News [1080p]
 https://cdn.rabta.stream/M-News/index.m3u8
 #EXTINF: tvg-logo="https://i.imgur.com/MitLeCJ.png"  tvg-id="MadaniChannelUrdu.pk@SD"  tvg-name="Madani Channel Urdu [720p]"  tvg-chno="22013"  group-title="Pakistan" -1,Madani Channel Urdu [720p]
