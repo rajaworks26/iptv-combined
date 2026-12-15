@@ -119,6 +119,10 @@
     "group": "India | Hindi & General",
     "number": 16576
   },
+  "10b859e5e8a1e710680c11dfdfb85c11": {
+    "group": "Live Sports",
+    "number": 1539
+  },
   "11c7c3660c6b6f18a21838fd404a7a1d": {
     "group": "Live Sports",
     "number": 1125
@@ -3015,6 +3019,54 @@
     "group": "USA | Networks & Entertainment",
     "number": 5695
   },
+  "AlkassEight.qa@SD": {
+    "group": "Live Sports",
+    "number": 1540
+  },
+  "AlkassFive.qa@SD": {
+    "group": "Live Sports",
+    "number": 1541
+  },
+  "AlkassFour.qa@SD": {
+    "group": "Live Sports",
+    "number": 1542
+  },
+  "AlkassNine.qa@SD": {
+    "group": "Live Sports",
+    "number": 1543
+  },
+  "AlkassOne.qa@SD": {
+    "group": "Live Sports",
+    "number": 1544
+  },
+  "AlkassSHOOF.qa@SD": {
+    "group": "Live Sports",
+    "number": 1546
+  },
+  "AlkassSHOOF2.qa@SD": {
+    "group": "Live Sports",
+    "number": 1552
+  },
+  "AlkassSeven.qa@SD": {
+    "group": "Live Sports",
+    "number": 1545
+  },
+  "AlkassSix.qa@SD": {
+    "group": "Live Sports",
+    "number": 1547
+  },
+  "AlkassTen.qa@SD": {
+    "group": "Live Sports",
+    "number": 1548
+  },
+  "AlkassThree.qa@SD": {
+    "group": "Live Sports",
+    "number": 1549
+  },
+  "AlkassTwo.qa@SD": {
+    "group": "Live Sports",
+    "number": 1550
+  },
   "AllRealitybyWEtv.us@SD": {
     "group": "USA | Networks & Entertainment",
     "number": 5027
@@ -5715,6 +5767,14 @@
     "group": "Movies",
     "number": 24236
   },
+  "Cinema1.ae@SD": {
+    "group": "Movies",
+    "number": 24683
+  },
+  "Cinema2.ae@SD": {
+    "group": "Movies",
+    "number": 24684
+  },
   "CinemaWorld.my@Vietnam": {
     "group": "Movies",
     "number": 24591
@@ -5722,6 +5782,10 @@
   "CinemaratonPlus.ro@HD": {
     "group": "Movies",
     "number": 24237
+  },
+  "Cinemax.br@SD": {
+    "group": "Movies",
+    "number": 24677
   },
   "Cinemax.cz@Romania": {
     "group": "Movies",
@@ -6775,6 +6839,10 @@
     "group": "USA | Kids & Family",
     "number": 12014
   },
+  "DisneyChannel.us@HDEast": {
+    "group": "USA | Kids & Family",
+    "number": 12072
+  },
   "DisneyXD.us@East": {
     "group": "USA | Kids & Family",
     "number": 12040
@@ -6967,6 +7035,10 @@
     "group": "Live Sports",
     "number": 1266
   },
+  "ESPN4.br@HD": {
+    "group": "Live Sports",
+    "number": 1553
+  },
   "ESPN4.br@SD": {
     "group": "Live Sports",
     "number": 1267
@@ -7110,6 +7182,10 @@
   "ElNuevoDiarioTV.do@SD": {
     "group": "News | International",
     "number": 2231
+  },
+  "ElPaisTV.es@SD": {
+    "group": "News | International",
+    "number": 2492
   },
   "ElPinguinoTV.cl@SD": {
     "group": "News | International",
@@ -8255,6 +8331,10 @@
     "group": "USA | News & Business",
     "number": 10031
   },
+  "FreeTVMovies10Stars.il@SD": {
+    "group": "Movies",
+    "number": 24678
+  },
   "FreeTVMoviesFeelGood.il@SD": {
     "group": "Movies",
     "number": 24668
@@ -8739,6 +8819,14 @@
     "group": "Live Sports",
     "number": 1090
   },
+  "HBO.br@HD": {
+    "group": "Movies",
+    "number": 24680
+  },
+  "HBO2.br@SD": {
+    "group": "Movies",
+    "number": 24679
+  },
   "HBO2.pl@SD": {
     "group": "Movies",
     "number": 24060
@@ -8778,6 +8866,18 @@
   "HBOLatinAmerica.us@SD": {
     "group": "Movies",
     "number": 24267
+  },
+  "HBOMundi.br@SD": {
+    "group": "Movies",
+    "number": 24681
+  },
+  "HBOPop.br@SD": {
+    "group": "Movies",
+    "number": 24685
+  },
+  "HBOSignature.br@SD": {
+    "group": "Movies",
+    "number": 24686
   },
   "HBTV.us@SD": {
     "group": "USA | Networks & Entertainment",
@@ -8820,8 +8920,8 @@
     "number": 30742
   },
   "HNN24x7.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16777
+    "group": "News | International",
+    "number": 2490
   },
   "HNN24x7.in@SD#2": {
     "group": "India | Hindi & General",
@@ -9158,6 +9258,10 @@
   "HyderTV.ca@SD": {
     "group": "Canada | General & News",
     "number": 3096
+  },
+  "HypeRadioTV.cw@SD": {
+    "group": "Music",
+    "number": 30814
   },
   "HypeVisualRadio.nl@SD": {
     "group": "Music",
@@ -10160,8 +10264,8 @@
     "number": 5503
   },
   "JK24x7News.in@SD": {
-    "group": "News | International",
-    "number": 2490
+    "group": "India | Hindi & General",
+    "number": 16774
   },
   "JK24x7News.in@SD#2": {
     "group": "India | Hindi & General",
@@ -13288,8 +13392,8 @@
     "number": 2584
   },
   "News24.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16774
+    "group": "News | International",
+    "number": 2476
   },
   "News24.in@SD#2": {
     "group": "India | Hindi & General",
@@ -14323,6 +14427,10 @@
     "group": "Music",
     "number": 30599
   },
+  "Pequeradio.es@SD": {
+    "group": "Music",
+    "number": 30815
+  },
   "PeriyarVision.in@SD": {
     "group": "India | Hindi & General",
     "number": 16519
@@ -14410,6 +14518,10 @@
   "Planet1009FM.pa@SD": {
     "group": "Music",
     "number": 30014
+  },
+  "PlanetePlusCanada.ca@SD": {
+    "group": "Canada | General & News",
+    "number": 3491
   },
   "PlayTV.cm@SD": {
     "group": "Music",
@@ -16143,6 +16255,10 @@
     "group": "Live Sports",
     "number": 1453
   },
+  "RealMadridTVEnglish.es@HD": {
+    "group": "Live Sports",
+    "number": 1551
+  },
   "RealMadridTVEnglish.es@SD": {
     "group": "Live Sports",
     "number": 1329
@@ -17386,6 +17502,10 @@
   "StarMaaMovies.in@HD": {
     "group": "Movies",
     "number": 24166
+  },
+  "StarMoviesMiddleEast.ae@SD": {
+    "group": "Movies",
+    "number": 24682
   },
   "StarPlus.in@HD": {
     "group": "India | Hindi & General",
@@ -19364,8 +19484,8 @@
     "number": 1387
   },
   "VTVNews.in@SD": {
-    "group": "News | International",
-    "number": 2492
+    "group": "India | Hindi & General",
+    "number": 16777
   },
   "VTVNews.in@SD#2": {
     "group": "India | Hindi & General",
@@ -19730,6 +19850,10 @@
   "WarnerChannel.us@Brazil": {
     "group": "Movies",
     "number": 24610
+  },
+  "WarnerChannel.us@Brazil#2": {
+    "group": "Movies",
+    "number": 24676
   },
   "WarnerChannel.us@Colombia": {
     "group": "Movies",
@@ -20314,6 +20438,10 @@
   "beINSports1Turk.tr@SD": {
     "group": "Live Sports",
     "number": 1442
+  },
+  "beINSports2.qa@France": {
+    "group": "Live Sports",
+    "number": 1554
   },
   "beINSports2.qa@MENA": {
     "group": "Live Sports",
