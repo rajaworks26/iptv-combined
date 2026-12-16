@@ -1,7 +1,7 @@
 {
   "(no tvg-id)": {
-    "group": "News | International",
-    "number": 2272
+    "group": "Canada | General & News",
+    "number": 3484
   },
   "(no tvg-id)#10": {
     "group": "Music",
@@ -44,8 +44,8 @@
     "number": 30713
   },
   "(no tvg-id)#2": {
-    "group": "Canada | General & News",
-    "number": 3484
+    "group": "Canada | Sports & Regional",
+    "number": 4001
   },
   "(no tvg-id)#20": {
     "group": "Music",
@@ -60,16 +60,16 @@
     "number": 30791
   },
   "(no tvg-id)#3": {
-    "group": "Canada | Sports & Regional",
-    "number": 4001
+    "group": "India | Hindi & General",
+    "number": 16778
   },
   "(no tvg-id)#4": {
     "group": "India | Hindi & General",
     "number": 16545
   },
   "(no tvg-id)#5": {
-    "group": "India | Hindi & General",
-    "number": 16779
+    "group": "Pakistan",
+    "number": 22051
   },
   "(no tvg-id)#6": {
     "group": "Music",
@@ -606,6 +606,10 @@
   "62e92b5fca869f00078f0162": {
     "group": "Canada | General & News",
     "number": 3367
+  },
+  "62e93d0a80d8d10008a0181e": {
+    "group": "Canada | General & News",
+    "number": 3492
   },
   "62ea41f42db3220007db97a6": {
     "group": "Movies",
@@ -6572,8 +6576,8 @@
     "number": 2348
   },
   "DailyPostTV.in@SD": {
-    "group": "News | International",
-    "number": 2311
+    "group": "India | Hindi & General",
+    "number": 16779
   },
   "DailyPostTV.in@SD#2": {
     "group": "India | Hindi & General",
@@ -16792,8 +16796,8 @@
     "number": 16402
   },
   "SamacharPlus24x7.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16778
+    "group": "News | International",
+    "number": 2272
   },
   "SamacharPlus24x7.in@SD#2": {
     "group": "India | Hindi & General",
