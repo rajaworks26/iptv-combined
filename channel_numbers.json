@@ -1,7 +1,7 @@
 {
   "(no tvg-id)": {
-    "group": "Canada | General & News",
-    "number": 3484
+    "group": "News | International",
+    "number": 2272
   },
   "(no tvg-id)#10": {
     "group": "Music",
@@ -44,8 +44,8 @@
     "number": 30713
   },
   "(no tvg-id)#2": {
-    "group": "Canada | Sports & Regional",
-    "number": 4001
+    "group": "Canada | General & News",
+    "number": 3484
   },
   "(no tvg-id)#20": {
     "group": "Music",
@@ -60,16 +60,16 @@
     "number": 30791
   },
   "(no tvg-id)#3": {
-    "group": "India | Hindi & General",
-    "number": 16700
+    "group": "Canada | Sports & Regional",
+    "number": 4001
   },
   "(no tvg-id)#4": {
     "group": "India | Hindi & General",
     "number": 16545
   },
   "(no tvg-id)#5": {
-    "group": "Music",
-    "number": 30804
+    "group": "India | Hindi & General",
+    "number": 16779
   },
   "(no tvg-id)#6": {
     "group": "Music",
@@ -3127,6 +3127,10 @@
     "group": "USA | Networks & Entertainment",
     "number": 5257
   },
+  "AmericaSports.ar@SD": {
+    "group": "Live Sports",
+    "number": 1555
+  },
   "AmericaTeVe.us@SD": {
     "group": "USA | Networks & Entertainment",
     "number": 5258
@@ -4080,8 +4084,8 @@
     "number": 16661
   },
   "BharatExpress.in@SD": {
-    "group": "News | International",
-    "number": 2263
+    "group": "India | Hindi & General",
+    "number": 16289
   },
   "BharatExpress.in@SD#2": {
     "group": "India | Hindi & General",
@@ -5635,6 +5639,10 @@
     "group": "Movies",
     "number": 24225
   },
+  "CineAr.ar@SD": {
+    "group": "Movies",
+    "number": 24689
+  },
   "CineCatastrophebyPlutoTV.de@FR": {
     "group": "Movies",
     "number": 24497
@@ -6564,8 +6572,8 @@
     "number": 2348
   },
   "DailyPostTV.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16773
+    "group": "News | International",
+    "number": 2311
   },
   "DailyPostTV.in@SD#2": {
     "group": "India | Hindi & General",
@@ -10308,8 +10316,8 @@
     "number": 2359
   },
   "JantaTV.in@SD": {
-    "group": "News | International",
-    "number": 2272
+    "group": "India | Hindi & General",
+    "number": 16773
   },
   "JantaTV.in@SD#2": {
     "group": "India | Hindi & General",
@@ -13244,8 +13252,8 @@
     "number": 2507
   },
   "News11.in@SD": {
-    "group": "News | International",
-    "number": 2627
+    "group": "India | Hindi & General",
+    "number": 16780
   },
   "News11.in@SD#2": {
     "group": "India | Hindi & General",
@@ -13846,6 +13854,10 @@
   "ORFSportPlus.at@SD": {
     "group": "Live Sports",
     "number": 1355
+  },
+  "OSNMoviesHollywood.ae@SD": {
+    "group": "Movies",
+    "number": 24687
   },
   "OWN.us@East": {
     "group": "USA | Networks & Entertainment",
@@ -15656,8 +15668,8 @@
     "number": 5400
   },
   "PuthiyaThalaimurai.in@SD": {
-    "group": "News | International",
-    "number": 2311
+    "group": "India | Hindi & General",
+    "number": 16700
   },
   "PuthiyaThalaimurai.in@SD#2": {
     "group": "India | Hindi & General",
@@ -17943,6 +17955,10 @@
     "group": "News | International",
     "number": 2498
   },
+  "TCMMiddleEast.us@SD": {
+    "group": "Movies",
+    "number": 24688
+  },
   "TCT.us@SD": {
     "group": "USA | Networks & Entertainment",
     "number": 5208
@@ -19488,8 +19504,8 @@
     "number": 1387
   },
   "VTVNews.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16289
+    "group": "News | International",
+    "number": 2263
   },
   "VTVNews.in@SD#2": {
     "group": "India | Hindi & General",
