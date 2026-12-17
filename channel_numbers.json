@@ -72,8 +72,8 @@
     "number": 16820
   },
   "(no tvg-id)#6": {
-    "group": "India | Hindi & General",
-    "number": 16774
+    "group": "Pakistan",
+    "number": 22056
   },
   "(no tvg-id)#7": {
     "group": "Music",
@@ -1796,8 +1796,8 @@
     "number": 16696
   },
   "9XJalwa.in@SD": {
-    "group": "Music",
-    "number": 30885
+    "group": "India | Hindi & General",
+    "number": 16774
   },
   "9XJalwa.in@SD#2": {
     "group": "Music",
@@ -8846,6 +8846,10 @@
   "GolfChannelLatinAmerica.us@SD#2": {
     "group": "Live Sports",
     "number": 1480
+  },
+  "GolfPlus.fr@SD": {
+    "group": "Live Sports",
+    "number": 1620
   },
   "GoodLife45.us@SD": {
     "group": "USA | Networks & Entertainment",
