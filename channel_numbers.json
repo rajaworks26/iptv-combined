@@ -4140,8 +4140,8 @@
     "number": 16662
   },
   "BigTenNetwork.us@SD": {
-    "group": "USA | Networks & Entertainment",
-    "number": 5042
+    "group": "Live Sports",
+    "number": 1557
   },
   "BilliardTV.us@SD": {
     "group": "Live Sports",
@@ -8819,6 +8819,10 @@
     "group": "India | Hindi & General",
     "number": 16280
   },
+  "GuneydoguTV.tr@SD": {
+    "group": "News | International",
+    "number": 2631
+  },
   "Gunsmoke.us@SD": {
     "group": "USA | Networks & Entertainment",
     "number": 5760
@@ -8862,6 +8866,10 @@
   "HBO3.cz@SD": {
     "group": "Movies",
     "number": 24266
+  },
+  "HBO3.pl@SD": {
+    "group": "Movies",
+    "number": 24691
   },
   "HBO3CentralEurope.hu@HD": {
     "group": "Movies",
@@ -10531,6 +10539,22 @@
     "group": "USA | Networks & Entertainment",
     "number": 5995
   },
+  "KSASports1.sa@SD": {
+    "group": "Live Sports",
+    "number": 1558
+  },
+  "KSASports2.sa@SD": {
+    "group": "Live Sports",
+    "number": 1559
+  },
+  "KSASports3.sa@SD": {
+    "group": "Live Sports",
+    "number": 1560
+  },
+  "KSASports4.sa@SD": {
+    "group": "Live Sports",
+    "number": 1561
+  },
   "KSCE381.us@HD": {
     "group": "USA | Networks & Entertainment",
     "number": 5619
@@ -10850,6 +10874,10 @@
   "KpopTVPlay.br@SD": {
     "group": "Music",
     "number": 30778
+  },
+  "KralPopTV.tr@SD": {
+    "group": "Music",
+    "number": 30804
   },
   "KrikTV.ru@SD": {
     "group": "News | International",
@@ -11270,6 +11298,10 @@
   "LoveWorldUSA.ng@SD": {
     "group": "USA | Networks & Entertainment",
     "number": 5776
+  },
+  "LuaLuaTV.uk@SD": {
+    "group": "News | International",
+    "number": 2627
   },
   "LuckyDog.us@SD": {
     "group": "USA | Documentary & Lifestyle",
@@ -13867,6 +13899,10 @@
     "group": "Live Sports",
     "number": 1355
   },
+  "OSNMoviesAction.ae@SD": {
+    "group": "Movies",
+    "number": 24692
+  },
   "OSNMoviesHollywood.ae@SD": {
     "group": "Movies",
     "number": 24687
@@ -14306,6 +14342,10 @@
   "PaighamTelevision.pk@SD": {
     "group": "Pakistan",
     "number": 22022
+  },
+  "PaighanTV.pk@SD": {
+    "group": "Pakistan",
+    "number": 22054
   },
   "PalMundoFM.cl@SD": {
     "group": "Music",
@@ -16043,6 +16083,10 @@
     "group": "News | International",
     "number": 2386
   },
+  "RadioItaliaTV.it@SD": {
+    "group": "Music",
+    "number": 30816
+  },
   "RadioItaliaTrendTV.it@HD": {
     "group": "Music",
     "number": 30119
@@ -17588,8 +17632,8 @@
     "number": 20004
   },
   "Starz.us@West": {
-    "group": "USA | Networks & Entertainment",
-    "number": 5203
+    "group": "Movies",
+    "number": 24690
   },
   "StarzComedy.us@East": {
     "group": "USA | Networks & Entertainment",
@@ -17899,6 +17943,10 @@
     "group": "News | International",
     "number": 2107
   },
+  "SyrianNewsChannel.sy@SD": {
+    "group": "News | International",
+    "number": 2628
+  },
   "T13EnVivo.cl@SD": {
     "group": "News | International",
     "number": 2318
@@ -18166,6 +18214,10 @@
   "TV2Sport.dk@SD": {
     "group": "Live Sports",
     "number": 1508
+  },
+  "TV3.dz@SD": {
+    "group": "News | International",
+    "number": 2630
   },
   "TV30India.in@SD": {
     "group": "India | Hindi & General",
@@ -19246,6 +19298,10 @@
   "TurismoHD.do@HD": {
     "group": "USA | Networks & Entertainment",
     "number": 5229
+  },
+  "TurkHaberTV.tr@SD": {
+    "group": "News | International",
+    "number": 2629
   },
   "TurkmenOwazy.tm@SD": {
     "group": "Music",
