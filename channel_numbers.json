@@ -72,8 +72,8 @@
     "number": 16820
   },
   "(no tvg-id)#6": {
-    "group": "Pakistan",
-    "number": 22056
+    "group": "India | Hindi & General",
+    "number": 16774
   },
   "(no tvg-id)#7": {
     "group": "Music",
@@ -1796,8 +1796,8 @@
     "number": 16696
   },
   "9XJalwa.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16774
+    "group": "Music",
+    "number": 30885
   },
   "9XJalwa.in@SD#2": {
     "group": "Music",
@@ -17064,8 +17064,8 @@
     "number": 16621
   },
   "SakshiTV.in@SD": {
-    "group": "News | International",
-    "number": 2390
+    "group": "India | Hindi & General",
+    "number": 16863
   },
   "SakshiTV.in@SD#2": {
     "group": "India | Hindi & General",
@@ -21611,6 +21611,10 @@
     "group": "India | Hindi & General",
     "number": 16851
   },
+  "local:554816b5d16e1cf7": {
+    "group": "Movies",
+    "number": 24727
+  },
   "local:559748ae51d36fd3": {
     "group": "USA | Kids & Family",
     "number": 12066
@@ -22211,6 +22215,10 @@
     "group": "Music",
     "number": 30691
   },
+  "local:cd7a164632db15b9": {
+    "group": "Music",
+    "number": 30886
+  },
   "local:cfbadfdd4de9fa0a": {
     "group": "News | International",
     "number": 2505
@@ -22302,6 +22310,10 @@
   "local:df7cccacdc33e3e0": {
     "group": "India | Hindi & General",
     "number": 16861
+  },
+  "local:dfb2855f468f0c38": {
+    "group": "India | Hindi & General",
+    "number": 16864
   },
   "local:e4abc16ccdbbe9aa": {
     "group": "Live Sports",
