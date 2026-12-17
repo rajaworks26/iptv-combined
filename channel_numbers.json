@@ -68,12 +68,12 @@
     "number": 16545
   },
   "(no tvg-id)#5": {
-    "group": "Pakistan",
-    "number": 22051
+    "group": "India | Hindi & General",
+    "number": 16820
   },
   "(no tvg-id)#6": {
-    "group": "Music",
-    "number": 30795
+    "group": "Pakistan",
+    "number": 22056
   },
   "(no tvg-id)#7": {
     "group": "Music",
@@ -174,6 +174,10 @@
   "24HorasCatalunya.es@SD": {
     "group": "News | International",
     "number": 2125
+  },
+  "24HorasCatalunya.es@SD#2": {
+    "group": "News | International",
+    "number": 2190
   },
   "24HourFreeMovies.us@SD": {
     "group": "Movies",
@@ -1728,8 +1732,8 @@
     "number": 30069
   },
   "8XM.pk@HD": {
-    "group": "Music",
-    "number": 30615
+    "group": "Pakistan",
+    "number": 22058
   },
   "8ba514251e1a58b7b53368177baa1041": {
     "group": "News | International",
@@ -1742,6 +1746,10 @@
   "8c48bcf59acd57779977b83a41fac919": {
     "group": "Live Sports",
     "number": 1504
+  },
+  "8cf7e03a-c0c4-4373-8b4f-d2f0c809472c": {
+    "group": "Live Sports",
+    "number": 1400
   },
   "8db0f9f4abf6542ba95f97a545f98513": {
     "group": "Canada | General & News",
@@ -1810,6 +1818,10 @@
   "9b3f0b588b03c9126a053d3eebfc58db": {
     "group": "Live Sports",
     "number": 1082
+  },
+  "9e68af86-7f32-40ba-8d0f-f12276f8e206": {
+    "group": "India | Hindi & General",
+    "number": 16817
   },
   "9ec48964d9b9502396f19fcb3a527074": {
     "group": "Live Sports",
@@ -2092,8 +2104,12 @@
     "number": 5575
   },
   "ABPAnanda.in@SD": {
+    "group": "News | International",
+    "number": 2010
+  },
+  "ABPAnanda.in@SD#2": {
     "group": "India | Hindi & General",
-    "number": 16079
+    "number": 16461
   },
   "ABPAsmita.in@SD": {
     "group": "India | Hindi & General",
@@ -2104,8 +2120,8 @@
     "number": 16014
   },
   "ABPMajha.in@SD": {
-    "group": "News | International",
-    "number": 2586
+    "group": "India | Hindi & General",
+    "number": 16518
   },
   "ABPMajha.in@SD#2": {
     "group": "India | Hindi & General",
@@ -2196,8 +2212,12 @@
     "number": 5023
   },
   "AKDCalcuttaNews.in@SD": {
+    "group": "News | International",
+    "number": 2290
+  },
+  "AKDCalcuttaNews.in@SD#2": {
     "group": "India | Hindi & General",
-    "number": 16082
+    "number": 16806
   },
   "AL24News.dz@SD": {
     "group": "News | International",
@@ -2240,8 +2260,8 @@
     "number": 24662
   },
   "AMCLatinAmerica.us@Brazil": {
-    "group": "USA | Networks & Entertainment",
-    "number": 5960
+    "group": "Movies",
+    "number": 24694
   },
   "AMCThrillers.us@SD": {
     "group": "Movies",
@@ -2356,8 +2376,8 @@
     "number": 2464
   },
   "APN.in@SD": {
-    "group": "News | International",
-    "number": 2267
+    "group": "India | Hindi & General",
+    "number": 16808
   },
   "APN.in@SD#2": {
     "group": "India | Hindi & General",
@@ -2366,6 +2386,10 @@
   "APara.tr@SD": {
     "group": "News | International",
     "number": 2599
+  },
+  "APlusTV.pk@SD": {
+    "group": "Pakistan",
+    "number": 22059
   },
   "ARB24.az@SD": {
     "group": "News | International",
@@ -2378,6 +2402,14 @@
   "ARTNTV.us@SD": {
     "group": "USA | Networks & Entertainment",
     "number": 5971
+  },
+  "ARYDigital.pk@UK": {
+    "group": "Pakistan",
+    "number": 22060
+  },
+  "ARYNews.pk@SD": {
+    "group": "Pakistan",
+    "number": 22055
   },
   "AS3SportTV.ve@SD": {
     "group": "Live Sports",
@@ -2636,8 +2668,16 @@
     "number": 5469
   },
   "AceTV.us@SD": {
+    "group": "Live Sports",
+    "number": 1563
+  },
+  "AceTV.us@SD#2": {
     "group": "USA | Networks & Entertainment",
-    "number": 5468
+    "number": 5439
+  },
+  "AcentoTV.do@SD": {
+    "group": "News | International",
+    "number": 2263
   },
   "Action.fr@SD": {
     "group": "Movies",
@@ -2942,6 +2982,10 @@
   "AlYaumTV.ae@SD": {
     "group": "News | International",
     "number": 2051
+  },
+  "AlalamNewsChannel.ir": {
+    "group": "News | International",
+    "number": 2272
   },
   "AlalamNewsChannelSyria.sy@SD": {
     "group": "News | International",
@@ -3267,6 +3311,10 @@
     "group": "Movies",
     "number": 24283
   },
+  "AnmolTV.in@SD": {
+    "group": "India | Hindi & General",
+    "number": 16816
+  },
   "Antena3CNN.ro@HD": {
     "group": "News | International",
     "number": 2338
@@ -3356,8 +3404,8 @@
     "number": 1295
   },
   "ArgusNews.in@SD": {
-    "group": "News | International",
-    "number": 2473
+    "group": "India | Hindi & General",
+    "number": 16782
   },
   "ArgusNews.in@SD#2": {
     "group": "India | Hindi & General",
@@ -3571,6 +3619,10 @@
     "group": "Canada | General & News",
     "number": 3170
   },
+  "B1.ro@HD": {
+    "group": "News | International",
+    "number": 2284
+  },
   "B1.ro@SD": {
     "group": "News | International",
     "number": 2340
@@ -3580,12 +3632,16 @@
     "number": 24091
   },
   "B4UBhojpuri.in@SD": {
+    "group": "India | Hindi & General",
+    "number": 16790
+  },
+  "B4UBhojpuri.in@SD#2": {
     "group": "Movies",
-    "number": 24044
+    "number": 24114
   },
   "B4UKadak.in@SD": {
-    "group": "Movies",
-    "number": 24582
+    "group": "India | Hindi & General",
+    "number": 16818
   },
   "B4UMovies.in@India": {
     "group": "Movies",
@@ -3618,6 +3674,10 @@
   "BBCFood.us@SD": {
     "group": "USA | Documentary & Lifestyle",
     "number": 14005
+  },
+  "BBCFood.us@SD#2": {
+    "group": "India | Hindi & General",
+    "number": 16788
   },
   "BBCHome.us": {
     "group": "USA | Documentary & Lifestyle",
@@ -3748,8 +3808,8 @@
     "number": 5910
   },
   "BIGTV.in@SD": {
-    "group": "News | International",
-    "number": 2417
+    "group": "India | Hindi & General",
+    "number": 16841
   },
   "BIGTV.in@SD#2": {
     "group": "India | Hindi & General",
@@ -3908,6 +3968,10 @@
     "number": 30807
   },
   "BalleBalle.in@SD": {
+    "group": "India | Hindi & General",
+    "number": 16791
+  },
+  "BalleBalle.in@SD#2": {
     "group": "Music",
     "number": 30000
   },
@@ -4051,6 +4115,10 @@
     "group": "USA | Networks & Entertainment",
     "number": 5733
   },
+  "BeverlyHillbillies.us@US#2": {
+    "group": "Movies",
+    "number": 24414
+  },
   "BeverlyHills90210.us@SD": {
     "group": "USA | Networks & Entertainment",
     "number": 5583
@@ -4080,8 +4148,8 @@
     "number": 16641
   },
   "Bharat24.in@SD": {
-    "group": "News | International",
-    "number": 2311
+    "group": "India | Hindi & General",
+    "number": 16082
   },
   "Bharat24.in@SD#2": {
     "group": "India | Hindi & General",
@@ -4098,6 +4166,10 @@
   "BharatExpress.in@SD#2": {
     "group": "India | Hindi & General",
     "number": 16623
+  },
+  "BharatSamachar.in@SD": {
+    "group": "India | Hindi & General",
+    "number": 16809
   },
   "BhojpuriCinema.in@SD": {
     "group": "Movies",
@@ -4184,8 +4256,8 @@
     "number": 10075
   },
   "BloombergOriginals.us@US": {
-    "group": "News | International",
-    "number": 2010
+    "group": "USA | News & Business",
+    "number": 10103
   },
   "BloombergOriginals.us@US#2": {
     "group": "USA | News & Business",
@@ -4200,8 +4272,8 @@
     "number": 10092
   },
   "BloombergTV.us@LiveEvent": {
-    "group": "News | International",
-    "number": 2060
+    "group": "USA | News & Business",
+    "number": 10101
   },
   "BloombergTV.us@LiveEvent#2": {
     "group": "USA | News & Business",
@@ -4787,6 +4859,10 @@
     "group": "Canada | General & News",
     "number": 3007
   },
+  "CBCNewsNetwork.ca@SD#2": {
+    "group": "Canada | General & News",
+    "number": 3494
+  },
   "CBCTV8.bb@SD": {
     "group": "Canada | General & News",
     "number": 3008
@@ -5287,6 +5363,10 @@
     "group": "Canada | General & News",
     "number": 3246
   },
+  "CTVDlaCiebieTV.ee@SD": {
+    "group": "Canada | General & News",
+    "number": 3495
+  },
   "CTVNAKDPlus.in@SD": {
     "group": "India | Hindi & General",
     "number": 16659
@@ -5334,6 +5414,10 @@
   "CadenaElite.es@SD": {
     "group": "Music",
     "number": 30758
+  },
+  "CadenaEliteGranada.es@SD": {
+    "group": "Music",
+    "number": 30829
   },
   "CafeFilm.ir@SD": {
     "group": "Movies",
@@ -5819,6 +5903,10 @@
     "group": "Movies",
     "number": 24007
   },
+  "Cinemax.us@West#2": {
+    "group": "Movies",
+    "number": 24453
+  },
   "Cinemax2.cz@Czechia": {
     "group": "Movies",
     "number": 24238
@@ -6094,6 +6182,10 @@
   "ColorsGujarati.in@SD": {
     "group": "India | Punjabi & Regional",
     "number": 18019
+  },
+  "ColorsInfinity.in@HD": {
+    "group": "India | Hindi & General",
+    "number": 16819
   },
   "ColorsKannada.in@HD": {
     "group": "India | Punjabi & Regional",
@@ -6448,8 +6540,8 @@
     "number": 16002
   },
   "DDNews.in@HD": {
-    "group": "News | International",
-    "number": 2068
+    "group": "India | Hindi & General",
+    "number": 16799
   },
   "DDNews.in@HD#2": {
     "group": "India | Hindi & General",
@@ -6495,6 +6587,10 @@
     "group": "India | South (Tamil & Telugu)",
     "number": 20023
   },
+  "DDTamil.in@SD#2": {
+    "group": "India | South (Tamil & Telugu)",
+    "number": 20034
+  },
   "DDTripura.in@SD": {
     "group": "India | Hindi & General",
     "number": 16217
@@ -6507,9 +6603,17 @@
     "group": "India | Hindi & General",
     "number": 16776
   },
+  "DDUttarPradesh.in@SD#2": {
+    "group": "India | Hindi & General",
+    "number": 16792
+  },
   "DDUttarakhand.in@SD": {
     "group": "India | Hindi & General",
     "number": 16449
+  },
+  "DDUttarakhand.in@SD#2": {
+    "group": "India | Hindi & General",
+    "number": 16825
   },
   "DDYadagiri.in@SD": {
     "group": "India | Hindi & General",
@@ -6943,6 +7047,10 @@
     "group": "USA | Networks & Entertainment",
     "number": 5600
   },
+  "DoveChannel.us@SD#2": {
+    "group": "Movies",
+    "number": 24044
+  },
   "DoyelTV.ca@SD": {
     "group": "Canada | General & News",
     "number": 3016
@@ -7159,6 +7267,10 @@
     "group": "Canada | General & News",
     "number": 3144
   },
+  "EawazTV.ca@SD#2": {
+    "group": "Pakistan",
+    "number": 22057
+  },
   "EbonyTVbyLionsgate.us@SD": {
     "group": "Movies",
     "number": 24011
@@ -7292,8 +7404,12 @@
     "number": 16465
   },
   "EpicBhojpuri.in@Digital": {
+    "group": "India | Hindi & General",
+    "number": 16798
+  },
+  "EpicBhojpuri.in@Digital#2": {
     "group": "Movies",
-    "number": 24185
+    "number": 24582
   },
   "EpicBhojpuri.in@SD": {
     "group": "Movies",
@@ -8087,6 +8203,10 @@
     "group": "Music",
     "number": 30427
   },
+  "FirstMusicChannelRussia.by@SD": {
+    "group": "Music",
+    "number": 30820
+  },
   "FlashHaberTV.tr@SD": {
     "group": "News | International",
     "number": 2445
@@ -8307,9 +8427,25 @@
     "group": "Live Sports",
     "number": 1174
   },
+  "FoxSports2LatinAmerica.us@South": {
+    "group": "Live Sports",
+    "number": 1570
+  },
+  "FoxSports3LatinAmerica.us@Panregional": {
+    "group": "Live Sports",
+    "number": 1567
+  },
+  "FoxSportsLatinAmerica.us@South": {
+    "group": "Live Sports",
+    "number": 1566
+  },
   "FoxSportsNews.au@SD": {
     "group": "Live Sports",
     "number": 1283
+  },
+  "FoxWeather.us": {
+    "group": "USA | Networks & Entertainment",
+    "number": 5203
   },
   "FoxWeather.us@KTVU": {
     "group": "USA | Networks & Entertainment",
@@ -8436,8 +8572,8 @@
     "number": 24015
   },
   "GSTV.in@SD": {
-    "group": "News | International",
-    "number": 2624
+    "group": "India | Hindi & General",
+    "number": 16836
   },
   "GSTV.in@SD#2": {
     "group": "India | Hindi & General",
@@ -8699,6 +8835,10 @@
     "group": "Movies",
     "number": 24500
   },
+  "GolfChannel.us@SD": {
+    "group": "Live Sports",
+    "number": 1568
+  },
   "GolfChannelLatinAmerica.us@SD": {
     "group": "Live Sports",
     "number": 1285
@@ -8887,6 +9027,14 @@
     "group": "Movies",
     "number": 24666
   },
+  "HBOFamily.br@SD": {
+    "group": "Movies",
+    "number": 24700
+  },
+  "HBOHits.us@East": {
+    "group": "Movies",
+    "number": 24704
+  },
   "HBOHits.us@EastHD": {
     "group": "Movies",
     "number": 24016
@@ -8898,6 +9046,10 @@
   "HBOMundi.br@SD": {
     "group": "Movies",
     "number": 24681
+  },
+  "HBOPlus.br@SD": {
+    "group": "Movies",
+    "number": 24701
   },
   "HBOPop.br@SD": {
     "group": "Movies",
@@ -8948,8 +9100,8 @@
     "number": 30742
   },
   "HNN24x7.in@SD": {
-    "group": "News | International",
-    "number": 2490
+    "group": "India | Hindi & General",
+    "number": 16803
   },
   "HNN24x7.in@SD#2": {
     "group": "India | Hindi & General",
@@ -9140,8 +9292,12 @@
     "number": 5114
   },
   "HighNews.in@SD": {
+    "group": "News | International",
+    "number": 2286
+  },
+  "HighNews.in@SD#2": {
     "group": "India | Hindi & General",
-    "number": 16376
+    "number": 16821
   },
   "HighVisionTV.us@SD": {
     "group": "Music",
@@ -9152,8 +9308,12 @@
     "number": 5762
   },
   "HindiHits.in@SD": {
+    "group": "India | Hindi & General",
+    "number": 16813
+  },
+  "HindiHits.in@SD#2": {
     "group": "Music",
-    "number": 30093
+    "number": 30821
   },
   "HindiKhabar.in@SD": {
     "group": "India | Hindi & General",
@@ -9240,8 +9400,8 @@
     "number": 14073
   },
   "HornbillTV.in@SD": {
-    "group": "News | International",
-    "number": 2284
+    "group": "India | Hindi & General",
+    "number": 16793
   },
   "HornbillTV.in@SD#2": {
     "group": "India | Hindi & General",
@@ -9296,8 +9456,8 @@
     "number": 30335
   },
   "IBC24.in@SD": {
-    "group": "News | International",
-    "number": 2589
+    "group": "India | Hindi & General",
+    "number": 16376
   },
   "IBC24.in@SD#2": {
     "group": "India | Hindi & General",
@@ -9346,6 +9506,10 @@
   "ILoveLucy.us@SD": {
     "group": "USA | Networks & Entertainment",
     "number": 5765
+  },
+  "IMPACTWrestling.us@SD": {
+    "group": "Live Sports",
+    "number": 1562
   },
   "IN1600001OG": {
     "group": "India | Punjabi & Regional",
@@ -9731,6 +9895,10 @@
     "group": "India | Hindi & General",
     "number": 16749
   },
+  "IN4900002RV": {
+    "group": "Music",
+    "number": 30615
+  },
   "IN4900003U3": {
     "group": "India | Hindi & General",
     "number": 16115
@@ -9992,8 +10160,8 @@
     "number": 5358
   },
   "INH24x7.in@SD": {
-    "group": "News | International",
-    "number": 2357
+    "group": "India | Hindi & General",
+    "number": 16783
   },
   "INH24x7.in@SD#2": {
     "group": "India | Hindi & General",
@@ -10296,8 +10464,8 @@
     "number": 5503
   },
   "JK24x7News.in@SD": {
-    "group": "News | International",
-    "number": 2625
+    "group": "India | Hindi & General",
+    "number": 16785
   },
   "JK24x7News.in@SD#2": {
     "group": "India | Hindi & General",
@@ -10327,6 +10495,10 @@
     "group": "Movies",
     "number": 24471
   },
+  "JalwaTV.pk@SD": {
+    "group": "Pakistan",
+    "number": 22061
+  },
   "JanTV.in@SD": {
     "group": "India | Hindi & General",
     "number": 16383
@@ -10344,8 +10516,8 @@
     "number": 16593
   },
   "JantantraTV.in@SD": {
-    "group": "News | International",
-    "number": 2286
+    "group": "India | Hindi & General",
+    "number": 16810
   },
   "JantantraTV.in@SD#2": {
     "group": "India | Hindi & General",
@@ -10414,6 +10586,10 @@
   "JordanSongs.jo@SD": {
     "group": "Music",
     "number": 30191
+  },
+  "JordanSport.jo@SD": {
+    "group": "Live Sports",
+    "number": 1580
   },
   "JoshuaTV.pk@SD": {
     "group": "Pakistan",
@@ -10696,8 +10872,8 @@
     "number": 16699
   },
   "KashishNews.in@SD": {
-    "group": "News | International",
-    "number": 2178
+    "group": "India | Hindi & General",
+    "number": 16811
   },
   "KashishNews.in@SD#2": {
     "group": "India | Hindi & General",
@@ -10728,16 +10904,16 @@
     "number": 5965
   },
   "KhabarFast.in@SD": {
-    "group": "News | International",
-    "number": 2290
+    "group": "India | Hindi & General",
+    "number": 16822
   },
   "KhabarFast.in@SD#2": {
     "group": "India | Hindi & General",
     "number": 16389
   },
   "KhabrainAbhiTak.in@SD": {
-    "group": "News | International",
-    "number": 2303
+    "group": "India | Hindi & General",
+    "number": 16784
   },
   "KhabrainAbhiTak.in@SD#2": {
     "group": "India | Hindi & General",
@@ -11451,6 +11627,10 @@
     "group": "Live Sports",
     "number": 1021
   },
+  "MMATV.us@SD": {
+    "group": "Live Sports",
+    "number": 1565
+  },
   "MMATVcom.ru@SD": {
     "group": "Live Sports",
     "number": 1022
@@ -11900,8 +12080,8 @@
     "number": 16507
   },
   "MadhimugamTV.in@SD": {
-    "group": "News | International",
-    "number": 2296
+    "group": "India | Hindi & General",
+    "number": 16826
   },
   "MadhimugamTV.in@SD#2": {
     "group": "India | Hindi & General",
@@ -12044,12 +12224,20 @@
     "number": 16297
   },
   "ManoranjanGrand.in@SD": {
+    "group": "India | Hindi & General",
+    "number": 16824
+  },
+  "ManoranjanGrand.in@SD#2": {
     "group": "Movies",
-    "number": 24453
+    "number": 24711
   },
   "ManoranjanMovies.in@SD": {
     "group": "Movies",
     "number": 24314
+  },
+  "ManoranjanMovies.in@SD#2": {
+    "group": "Movies",
+    "number": 24712
   },
   "ManoranjanPrime.in@SD": {
     "group": "India | Hindi & General",
@@ -12116,8 +12304,8 @@
     "number": 1182
   },
   "MathrubhumiNews.in@SD": {
-    "group": "News | International",
-    "number": 2298
+    "group": "India | Hindi & General",
+    "number": 16529
   },
   "MathrubhumiNews.in@SD#2": {
     "group": "India | Hindi & General",
@@ -12134,6 +12322,10 @@
   "MaverickBlackCinema.us@SD": {
     "group": "Movies",
     "number": 24019
+  },
+  "Max.ca@SD": {
+    "group": "Music",
+    "number": 30602
   },
   "MaxSport1.bg@SD": {
     "group": "Live Sports",
@@ -12255,6 +12447,10 @@
     "group": "Movies",
     "number": 24021
   },
+  "MegaNews.gr@HD": {
+    "group": "News | International",
+    "number": 2218
+  },
   "MegaTV.in@SD": {
     "group": "News | International",
     "number": 2370
@@ -12368,8 +12564,8 @@
     "number": 30108
   },
   "Mh1News.in@SD": {
-    "group": "News | International",
-    "number": 2299
+    "group": "India | Hindi & General",
+    "number": 16827
   },
   "Mh1News.in@SD#2": {
     "group": "India | Hindi & General",
@@ -12540,8 +12736,8 @@
     "number": 3408
   },
   "MoonTV.in@SD": {
-    "group": "News | International",
-    "number": 2374
+    "group": "India | Hindi & General",
+    "number": 16830
   },
   "MoonTV.in@SD#2": {
     "group": "India | Hindi & General",
@@ -12664,8 +12860,8 @@
     "number": 2237
   },
   "MunsifTV.in@SD": {
-    "group": "News | International",
-    "number": 2301
+    "group": "India | Hindi & General",
+    "number": 16787
   },
   "MunsifTV.in@SD#2": {
     "group": "India | Hindi & General",
@@ -13000,8 +13196,8 @@
     "number": 16686
   },
   "NENews.in@SD": {
-    "group": "News | International",
-    "number": 2128
+    "group": "India | Hindi & General",
+    "number": 16794
   },
   "NENews.in@SD#2": {
     "group": "India | Hindi & General",
@@ -13032,12 +13228,20 @@
     "number": 2191
   },
   "NHBollyFlix.in@HD": {
+    "group": "India | Hindi & General",
+    "number": 16837
+  },
+  "NHBollyFlix.in@HD#2": {
     "group": "Movies",
-    "number": 24200
+    "number": 24702
   },
   "NHBollyRaga.in@HD": {
+    "group": "India | Hindi & General",
+    "number": 16838
+  },
+  "NHBollyRaga.in@HD#2": {
     "group": "Music",
-    "number": 30208
+    "number": 30795
   },
   "NHKWorldJapan.jp@SD": {
     "group": "News | International",
@@ -13356,8 +13560,8 @@
     "number": 16163
   },
   "News18Bangla.in@SD": {
-    "group": "News | International",
-    "number": 2190
+    "group": "India | Hindi & General",
+    "number": 16781
   },
   "News18Bangla.in@SD#2": {
     "group": "India | Hindi & General",
@@ -13456,8 +13660,8 @@
     "number": 16720
   },
   "News24MPChhattisgarh.in@SD": {
-    "group": "News | International",
-    "number": 2305
+    "group": "India | Hindi & General",
+    "number": 16795
   },
   "News24MPChhattisgarh.in@SD#2": {
     "group": "India | Hindi & General",
@@ -13500,8 +13704,8 @@
     "number": 2426
   },
   "NewsDaily24.in@SD": {
-    "group": "News | International",
-    "number": 2306
+    "group": "India | Hindi & General",
+    "number": 16828
   },
   "NewsDaily24.in@SD#2": {
     "group": "India | Hindi & General",
@@ -13532,8 +13736,8 @@
     "number": 16309
   },
   "NewsLiveBangla.in@SD": {
-    "group": "News | International",
-    "number": 2307
+    "group": "India | Hindi & General",
+    "number": 16831
   },
   "NewsLiveBangla.in@SD#2": {
     "group": "India | Hindi & General",
@@ -13548,12 +13752,16 @@
     "number": 18049
   },
   "NewsNation.in@SD": {
-    "group": "News | International",
-    "number": 2090
+    "group": "India | Hindi & General",
+    "number": 16807
   },
   "NewsNation.in@SD#2": {
     "group": "India | Hindi & General",
     "number": 16310
+  },
+  "NewsNation.us@SD": {
+    "group": "News | International",
+    "number": 2128
   },
   "NewsNation81.in@SD": {
     "group": "India | Hindi & General",
@@ -13600,8 +13808,12 @@
     "number": 16517
   },
   "NewsXWorld.in@HD": {
+    "group": "News | International",
+    "number": 2296
+  },
+  "NewsXWorld.in@HD#2": {
     "group": "India | Hindi & General",
-    "number": 16518
+    "number": 16832
   },
   "Newsmax2.us@KPVMLD": {
     "group": "USA | News & Business",
@@ -14284,16 +14496,20 @@
     "number": 2243
   },
   "PTCChakde.in@SD": {
+    "group": "India | Hindi & General",
+    "number": 16796
+  },
+  "PTCChakde.in@SD#2": {
     "group": "Music",
-    "number": 30602
+    "number": 30259
   },
   "PTCMusic.in@SD": {
     "group": "Music",
     "number": 30115
   },
   "PTCNews.in@SD": {
-    "group": "News | International",
-    "number": 2423
+    "group": "India | Punjabi & Regional",
+    "number": 18062
   },
   "PTCNews.in@SD#2": {
     "group": "India | Punjabi & Regional",
@@ -14410,6 +14626,10 @@
   "PardesiTV.ca@SD": {
     "group": "Canada | General & News",
     "number": 3184
+  },
+  "PardesiTV.ca@SD#2": {
+    "group": "India | Hindi & General",
+    "number": 16805
   },
   "ParrandaVallenata.co@SD": {
     "group": "Music",
@@ -14574,6 +14794,10 @@
   "Pitaara.in@SD": {
     "group": "Movies",
     "number": 24078
+  },
+  "Pitaara.in@SD#2": {
+    "group": "Movies",
+    "number": 24185
   },
   "PitaaraComedy.in@SD": {
     "group": "India | Punjabi & Regional",
@@ -15408,8 +15632,8 @@
     "number": 1402
   },
   "PolimerNews.in@SD": {
-    "group": "News | International",
-    "number": 2241
+    "group": "India | Hindi & General",
+    "number": 16833
   },
   "PolimerNews.in@SD#2": {
     "group": "India | Hindi & General",
@@ -15476,8 +15700,8 @@
     "number": 5181
   },
   "PowerTV.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16461
+    "group": "News | International",
+    "number": 2060
   },
   "PowerTV.in@SD#2": {
     "group": "India | Hindi & General",
@@ -15508,8 +15732,8 @@
     "number": 18046
   },
   "PragNews.in@SD": {
-    "group": "News | International",
-    "number": 2310
+    "group": "India | Hindi & General",
+    "number": 16812
   },
   "PragNews.in@SD#2": {
     "group": "India | Hindi & General",
@@ -15636,8 +15860,8 @@
     "number": 16544
   },
   "PublicFirst.in@SD": {
-    "group": "News | International",
-    "number": 2424
+    "group": "India | Hindi & General",
+    "number": 16823
   },
   "PublicFirst.in@SD#2": {
     "group": "India | Hindi & General",
@@ -16023,6 +16247,10 @@
     "group": "Music",
     "number": 30603
   },
+  "RadioBonita1067FMLaMana.ec@SD": {
+    "group": "Music",
+    "number": 30824
+  },
   "RadioBrunoTV.it@SD": {
     "group": "Music",
     "number": 30214
@@ -16063,9 +16291,17 @@
     "group": "Music",
     "number": 30296
   },
+  "RadioFMMundoQuito.ec@SD": {
+    "group": "Music",
+    "number": 30590
+  },
   "RadioFantastica989FM.ec@SD": {
     "group": "Music",
     "number": 30536
+  },
+  "RadioFantastica989FMTulcan.ec@SD": {
+    "group": "Music",
+    "number": 30883
   },
   "RadioFxNet.ro@HD": {
     "group": "Music",
@@ -16287,6 +16523,10 @@
     "group": "India | Hindi & General",
     "number": 16327
   },
+  "RakutenViki.us@US": {
+    "group": "Movies",
+    "number": 24698
+  },
   "RallyTV.us@SD": {
     "group": "Live Sports",
     "number": 1116
@@ -16314,6 +16554,10 @@
   "RealAmericasVoice.us@KPVMLD": {
     "group": "USA | Networks & Entertainment",
     "number": 5182
+  },
+  "RealAmericasVoice.us@SD": {
+    "group": "News | International",
+    "number": 2267
   },
   "RealLifeNetwork.us@HD": {
     "group": "USA | Networks & Entertainment",
@@ -16440,8 +16684,12 @@
     "number": 16528
   },
   "RepublicBangla.in@SD": {
+    "group": "News | International",
+    "number": 2068
+  },
+  "RepublicBangla.in@SD#2": {
     "group": "India | Hindi & General",
-    "number": 16529
+    "number": 16801
   },
   "RepublicBharat.in@SD": {
     "group": "News | International",
@@ -16788,8 +17036,8 @@
     "number": 16332
   },
   "SadhnaPlusNews.in@SD": {
-    "group": "News | International",
-    "number": 2595
+    "group": "India | Hindi & General",
+    "number": 16814
   },
   "SadhnaTV.in@SD": {
     "group": "India | Hindi & General",
@@ -16848,8 +17096,8 @@
     "number": 16402
   },
   "SamacharPlus24x7.in@SD": {
-    "group": "News | International",
-    "number": 2272
+    "group": "India | Hindi & General",
+    "number": 16829
   },
   "SamacharPlus24x7.in@SD#2": {
     "group": "India | Hindi & General",
@@ -16872,8 +17120,8 @@
     "number": 16188
   },
   "SandeshNews.in@SD": {
-    "group": "News | International",
-    "number": 2314
+    "group": "India | Hindi & General",
+    "number": 16835
   },
   "SandeshNews.in@SD#2": {
     "group": "India | Hindi & General",
@@ -16884,8 +17132,12 @@
     "number": 30607
   },
   "SangeetBhojpuri.in@SD": {
+    "group": "India | Hindi & General",
+    "number": 16797
+  },
+  "SangeetBhojpuri.in@SD#2": {
     "group": "Music",
-    "number": 30590
+    "number": 30208
   },
   "SangeetMarathi.in@SD": {
     "group": "Music",
@@ -17048,8 +17300,12 @@
     "number": 16763
   },
   "ShemarooJosh.in@SD": {
+    "group": "India | Hindi & General",
+    "number": 16800
+  },
+  "ShemarooJosh.in@SD#2": {
     "group": "Movies",
-    "number": 24114
+    "number": 24200
   },
   "ShemarooMarathiBana.in@SD": {
     "group": "India | Punjabi & Regional",
@@ -17347,6 +17603,14 @@
     "group": "Movies",
     "number": 24413
   },
+  "SonySAB.in@HD": {
+    "group": "India | Hindi & General",
+    "number": 16834
+  },
+  "SonySportsTen1.in@HD": {
+    "group": "Live Sports",
+    "number": 1578
+  },
   "SonySportsTen2.in@SD": {
     "group": "Live Sports",
     "number": 1459
@@ -17355,9 +17619,17 @@
     "group": "Live Sports",
     "number": 1330
   },
+  "SonySportsTen5.in@HD": {
+    "group": "Live Sports",
+    "number": 1579
+  },
   "SonyWah.in@SD": {
+    "group": "India | Hindi & General",
+    "number": 16804
+  },
+  "SonyWah.in@SD#2": {
     "group": "Movies",
-    "number": 24414
+    "number": 24693
   },
   "SonyYay.in@SD": {
     "group": "India | Hindi & General",
@@ -17555,9 +17827,17 @@
     "group": "Movies",
     "number": 24416
   },
+  "StarGold.in@HD": {
+    "group": "India | Hindi & General",
+    "number": 16839
+  },
   "StarGold2.in@SD": {
     "group": "Movies",
     "number": 24034
+  },
+  "StarGoldSelect.in@HD": {
+    "group": "India | Hindi & General",
+    "number": 16815
   },
   "StarJalsha.in@HD": {
     "group": "India | Hindi & General",
@@ -17575,9 +17855,17 @@
     "group": "Movies",
     "number": 24166
   },
+  "StarMovies.in@HD": {
+    "group": "Movies",
+    "number": 24705
+  },
   "StarMoviesMiddleEast.ae@SD": {
     "group": "Movies",
     "number": 24682
+  },
+  "StarMoviesSelect.in@HD": {
+    "group": "Movies",
+    "number": 24703
   },
   "StarPlus.in@HD": {
     "group": "India | Hindi & General",
@@ -17587,9 +17875,25 @@
     "group": "India | Hindi & General",
     "number": 16224
   },
+  "StarSports1.in@HD": {
+    "group": "Live Sports",
+    "number": 1571
+  },
+  "StarSports1Hindi.in@HD": {
+    "group": "Live Sports",
+    "number": 1569
+  },
+  "StarSports2.in@HD": {
+    "group": "Live Sports",
+    "number": 1582
+  },
   "StarSportsKhel.in@SD": {
     "group": "Live Sports",
     "number": 1440
+  },
+  "StarSportsSelect2.in@HD": {
+    "group": "Live Sports",
+    "number": 1572
   },
   "StarTrek.us@US": {
     "group": "USA | Networks & Entertainment",
@@ -17851,6 +18155,10 @@
     "group": "India | Hindi & General",
     "number": 16413
   },
+  "SunMusic.in@HD": {
+    "group": "Music",
+    "number": 30825
+  },
   "SunSurya.in@HD": {
     "group": "India | Hindi & General",
     "number": 16714
@@ -17958,6 +18266,10 @@
   "TAGTV.ca@SD": {
     "group": "Canada | General & News",
     "number": 3121
+  },
+  "TAGTV.ca@SD#2": {
+    "group": "Pakistan",
+    "number": 22051
   },
   "TAPSports.ph@SD": {
     "group": "Live Sports",
@@ -18091,6 +18403,10 @@
     "group": "USA | Networks & Entertainment",
     "number": 5669
   },
+  "TNTNovelas.us@Brazil": {
+    "group": "USA | Networks & Entertainment",
+    "number": 5468
+  },
   "TNTSports.ar@HD": {
     "group": "Live Sports",
     "number": 1334
@@ -18200,8 +18516,8 @@
     "number": 24424
   },
   "TV27News.in@SD": {
-    "group": "News | International",
-    "number": 2322
+    "group": "India | Hindi & General",
+    "number": 16849
   },
   "TV27News.in@SD#2": {
     "group": "India | Hindi & General",
@@ -18251,6 +18567,10 @@
     "group": "India | Hindi & General",
     "number": 16585
   },
+  "TV7National.in@SD#2": {
+    "group": "Music",
+    "number": 30827
+  },
   "TV9Bangla.in@SD": {
     "group": "News | International",
     "number": 2217
@@ -18260,8 +18580,8 @@
     "number": 16010
   },
   "TV9Bharatvarsh.in@SD": {
-    "group": "News | International",
-    "number": 2218
+    "group": "India | Hindi & General",
+    "number": 16079
   },
   "TV9Bharatvarsh.in@SD#2": {
     "group": "India | Hindi & General",
@@ -19003,6 +19323,10 @@
     "group": "USA | Networks & Entertainment",
     "number": 5220
   },
+  "TheWalkingDeadUniverse.us@SD#2": {
+    "group": "Movies",
+    "number": 24695
+  },
   "TheWalkingDeadenEspanol.us@SD": {
     "group": "USA | Networks & Entertainment",
     "number": 5666
@@ -19219,6 +19543,18 @@
     "group": "Music",
     "number": 30391
   },
+  "TraceAfrica.fr@SD": {
+    "group": "Music",
+    "number": 30822
+  },
+  "TraceAfrikora.fr@SD": {
+    "group": "Music",
+    "number": 30830
+  },
+  "TraceAyiti.fr@SD": {
+    "group": "Music",
+    "number": 30831
+  },
   "TraceBrazuca.fr@HD": {
     "group": "Music",
     "number": 30777
@@ -19231,6 +19567,46 @@
     "group": "Music",
     "number": 30663
   },
+  "TraceCaribbean.fr@SD": {
+    "group": "Music",
+    "number": 30832
+  },
+  "TraceIvoire.fr@SD": {
+    "group": "Music",
+    "number": 30833
+  },
+  "TraceJama.fr@SD": {
+    "group": "Music",
+    "number": 30834
+  },
+  "TraceKitoko.fr@SD": {
+    "group": "Music",
+    "number": 30835
+  },
+  "TraceLatina.fr@SD": {
+    "group": "Music",
+    "number": 30836
+  },
+  "TraceMboa.fr@SD": {
+    "group": "Music",
+    "number": 30837
+  },
+  "TraceMuzika.fr@SD": {
+    "group": "Music",
+    "number": 30838
+  },
+  "TraceMziki.fr@SD": {
+    "group": "Music",
+    "number": 30839
+  },
+  "TraceNaija.fr@SD": {
+    "group": "Music",
+    "number": 30840
+  },
+  "TraceNgoma.fr@SD": {
+    "group": "Music",
+    "number": 30841
+  },
   "TraceSportStars.fr@HD": {
     "group": "Live Sports",
     "number": 1137
@@ -19239,9 +19615,45 @@
     "group": "Live Sports",
     "number": 1364
   },
+  "TraceSportStars.fr@SD": {
+    "group": "Live Sports",
+    "number": 1581
+  },
+  "TraceToca.fr@SD": {
+    "group": "Music",
+    "number": 30842
+  },
+  "TraceUK.uk@HD": {
+    "group": "Music",
+    "number": 30843
+  },
+  "TraceUrban.fr@AfricaFranco": {
+    "group": "Music",
+    "number": 30844
+  },
+  "TraceUrban.fr@CaribbeanAndIndianOcean": {
+    "group": "Music",
+    "number": 30845
+  },
+  "TraceUrban.fr@HD": {
+    "group": "Music",
+    "number": 30846
+  },
+  "TraceUrban.fr@InternationalHD": {
+    "group": "Music",
+    "number": 30847
+  },
   "TraceUrban.fr@SD": {
     "group": "Music",
     "number": 30141
+  },
+  "TraceUrban.fr@SouthernAfrica": {
+    "group": "Music",
+    "number": 30848
+  },
+  "TraceVanillaIslands.fr@SD": {
+    "group": "Music",
+    "number": 30823
   },
   "TraditionalTV.ro@SD": {
     "group": "Music",
@@ -19572,8 +19984,8 @@
     "number": 1387
   },
   "VTVNews.in@SD": {
-    "group": "News | International",
-    "number": 2263
+    "group": "India | Hindi & General",
+    "number": 16786
   },
   "VTVNews.in@SD#2": {
     "group": "India | Hindi & General",
@@ -19632,8 +20044,8 @@
     "number": 5832
   },
   "VelichamTV.in@SD": {
-    "group": "News | International",
-    "number": 2430
+    "group": "India | Hindi & General",
+    "number": 16802
   },
   "VelichamTV.in@SD#2": {
     "group": "India | Hindi & General",
@@ -19667,6 +20079,14 @@
     "group": "News | International",
     "number": 2400
   },
+  "Vevo2K.us@SD": {
+    "group": "Music",
+    "number": 30817
+  },
+  "Vevo90s.us@SD": {
+    "group": "Music",
+    "number": 30818
+  },
   "VevoCountry.us@SD": {
     "group": "Music",
     "number": 30759
@@ -19678,6 +20098,10 @@
   "VevoPop.us@SD": {
     "group": "Music",
     "number": 30757
+  },
+  "VevoRB.us@SD": {
+    "group": "Music",
+    "number": 30819
   },
   "VevoTrueSchoolHipHop.us@SD": {
     "group": "Music",
@@ -19750,6 +20174,10 @@
   "VinhLongTV4.vn@SD": {
     "group": "Live Sports",
     "number": 1414
+  },
+  "VinhLongTV5.vn@SD": {
+    "group": "Music",
+    "number": 30828
   },
   "VintageMusic.cr@SD": {
     "group": "Music",
@@ -19871,6 +20299,10 @@
     "group": "USA | News & Business",
     "number": 10021
   },
+  "WFTV91.us@HD": {
+    "group": "USA | News & Business",
+    "number": 10102
+  },
   "WGGSTV161.us@HD": {
     "group": "USA | Networks & Entertainment",
     "number": 5683
@@ -19882,6 +20314,10 @@
   "WION.in@SD": {
     "group": "News | International",
     "number": 2254
+  },
+  "WJBK21.us@HD": {
+    "group": "News | International",
+    "number": 2178
   },
   "WLMB.us@SD": {
     "group": "USA | Networks & Entertainment",
@@ -19910,6 +20346,10 @@
   "WOXTV.us@SD": {
     "group": "Music",
     "number": 30650
+  },
+  "WPTVTV51.us@HD": {
+    "group": "News | International",
+    "number": 2090
   },
   "WSOCNow.us@SD": {
     "group": "USA | News & Business",
@@ -20004,8 +20444,12 @@
     "number": 5943
   },
   "WeatherNation.us@SD": {
+    "group": "News | International",
+    "number": 2241
+  },
+  "WeatherNation.us@SD#2": {
     "group": "USA | Networks & Entertainment",
-    "number": 5439
+    "number": 5042
   },
   "WeatherSpy.in@SD": {
     "group": "India | Hindi & General",
@@ -20058,6 +20502,10 @@
   "WildTV.ca@SD": {
     "group": "Canada | General & News",
     "number": 3029
+  },
+  "WildTV.ca@SD#2": {
+    "group": "Movies",
+    "number": 24696
   },
   "WillametteFallsMediaCenter.us@SD": {
     "group": "USA | Networks & Entertainment",
@@ -20218,6 +20666,10 @@
   "YTATV.us@SD": {
     "group": "USA | Networks & Entertainment",
     "number": 5570
+  },
+  "YTATV.us@SD#2": {
+    "group": "Movies",
+    "number": 24699
   },
   "YahooFinance.us@SD": {
     "group": "USA | Networks & Entertainment",
@@ -20424,8 +20876,12 @@
     "number": 2283
   },
   "Zoom.in@SD#2": {
+    "group": "India | Hindi & General",
+    "number": 16789
+  },
+  "Zoom.in@SD#3": {
     "group": "Music",
-    "number": 30259
+    "number": 30093
   },
   "ZweiMusicTelevision.de@SD": {
     "group": "Music",
@@ -20558,6 +21014,10 @@
   "beINSports8.qa@MENA": {
     "group": "Live Sports",
     "number": 1531
+  },
+  "beINSports9.qa@MENA": {
+    "group": "Live Sports",
+    "number": 1564
   },
   "beINSportsEnglish1.qa@SD": {
     "group": "Live Sports",
@@ -20699,6 +21159,10 @@
     "group": "Live Sports",
     "number": 1556
   },
+  "fe98def1-6f32-4ff5-83df-ddc1531e7016": {
+    "group": "Movies",
+    "number": 24697
+  },
   "geFast.br@SD": {
     "group": "Live Sports",
     "number": 1018
@@ -20743,9 +21207,21 @@
     "group": "Music",
     "number": 30656
   },
+  "local:02f31259f1f4dbae": {
+    "group": "Music",
+    "number": 30863
+  },
   "local:039366d8454d0a9a": {
     "group": "Music",
     "number": 30653
+  },
+  "local:0425bbc77be86d42": {
+    "group": "Live Sports",
+    "number": 1617
+  },
+  "local:0443685fee0365dc": {
+    "group": "Music",
+    "number": 30849
   },
   "local:0499c666f7091ab8": {
     "group": "Music",
@@ -20755,9 +21231,29 @@
     "group": "Movies",
     "number": 24489
   },
+  "local:06c21868d67c067e": {
+    "group": "Movies",
+    "number": 24724
+  },
   "local:06f3612b50a62f06": {
     "group": "India | Hindi & General",
     "number": 16607
+  },
+  "local:0737def1096a7896": {
+    "group": "Live Sports",
+    "number": 1575
+  },
+  "local:083530d32927e206": {
+    "group": "Music",
+    "number": 30871
+  },
+  "local:0849970784ec9e66": {
+    "group": "Live Sports",
+    "number": 1591
+  },
+  "local:08f8961f87a0254c": {
+    "group": "Live Sports",
+    "number": 1596
   },
   "local:095f5d7567da3c32": {
     "group": "News | International",
@@ -20771,6 +21267,18 @@
     "group": "News | International",
     "number": 2488
   },
+  "local:0fc8f8c61c0df500": {
+    "group": "Music",
+    "number": 30860
+  },
+  "local:100585a27886221f": {
+    "group": "Live Sports",
+    "number": 1577
+  },
+  "local:10b5ef4ecc1f9fce": {
+    "group": "Live Sports",
+    "number": 1609
+  },
   "local:10dfdff8e7af0f95": {
     "group": "India | Hindi & General",
     "number": 16619
@@ -20783,9 +21291,21 @@
     "group": "Live Sports",
     "number": 1382
   },
+  "local:14394f0c43f38872": {
+    "group": "Live Sports",
+    "number": 1610
+  },
   "local:149b47764412c0a1": {
     "group": "Movies",
     "number": 24518
+  },
+  "local:1534a4400b05af3c": {
+    "group": "USA | Networks & Entertainment",
+    "number": 6002
+  },
+  "local:15d5434e99face91": {
+    "group": "Pakistan",
+    "number": 22065
   },
   "local:15fca45f5f43e543": {
     "group": "Music",
@@ -20795,13 +21315,29 @@
     "group": "USA | Networks & Entertainment",
     "number": 5961
   },
+  "local:170d409ef0728295": {
+    "group": "Movies",
+    "number": 24710
+  },
   "local:17a55ac4ca363ba0": {
     "group": "Live Sports",
     "number": 1404
   },
+  "local:1854ea452e9f7571": {
+    "group": "Movies",
+    "number": 24726
+  },
   "local:18b84c4419d0e22e": {
     "group": "Movies",
     "number": 24491
+  },
+  "local:18bb2aa9f56bb866": {
+    "group": "Live Sports",
+    "number": 1612
+  },
+  "local:19023d66496cfe27": {
+    "group": "Movies",
+    "number": 24716
   },
   "local:19766926e0e01a1b": {
     "group": "Live Sports",
@@ -20811,9 +21347,17 @@
     "group": "Live Sports",
     "number": 1415
   },
+  "local:1aa4d91947c558fb": {
+    "group": "Live Sports",
+    "number": 1583
+  },
   "local:1d1518c477040a97": {
     "group": "India | Hindi & General",
     "number": 16626
+  },
+  "local:1d4478557e2a7673": {
+    "group": "Live Sports",
+    "number": 1588
   },
   "local:1df4d96d628f8259": {
     "group": "News | International",
@@ -20827,6 +21371,14 @@
     "group": "Music",
     "number": 30582
   },
+  "local:20122d5cc8d6b012": {
+    "group": "Music",
+    "number": 30878
+  },
+  "local:20665f436e204ae4": {
+    "group": "Movies",
+    "number": 24709
+  },
   "local:206f9f3ed3a16239": {
     "group": "News | International",
     "number": 2536
@@ -20835,9 +21387,17 @@
     "group": "Live Sports",
     "number": 1416
   },
+  "local:240fd807dff67dcc": {
+    "group": "Live Sports",
+    "number": 1592
+  },
   "local:2513236e68740947": {
     "group": "USA | Kids & Family",
     "number": 12064
+  },
+  "local:262b931d5d533972": {
+    "group": "News | International",
+    "number": 2305
   },
   "local:26be2d235c6e1837": {
     "group": "Pakistan",
@@ -20859,9 +21419,25 @@
     "group": "Movies",
     "number": 24439
   },
+  "local:2a463ff8f297a68f": {
+    "group": "Music",
+    "number": 30851
+  },
+  "local:2c416b6843c96797": {
+    "group": "Movies",
+    "number": 24722
+  },
+  "local:2e6282e0c8ab8426": {
+    "group": "Live Sports",
+    "number": 1607
+  },
   "local:302cc8d46c683cf1": {
     "group": "Music",
     "number": 30700
+  },
+  "local:31615e926ea1ae60": {
+    "group": "Live Sports",
+    "number": 1613
   },
   "local:326cf8f260b6b9fb": {
     "group": "News | International",
@@ -20874,6 +21450,10 @@
   "local:3374263cb12689e2": {
     "group": "India | Hindi & General",
     "number": 16604
+  },
+  "local:33d415c8a7d4d9ef": {
+    "group": "Live Sports",
+    "number": 1599
   },
   "local:3432f0e3ae02c371": {
     "group": "India | Hindi & General",
@@ -20895,9 +21475,25 @@
     "group": "Music",
     "number": 30679
   },
+  "local:38329f2028b3631b": {
+    "group": "Pakistan",
+    "number": 22063
+  },
   "local:397a047f9669709e": {
     "group": "Movies",
     "number": 24440
+  },
+  "local:3997fc8e49eb9cd8": {
+    "group": "India | Hindi & General",
+    "number": 16855
+  },
+  "local:39cf17cd6a7725e2": {
+    "group": "USA | News & Business",
+    "number": 10106
+  },
+  "local:3b093b41eb6bf9c6": {
+    "group": "India | Hindi & General",
+    "number": 16840
   },
   "local:3b9754332c1c63a8": {
     "group": "USA | News & Business",
@@ -20907,9 +21503,29 @@
     "group": "Live Sports",
     "number": 1349
   },
+  "local:3d6adfe9cbc2943c": {
+    "group": "Music",
+    "number": 30856
+  },
+  "local:3d862749309b1c68": {
+    "group": "India | Hindi & General",
+    "number": 16844
+  },
+  "local:3d94e3f172f2c39c": {
+    "group": "Movies",
+    "number": 24713
+  },
   "local:3eb416223e9e69e6": {
+    "group": "Music",
+    "number": 30869
+  },
+  "local:3ec1619ff3df2fbb": {
     "group": "Live Sports",
-    "number": 1400
+    "number": 1594
+  },
+  "local:3efea6e25964cdcf": {
+    "group": "Movies",
+    "number": 24708
   },
   "local:3f45eccfaf31a26e": {
     "group": "Music",
@@ -20931,6 +21547,10 @@
     "group": "India | Hindi & General",
     "number": 16635
   },
+  "local:42b15c594e697e67": {
+    "group": "Live Sports",
+    "number": 1598
+  },
   "local:42cb6ebed70e95b6": {
     "group": "News | International",
     "number": 2537
@@ -20943,9 +21563,41 @@
     "group": "News | International",
     "number": 2502
   },
+  "local:445aef3cc9ae6d87": {
+    "group": "India | Hindi & General",
+    "number": 16857
+  },
+  "local:485840de58c32001": {
+    "group": "Music",
+    "number": 30877
+  },
+  "local:4a816e5128ce60d1": {
+    "group": "Music",
+    "number": 30875
+  },
+  "local:4b94da3cc18a42cd": {
+    "group": "Music",
+    "number": 30884
+  },
+  "local:4c3c3287e0b56392": {
+    "group": "News | International",
+    "number": 2301
+  },
   "local:4c8c32ae9eb7499d": {
     "group": "India | Hindi & General",
     "number": 16631
+  },
+  "local:4ceb3bd7013668e6": {
+    "group": "India | Hindi & General",
+    "number": 16853
+  },
+  "local:4e660af0d26518ee": {
+    "group": "News | International",
+    "number": 2298
+  },
+  "local:51e6a6978581ed8e": {
+    "group": "India | Hindi & General",
+    "number": 16860
   },
   "local:51fb7fd5ae2194ac": {
     "group": "Music",
@@ -20955,9 +21607,17 @@
     "group": "News | International",
     "number": 2510
   },
+  "local:53a20e4ddeb56e26": {
+    "group": "India | Hindi & General",
+    "number": 16851
+  },
   "local:559748ae51d36fd3": {
     "group": "USA | Kids & Family",
     "number": 12066
+  },
+  "local:578e5e620edde428": {
+    "group": "Music",
+    "number": 30879
   },
   "local:59cb16e199bbb1ea": {
     "group": "India | South (Tamil & Telugu)",
@@ -20971,17 +21631,53 @@
     "group": "Live Sports",
     "number": 1377
   },
+  "local:5b8e43a06a3bc1b9": {
+    "group": "Live Sports",
+    "number": 1585
+  },
+  "local:5ccb467e9ce25c5c": {
+    "group": "Live Sports",
+    "number": 1619
+  },
+  "local:5cfc1d5d9fe684d7": {
+    "group": "India | Hindi & General",
+    "number": 16846
+  },
   "local:5d4e25ec5d717e0c": {
     "group": "Live Sports",
     "number": 1372
+  },
+  "local:5e9df0712d291142": {
+    "group": "Music",
+    "number": 30882
+  },
+  "local:5eb500a78ee8e69d": {
+    "group": "Music",
+    "number": 30872
   },
   "local:5f35a04015053e13": {
     "group": "Live Sports",
     "number": 1433
   },
+  "local:5fa653cd58e076ab": {
+    "group": "Music",
+    "number": 30876
+  },
+  "local:5ff834d610040253": {
+    "group": "India | Hindi & General",
+    "number": 16843
+  },
+  "local:61c5b1cb01d637c9": {
+    "group": "Movies",
+    "number": 24723
+  },
   "local:62a255ef2abfebeb": {
     "group": "Movies",
     "number": 24490
+  },
+  "local:62b606c0bd914d9a": {
+    "group": "India | Hindi & General",
+    "number": 16850
   },
   "local:636d65cb28f6182f": {
     "group": "USA | News & Business",
@@ -20995,6 +21691,10 @@
     "group": "India | Hindi & General",
     "number": 16640
   },
+  "local:6614b8b2dc5f19f0": {
+    "group": "Movies",
+    "number": 24714
+  },
   "local:66b39411c10306d6": {
     "group": "India | Hindi & General",
     "number": 16609
@@ -21002,6 +21702,14 @@
   "local:682a54b42a529256": {
     "group": "Live Sports",
     "number": 1348
+  },
+  "local:688714c95fbd8eb1": {
+    "group": "Live Sports",
+    "number": 1608
+  },
+  "local:68d31f63616a5393": {
+    "group": "Live Sports",
+    "number": 1606
   },
   "local:69f2780d9c2d86b9": {
     "group": "USA | Documentary & Lifestyle",
@@ -21011,13 +21719,33 @@
     "group": "Live Sports",
     "number": 1344
   },
+  "local:6cbc1882b4e85f83": {
+    "group": "Movies",
+    "number": 24725
+  },
+  "local:6db8ca3732611a0b": {
+    "group": "Music",
+    "number": 30859
+  },
   "local:6e4bd8fd55921162": {
     "group": "Live Sports",
     "number": 1378
   },
+  "local:6eaefb921e6e6d4a": {
+    "group": "Live Sports",
+    "number": 1593
+  },
+  "local:6f558a78a31d03f5": {
+    "group": "Live Sports",
+    "number": 1584
+  },
   "local:6f7cde1298c803bc": {
     "group": "Music",
     "number": 30696
+  },
+  "local:7000eef8abe9c414": {
+    "group": "Live Sports",
+    "number": 1590
   },
   "local:7186bea6e4b8d93d": {
     "group": "Music",
@@ -21031,6 +21759,10 @@
     "group": "News | International",
     "number": 2509
   },
+  "local:741e42cf48dc3f88": {
+    "group": "Live Sports",
+    "number": 1605
+  },
   "local:75fa44fba920a909": {
     "group": "Music",
     "number": 30680
@@ -21038,6 +21770,10 @@
   "local:765d00a4c74a4394": {
     "group": "Music",
     "number": 30676
+  },
+  "local:76eeb65009d37493": {
+    "group": "Live Sports",
+    "number": 1603
   },
   "local:777e35f7bdcb45ae": {
     "group": "Live Sports",
@@ -21047,13 +21783,29 @@
     "group": "Pakistan",
     "number": 22052
   },
+  "local:791d1838bfdcdf31": {
+    "group": "Live Sports",
+    "number": 1601
+  },
+  "local:7b0ef1c453018e91": {
+    "group": "Music",
+    "number": 30854
+  },
   "local:7b35e24ff6c07595": {
     "group": "USA | Networks & Entertainment",
     "number": 5898
   },
+  "local:7ba7f6d4dd8a0f5e": {
+    "group": "USA | News & Business",
+    "number": 10105
+  },
   "local:7c565313ad058edf": {
     "group": "India | Hindi & General",
     "number": 16639
+  },
+  "local:7c697911ef29839b": {
+    "group": "Pakistan",
+    "number": 22064
   },
   "local:7dc04a71b05d1cf5": {
     "group": "USA | Networks & Entertainment",
@@ -21063,9 +21815,25 @@
     "group": "News | International",
     "number": 2545
   },
+  "local:7e933aede462ae5e": {
+    "group": "Live Sports",
+    "number": 1616
+  },
+  "local:7fb017272276eb7e": {
+    "group": "Live Sports",
+    "number": 1589
+  },
   "local:812d60ea28754ae2": {
     "group": "Music",
     "number": 30672
+  },
+  "local:816a02021b6bdfb4": {
+    "group": "India | Hindi & General",
+    "number": 16842
+  },
+  "local:83f7ff3a8b319f72": {
+    "group": "Music",
+    "number": 30857
   },
   "local:848007e2a9af7a5e": {
     "group": "Live Sports",
@@ -21074,6 +21842,10 @@
   "local:86ed630dae301529": {
     "group": "India | Hindi & General",
     "number": 16709
+  },
+  "local:87cb87923bf4478f": {
+    "group": "India | Hindi & General",
+    "number": 16848
   },
   "local:88665256a65bf306": {
     "group": "Live Sports",
@@ -21094,6 +21866,10 @@
   "local:8d7225027eb7e15d": {
     "group": "USA | Networks & Entertainment",
     "number": 5900
+  },
+  "local:8e6dac541e2b4047": {
+    "group": "Live Sports",
+    "number": 1586
   },
   "local:900267ee824c0142": {
     "group": "India | Hindi & General",
@@ -21131,6 +21907,22 @@
     "group": "USA | Networks & Entertainment",
     "number": 5883
   },
+  "local:95e31d5da4f1287a": {
+    "group": "Movies",
+    "number": 24717
+  },
+  "local:974b147ccc500775": {
+    "group": "USA | News & Business",
+    "number": 10104
+  },
+  "local:978c19d101030ddb": {
+    "group": "Music",
+    "number": 30866
+  },
+  "local:981e6747f9ec588b": {
+    "group": "Movies",
+    "number": 24721
+  },
   "local:98e6ceae77ef489f": {
     "group": "India | Hindi & General",
     "number": 16600
@@ -21139,9 +21931,17 @@
     "group": "Movies",
     "number": 24527
   },
+  "local:9b24c7255c6ab150": {
+    "group": "News | International",
+    "number": 2306
+  },
   "local:9b974e08cc584439": {
     "group": "Live Sports",
     "number": 1368
+  },
+  "local:9c2398bccb15e6e5": {
+    "group": "Movies",
+    "number": 24707
   },
   "local:9cf58ec2cd161af0": {
     "group": "Music",
@@ -21151,13 +21951,25 @@
     "group": "India | Hindi & General",
     "number": 16572
   },
+  "local:a02fd65f50fd9121": {
+    "group": "Movies",
+    "number": 24720
+  },
   "local:a15a71a854978104": {
     "group": "Live Sports",
     "number": 1370
   },
+  "local:a16193dc1e6f977f": {
+    "group": "India | Hindi & General",
+    "number": 16852
+  },
   "local:a1741820676ff96b": {
     "group": "India | Hindi & General",
     "number": 16627
+  },
+  "local:a198d4c769a6ceac": {
+    "group": "Music",
+    "number": 30864
   },
   "local:a2e576de5297f2e5": {
     "group": "Live Sports",
@@ -21167,9 +21979,21 @@
     "group": "News | International",
     "number": 2513
   },
+  "local:a4681989453af116": {
+    "group": "Movies",
+    "number": 24715
+  },
+  "local:a49dce9918df7e30": {
+    "group": "Music",
+    "number": 30873
+  },
   "local:a4d88933ba71dab6": {
     "group": "Live Sports",
     "number": 1429
+  },
+  "local:a5545780889ccbe8": {
+    "group": "USA | Networks & Entertainment",
+    "number": 5960
   },
   "local:a5a1c213c58b5fe7": {
     "group": "Live Sports",
@@ -21207,9 +22031,17 @@
     "group": "Movies",
     "number": 24520
   },
+  "local:ab18beb22e37d20d": {
+    "group": "News | International",
+    "number": 2303
+  },
   "local:abcb4faa5bf38033": {
     "group": "Live Sports",
     "number": 1379
+  },
+  "local:ac7e7b9c1fa77d1b": {
+    "group": "News | International",
+    "number": 2307
   },
   "local:ace2b7741e25282b": {
     "group": "Live Sports",
@@ -21219,6 +22051,18 @@
     "group": "Music",
     "number": 30699
   },
+  "local:adab408711e9deb5": {
+    "group": "Movies",
+    "number": 24706
+  },
+  "local:adace3cb81b06b06": {
+    "group": "Music",
+    "number": 30858
+  },
+  "local:adb5b0cf1d481052": {
+    "group": "Movies",
+    "number": 24719
+  },
   "local:ae41fc380a87d799": {
     "group": "Music",
     "number": 30657
@@ -21226,6 +22070,10 @@
   "local:aea063886279f4ab": {
     "group": "Music",
     "number": 30583
+  },
+  "local:af321e0799bd08f8": {
+    "group": "Music",
+    "number": 30865
   },
   "local:afdc19258e683a26": {
     "group": "USA | Networks & Entertainment",
@@ -21243,9 +22091,17 @@
     "group": "Live Sports",
     "number": 1343
   },
+  "local:b17e564d4cb04d72": {
+    "group": "India | Hindi & General",
+    "number": 16845
+  },
   "local:b2317d0e2fbf138c": {
     "group": "Live Sports",
     "number": 1373
+  },
+  "local:b3ab4628617ad810": {
+    "group": "Music",
+    "number": 30852
   },
   "local:b472c1260e68215b": {
     "group": "News | International",
@@ -21255,6 +22111,10 @@
     "group": "India | Hindi & General",
     "number": 16629
   },
+  "local:b53bc6526631d383": {
+    "group": "Music",
+    "number": 30867
+  },
   "local:b683ccccb628c45d": {
     "group": "India | Hindi & General",
     "number": 16571
@@ -21263,6 +22123,14 @@
     "group": "Live Sports",
     "number": 1399
   },
+  "local:b6e1f130c1921525": {
+    "group": "Live Sports",
+    "number": 1576
+  },
+  "local:b8398fda387d2ac5": {
+    "group": "Pakistan",
+    "number": 22062
+  },
   "local:b98cdae1724139bc": {
     "group": "India | Hindi & General",
     "number": 16613
@@ -21270,6 +22138,14 @@
   "local:ba2357792de10f6b": {
     "group": "News | International",
     "number": 2404
+  },
+  "local:bc426025a1e5cced": {
+    "group": "Live Sports",
+    "number": 1604
+  },
+  "local:bcc20ec8659ae1ba": {
+    "group": "India | Hindi & General",
+    "number": 16847
   },
   "local:bcf4efe0bdfe6ffa": {
     "group": "Music",
@@ -21291,9 +22167,17 @@
     "group": "USA | Networks & Entertainment",
     "number": 5867
   },
+  "local:c196d9f898611707": {
+    "group": "Live Sports",
+    "number": 1595
+  },
   "local:c215d370fadde75f": {
     "group": "Movies",
     "number": 24519
+  },
+  "local:c219006bf620fd16": {
+    "group": "Live Sports",
+    "number": 1602
   },
   "local:c2f4578fd283f23a": {
     "group": "Live Sports",
@@ -21303,9 +22187,21 @@
     "group": "Canada | General & News",
     "number": 3327
   },
+  "local:c4ae4cd0eb61469b": {
+    "group": "Live Sports",
+    "number": 1600
+  },
+  "local:c76e3a651dd6f67c": {
+    "group": "Music",
+    "number": 30826
+  },
   "local:c9f983103b7519e9": {
     "group": "Live Sports",
     "number": 1431
+  },
+  "local:cc36c9a0a2b19ed6": {
+    "group": "Music",
+    "number": 30862
   },
   "local:cc65fb45501303ae": {
     "group": "India | Hindi & General",
@@ -21319,17 +22215,37 @@
     "group": "News | International",
     "number": 2505
   },
+  "local:d06f35a7d82d0af7": {
+    "group": "Music",
+    "number": 30853
+  },
   "local:d0b6317b4d6e2b4e": {
     "group": "Live Sports",
     "number": 1345
+  },
+  "local:d244ac78c524f163": {
+    "group": "Live Sports",
+    "number": 1573
   },
   "local:d381fe3ed2e8bcdb": {
     "group": "Live Sports",
     "number": 1346
   },
+  "local:d3b172a00d26e5f6": {
+    "group": "India | Hindi & General",
+    "number": 16859
+  },
   "local:d44e68f3eb951f12": {
     "group": "News | International",
     "number": 2511
+  },
+  "local:d5680dd81d5a2773": {
+    "group": "Music",
+    "number": 30880
+  },
+  "local:d5c416d589febf55": {
+    "group": "Music",
+    "number": 30861
   },
   "local:d642d924ff3dbc66": {
     "group": "Live Sports",
@@ -21355,6 +22271,14 @@
     "group": "Music",
     "number": 30671
   },
+  "local:d9671c155fb0151d": {
+    "group": "India | Hindi & General",
+    "number": 16858
+  },
+  "local:daa14b35ac7f99f5": {
+    "group": "India | Punjabi & Regional",
+    "number": 18063
+  },
   "local:dc55a76de00a0fe0": {
     "group": "Live Sports",
     "number": 1434
@@ -21366,6 +22290,22 @@
   "local:ddf824a6b9ecb77e": {
     "group": "Music",
     "number": 30701
+  },
+  "local:de3fdb1b45b065b2": {
+    "group": "Music",
+    "number": 30881
+  },
+  "local:df17c4f20af491c1": {
+    "group": "Live Sports",
+    "number": 1597
+  },
+  "local:df7cccacdc33e3e0": {
+    "group": "India | Hindi & General",
+    "number": 16861
+  },
+  "local:e4abc16ccdbbe9aa": {
+    "group": "Live Sports",
+    "number": 1615
   },
   "local:e50e1dd8f4900a88": {
     "group": "India | Hindi & General",
@@ -21379,13 +22319,41 @@
     "group": "Music",
     "number": 30718
   },
+  "local:e91a0b4e8187f9ba": {
+    "group": "Music",
+    "number": 30855
+  },
+  "local:e9aebff861e75788": {
+    "group": "Live Sports",
+    "number": 1611
+  },
   "local:ea62a302649bfa09": {
     "group": "Live Sports",
     "number": 1418
   },
+  "local:eb9860722f9685a1": {
+    "group": "Live Sports",
+    "number": 1614
+  },
+  "local:ec0e7ad6e4c8ba51": {
+    "group": "Music",
+    "number": 30850
+  },
   "local:ec84f47c360d7cab": {
     "group": "Pakistan",
     "number": 22050
+  },
+  "local:ed599c258afa7c1d": {
+    "group": "Live Sports",
+    "number": 1574
+  },
+  "local:edd22dee47b4f72e": {
+    "group": "Music",
+    "number": 30870
+  },
+  "local:ede7dfc4400b237c": {
+    "group": "India | Hindi & General",
+    "number": 16854
   },
   "local:ef24d6a5e169d1a5": {
     "group": "Live Sports",
@@ -21415,6 +22383,10 @@
     "group": "Movies",
     "number": 24553
   },
+  "local:f52c4203bbffaefd": {
+    "group": "India | Hindi & General",
+    "number": 16856
+  },
   "local:f558ed1700b671d6": {
     "group": "India | Hindi & General",
     "number": 16620
@@ -21422,6 +22394,18 @@
   "local:f5b8991afd8e52dc": {
     "group": "USA | News & Business",
     "number": 10072
+  },
+  "local:f63a1aa7449c7ff0": {
+    "group": "Live Sports",
+    "number": 1618
+  },
+  "local:f7087d3e2731376b": {
+    "group": "India | Hindi & General",
+    "number": 16862
+  },
+  "local:f7199c4a04fe685d": {
+    "group": "Live Sports",
+    "number": 1587
   },
   "local:f747820c5037c236": {
     "group": "Live Sports",
@@ -21431,6 +22415,18 @@
     "group": "India | Hindi & General",
     "number": 16669
   },
+  "local:f9cb6c0fe5007572": {
+    "group": "News | International",
+    "number": 2299
+  },
+  "local:fa3c9e425fdaaf27": {
+    "group": "Music",
+    "number": 30874
+  },
+  "local:fb25ce1ec3d375d9": {
+    "group": "Movies",
+    "number": 24718
+  },
   "local:fb66e068ba47d404": {
     "group": "Pakistan",
     "number": 22042
@@ -21438,6 +22434,10 @@
   "local:fd26eadbc92bbc80": {
     "group": "Music",
     "number": 30681
+  },
+  "local:fea2e886b24580c6": {
+    "group": "Music",
+    "number": 30868
   },
   "local:ff60c20e078bdc55": {
     "group": "Live Sports",
@@ -21458,6 +22458,10 @@
   "pocketwatch.us@SD": {
     "group": "USA | Kids & Family",
     "number": 12009
+  },
+  "rtve.es": {
+    "group": "News | International",
+    "number": 2310
   },
   "talkSPORT.uk@SD": {
     "group": "Live Sports",
