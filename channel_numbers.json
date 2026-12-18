@@ -1,7 +1,7 @@
 {
   "(no tvg-id)": {
-    "group": "News | International",
-    "number": 2357
+    "group": "Canada | General & News",
+    "number": 3484
   },
   "(no tvg-id)#10": {
     "group": "Music",
@@ -44,8 +44,8 @@
     "number": 30713
   },
   "(no tvg-id)#2": {
-    "group": "Canada | General & News",
-    "number": 3484
+    "group": "Canada | Sports & Regional",
+    "number": 4001
   },
   "(no tvg-id)#20": {
     "group": "Music",
@@ -60,8 +60,8 @@
     "number": 30791
   },
   "(no tvg-id)#3": {
-    "group": "Canada | Sports & Regional",
-    "number": 4001
+    "group": "India | Hindi & General",
+    "number": 16865
   },
   "(no tvg-id)#4": {
     "group": "India | Hindi & General",
@@ -76,8 +76,8 @@
     "number": 16778
   },
   "(no tvg-id)#7": {
-    "group": "Music",
-    "number": 30793
+    "group": "Pakistan",
+    "number": 22056
   },
   "(no tvg-id)#8": {
     "group": "Music",
@@ -5270,6 +5270,10 @@
   "CNNPortugal.pt@SD": {
     "group": "News | International",
     "number": 2274
+  },
+  "CNNPrimaNews.cz": {
+    "group": "News | International",
+    "number": 2357
   },
   "CNNPrimaNews.cz@SD": {
     "group": "News | International",
@@ -20478,6 +20482,10 @@
   "WarnerChannel.us@South": {
     "group": "Movies",
     "number": 24436
+  },
+  "WarnerTV.ro@SD": {
+    "group": "Movies",
+    "number": 24742
   },
   "WarnerTVAsia.us@SD": {
     "group": "Movies",
