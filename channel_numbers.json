@@ -76,12 +76,12 @@
     "number": 16778
   },
   "(no tvg-id)#7": {
-    "group": "Pakistan",
-    "number": 22056
+    "group": "India | Hindi & General",
+    "number": 16867
   },
   "(no tvg-id)#8": {
-    "group": "Music",
-    "number": 30425
+    "group": "Pakistan",
+    "number": 22056
   },
   "(no tvg-id)#9": {
     "group": "Music",
@@ -606,6 +606,10 @@
   "62e92951c2db99000787c00d": {
     "group": "Canada | General & News",
     "number": 3387
+  },
+  "62e92967cd663f0007e604fd": {
+    "group": "Canada | General & News",
+    "number": 3496
   },
   "62e92b5fca869f00078f0162": {
     "group": "Canada | General & News",
@@ -1470,6 +1474,10 @@
   "69dd5d7bfcb9bf5e3063cb16": {
     "group": "Canada | General & News",
     "number": 3271
+  },
+  "69dd5d9dceddf13a1a7e39c2": {
+    "group": "Canada | General & News",
+    "number": 3497
   },
   "6TVTelugu.in@SD": {
     "group": "India | South (Tamil & Telugu)",
@@ -3654,6 +3662,10 @@
   "B4UKadak.in@SD": {
     "group": "India | Hindi & General",
     "number": 16818
+  },
+  "B4UKadak.in@SD#2": {
+    "group": "Movies",
+    "number": 24743
   },
   "B4UMovies.in@India": {
     "group": "Movies",
@@ -13720,8 +13732,8 @@
     "number": 2584
   },
   "News24.in@SD": {
-    "group": "News | International",
-    "number": 2476
+    "group": "India | Hindi & General",
+    "number": 16868
   },
   "News24.in@SD#2": {
     "group": "India | Hindi & General",
@@ -16763,6 +16775,10 @@
     "group": "News | International",
     "number": 2558
   },
+  "RepublicBharat.in@SD#2": {
+    "group": "India | Hindi & General",
+    "number": 16866
+  },
   "RepublicKannada.in@SD": {
     "group": "India | Punjabi & Regional",
     "number": 18017
@@ -17627,6 +17643,10 @@
     "group": "India | Hindi & General",
     "number": 16428
   },
+  "SonyChannel.br@SD": {
+    "group": "Movies",
+    "number": 24744
+  },
   "SonyChannelAndes.us@SD": {
     "group": "Movies",
     "number": 24729
@@ -18066,6 +18086,10 @@
   "StingrayGreatestHits.ca@Poland": {
     "group": "Music",
     "number": 30300
+  },
+  "StingrayGreatestHolidayHits.us@SD": {
+    "group": "Music",
+    "number": 30425
   },
   "StingrayHitList.ca@Poland": {
     "group": "Music",
@@ -21359,6 +21383,10 @@
     "group": "Movies",
     "number": 24489
   },
+  "local:067bbc304f05d048": {
+    "group": "Live Sports",
+    "number": 1637
+  },
   "local:06c21868d67c067e": {
     "group": "Movies",
     "number": 24724
@@ -21414,6 +21442,10 @@
   "local:10ebe421569f1a59": {
     "group": "Live Sports",
     "number": 1435
+  },
+  "local:12132c7bc9488de3": {
+    "group": "Live Sports",
+    "number": 1639
   },
   "local:12c8d38da757143c": {
     "group": "Live Sports",
@@ -21747,6 +21779,10 @@
     "group": "USA | Kids & Family",
     "number": 12066
   },
+  "local:560bef332ec08a68": {
+    "group": "India | Hindi & General",
+    "number": 16869
+  },
   "local:578e5e620edde428": {
     "group": "Music",
     "number": 30879
@@ -22047,6 +22083,10 @@
     "group": "Movies",
     "number": 24717
   },
+  "local:96679a0f29752775": {
+    "group": "Movies",
+    "number": 24745
+  },
   "local:974b147ccc500775": {
     "group": "USA | News & Business",
     "number": 10104
@@ -22231,6 +22271,10 @@
     "group": "India | Hindi & General",
     "number": 16845
   },
+  "local:b2049a8386247114": {
+    "group": "Live Sports",
+    "number": 1636
+  },
   "local:b2317d0e2fbf138c": {
     "group": "Live Sports",
     "number": 1373
@@ -22250,6 +22294,10 @@
   "local:b53bc6526631d383": {
     "group": "Music",
     "number": 30867
+  },
+  "local:b5755e2da68c2eb6": {
+    "group": "Live Sports",
+    "number": 1640
   },
   "local:b683ccccb628c45d": {
     "group": "India | Hindi & General",
@@ -22314,6 +22362,10 @@
   "local:c219006bf620fd16": {
     "group": "Live Sports",
     "number": 1602
+  },
+  "local:c22aa48037814c98": {
+    "group": "Music",
+    "number": 30793
   },
   "local:c2f4578fd283f23a": {
     "group": "Live Sports",
@@ -22398,6 +22450,10 @@
   "local:d6bfe18337262a25": {
     "group": "Music",
     "number": 30731
+  },
+  "local:d6e61a11a8b13a69": {
+    "group": "Live Sports",
+    "number": 1638
   },
   "local:d8215add15546d59": {
     "group": "Live Sports",
