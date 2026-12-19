@@ -1,7 +1,7 @@
 {
   "(no tvg-id)": {
-    "group": "News | International",
-    "number": 2417
+    "group": "Canada | General & News",
+    "number": 3500
   },
   "(no tvg-id)#10": {
     "group": "Music",
@@ -44,8 +44,8 @@
     "number": 30713
   },
   "(no tvg-id)#2": {
-    "group": "Canada | General & News",
-    "number": 3500
+    "group": "Canada | Sports & Regional",
+    "number": 4001
   },
   "(no tvg-id)#20": {
     "group": "Music",
@@ -60,8 +60,8 @@
     "number": 30791
   },
   "(no tvg-id)#3": {
-    "group": "Canada | Sports & Regional",
-    "number": 4001
+    "group": "India | Hindi & General",
+    "number": 16867
   },
   "(no tvg-id)#4": {
     "group": "India | Hindi & General",
@@ -76,12 +76,12 @@
     "number": 16778
   },
   "(no tvg-id)#7": {
-    "group": "India | Hindi & General",
-    "number": 16867
+    "group": "Music",
+    "number": 30889
   },
   "(no tvg-id)#8": {
-    "group": "Pakistan",
-    "number": 22056
+    "group": "Music",
+    "number": 30890
   },
   "(no tvg-id)#9": {
     "group": "Music",
@@ -2494,6 +2494,10 @@
   "AXN.br@SD": {
     "group": "Movies",
     "number": 24090
+  },
+  "AXN.es@SD": {
+    "group": "Movies",
+    "number": 24759
   },
   "AXNAdria.us@SD": {
     "group": "Movies",
@@ -5286,6 +5290,10 @@
   "CNNInternational.us@NorthAmerica": {
     "group": "News | International",
     "number": 2066
+  },
+  "CNNInternational.us@SouthAsia": {
+    "group": "News | International",
+    "number": 2417
   },
   "CNNNews18.in@SD": {
     "group": "India | Hindi & General",
