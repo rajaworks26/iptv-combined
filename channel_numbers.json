@@ -76,8 +76,8 @@
     "number": 16778
   },
   "(no tvg-id)#7": {
-    "group": "Music",
-    "number": 30889
+    "group": "Pakistan",
+    "number": 22056
   },
   "(no tvg-id)#8": {
     "group": "Music",
@@ -106,6 +106,10 @@
   "100NEWS.ua@SD": {
     "group": "News | International",
     "number": 2328
+  },
+  "101tvMalaga.es@SD": {
+    "group": "News | International",
+    "number": 2473
   },
   "108bd1c824eaca47592ec02c00f0a18a": {
     "group": "Live Sports",
@@ -2308,8 +2312,8 @@
     "number": 2053
   },
   "ANBNews.in@SD": {
-    "group": "News | International",
-    "number": 2616
+    "group": "India | Hindi & General",
+    "number": 16868
   },
   "ANBNews.in@SD#2": {
     "group": "India | Hindi & General",
@@ -3742,6 +3746,10 @@
   "BBCNews.uk@UKHD": {
     "group": "News | International",
     "number": 2423
+  },
+  "BDNBadalona.es@SD": {
+    "group": "News | International",
+    "number": 2430
   },
   "BEKNews.us@SD": {
     "group": "USA | News & Business",
@@ -22782,6 +22790,10 @@
   "rtve.es": {
     "group": "News | International",
     "number": 2310
+  },
+  "shanson-tv": {
+    "group": "Music",
+    "number": 30889
   },
   "talkSPORT.uk@SD": {
     "group": "Live Sports",
