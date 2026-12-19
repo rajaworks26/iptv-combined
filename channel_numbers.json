@@ -2312,8 +2312,8 @@
     "number": 2053
   },
   "ANBNews.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16868
+    "group": "News | International",
+    "number": 2476
   },
   "ANBNews.in@SD#2": {
     "group": "India | Hindi & General",
@@ -8566,6 +8566,10 @@
   "FreeSpeechTV.us@SD#2": {
     "group": "USA | News & Business",
     "number": 10031
+  },
+  "FreeStuff.us@SD": {
+    "group": "USA | Networks & Entertainment",
+    "number": 5228
   },
   "FreeTVMovies10Stars.il@SD": {
     "group": "Movies",
