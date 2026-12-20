@@ -76,8 +76,8 @@
     "number": 16778
   },
   "(no tvg-id)#7": {
-    "group": "Pakistan",
-    "number": 22056
+    "group": "Music",
+    "number": 30893
   },
   "(no tvg-id)#8": {
     "group": "Music",
@@ -4499,6 +4499,10 @@
     "group": "India | Hindi & General",
     "number": 16249
   },
+  "C5N.ar@SD": {
+    "group": "News | International",
+    "number": 2595
+  },
   "CA1300001DN": {
     "group": "Canada | General & News",
     "number": 3110
@@ -8095,6 +8099,10 @@
     "group": "Live Sports",
     "number": 1210
   },
+  "FX.us@East": {
+    "group": "USA | Networks & Entertainment",
+    "number": 5185
+  },
   "FXM.us@East": {
     "group": "Movies",
     "number": 24663
@@ -10798,6 +10806,10 @@
   "JudgeNosey.us@US": {
     "group": "USA | Networks & Entertainment",
     "number": 5130
+  },
+  "JuiceTV.nz@SD": {
+    "group": "Music",
+    "number": 30894
   },
   "JustforLaughsGags.us@SD": {
     "group": "USA | Networks & Entertainment",
@@ -13848,8 +13860,8 @@
     "number": 2584
   },
   "News24.in@SD": {
-    "group": "News | International",
-    "number": 2390
+    "group": "India | Hindi & General",
+    "number": 16871
   },
   "News24.in@SD#2": {
     "group": "India | Hindi & General",
@@ -16699,6 +16711,10 @@
     "group": "News | International",
     "number": 2096
   },
+  "RaiNews24.it@SD": {
+    "group": "News | International",
+    "number": 2390
+  },
   "RaiSport.it@SD": {
     "group": "Live Sports",
     "number": 1641
@@ -16968,8 +16984,8 @@
     "number": 5813
   },
   "Revolt.us@SD": {
-    "group": "USA | Networks & Entertainment",
-    "number": 5185
+    "group": "Music",
+    "number": 30892
   },
   "Revry.us@SD": {
     "group": "USA | Networks & Entertainment",
@@ -17202,6 +17218,10 @@
   "SRKTV.in@SD": {
     "group": "India | Hindi & General",
     "number": 16583
+  },
+  "STARRADIOSHOWTV.us@HD": {
+    "group": "Music",
+    "number": 30895
   },
   "STARTAir.ru@SD": {
     "group": "Movies",
@@ -18235,6 +18255,10 @@
     "group": "India | South (Tamil & Telugu)",
     "number": 20004
   },
+  "Starz.us@East": {
+    "group": "Movies",
+    "number": 24769
+  },
   "Starz.us@West": {
     "group": "Movies",
     "number": 24690
@@ -18874,6 +18898,22 @@
   "TV4Motor.se@SD": {
     "group": "Live Sports",
     "number": 1658
+  },
+  "TV4SportLive1.se@SD": {
+    "group": "Live Sports",
+    "number": 1665
+  },
+  "TV4SportLive2.se@SD": {
+    "group": "Live Sports",
+    "number": 1666
+  },
+  "TV4SportLive3.se@SD": {
+    "group": "Live Sports",
+    "number": 1667
+  },
+  "TV4SportLive4.se@SD": {
+    "group": "Live Sports",
+    "number": 1668
   },
   "TV4Sportkanalen.se@SD": {
     "group": "Live Sports",
@@ -21040,8 +21080,8 @@
     "number": 5243
   },
   "YesNetwork.us@SD": {
-    "group": "USA | Networks & Entertainment",
-    "number": 5244
+    "group": "Live Sports",
+    "number": 1663
   },
   "YoMTV.us@CA": {
     "group": "Music",
@@ -21374,6 +21414,10 @@
   "beINSports4.qa@MENA": {
     "group": "Live Sports",
     "number": 1527
+  },
+  "beINSports4Turk.tr@SD": {
+    "group": "Live Sports",
+    "number": 1664
   },
   "beINSports5.qa@MENA": {
     "group": "Live Sports",
