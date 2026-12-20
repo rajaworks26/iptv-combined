@@ -5579,6 +5579,10 @@
     "group": "Movies",
     "number": 24223
   },
+  "CanalPlusBoxOffice.fr@French": {
+    "group": "Movies",
+    "number": 24768
+  },
   "CanalPlusFoot.fr@SD": {
     "group": "Live Sports",
     "number": 1650
@@ -22650,6 +22654,10 @@
   "local:c4ae4cd0eb61469b": {
     "group": "Live Sports",
     "number": 1600
+  },
+  "local:c62facb41eb1c91d": {
+    "group": "Live Sports",
+    "number": 1662
   },
   "local:c76e3a651dd6f67c": {
     "group": "Music",
