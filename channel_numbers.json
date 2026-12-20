@@ -1,7 +1,7 @@
 {
   "(no tvg-id)": {
-    "group": "Canada | General & News",
-    "number": 3500
+    "group": "News | International",
+    "number": 2624
   },
   "(no tvg-id)#10": {
     "group": "Music",
@@ -44,8 +44,8 @@
     "number": 30713
   },
   "(no tvg-id)#2": {
-    "group": "Canada | Sports & Regional",
-    "number": 4001
+    "group": "Canada | General & News",
+    "number": 3500
   },
   "(no tvg-id)#20": {
     "group": "Music",
@@ -60,8 +60,8 @@
     "number": 30791
   },
   "(no tvg-id)#3": {
-    "group": "India | Hindi & General",
-    "number": 16867
+    "group": "Canada | Sports & Regional",
+    "number": 4001
   },
   "(no tvg-id)#4": {
     "group": "India | Hindi & General",
@@ -76,8 +76,8 @@
     "number": 16778
   },
   "(no tvg-id)#7": {
-    "group": "Music",
-    "number": 30893
+    "group": "India | Hindi & General",
+    "number": 16867
   },
   "(no tvg-id)#8": {
     "group": "Music",
@@ -8087,6 +8087,10 @@
     "group": "Live Sports",
     "number": 1017
   },
+  "FUELTV.pt@SD": {
+    "group": "Live Sports",
+    "number": 1669
+  },
   "FUELTV.pt@US": {
     "group": "Live Sports",
     "number": 1086
@@ -13860,8 +13864,8 @@
     "number": 2584
   },
   "News24.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16871
+    "group": "News | International",
+    "number": 2616
   },
   "News24.in@SD#2": {
     "group": "India | Hindi & General",

@@ -17,14 +17,16 @@ https://sscsott.com/srt/noortvuk/index.m3u8
 https://cdn4.mjunoon.tv:8087/streamtest/84M/chunks.m3u8
 #EXTINF: tvg-logo="https://i.imgur.com/c0fvKia.png"  tvg-id="FazalTV.pk@SD"  tvg-name="Fazal TV [1080p]"  tvg-chno="22000"  group-title="Pakistan" -1,Fazal TV [1080p]
 http://cdn9.live247stream.com/punjabitvcanada/tv/playlist.m3u8
+#EXTINF: tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ary_news.webp"  tvg-id="ARYNews.pk@SD"  tvg-name="ARY News [1080p]"  tvg-chno="22055"  group-title="Pakistan" -1,ARY News [1080p]
+https://arynewsm.aryzap.com/v1/0183ea205add0b8ed5941a38bc6f/018ad63928611ea50695040da296/main.m3u8
 #EXTINF: tvg-logo="https://i.imgur.com/lmVeQQX.png"  tvg-id="MTA4Africa.uk@SD"  tvg-name="MTA4 Africa [1080p]"  tvg-chno="22001"  group-title="Pakistan" -1,MTA4 Africa [1080p]
 https://chlivemta.akamaized.net/hls/live/2010555/mtaafrica1/playlist.m3u8
 #EXTINF: tvg-logo="https://i.imgur.com/9Cobb2i.png"  tvg-id="MTA5Africa.uk@SD"  tvg-name="MTA5 Africa [1080p]"  tvg-chno="22002"  group-title="Pakistan" -1,MTA5 Africa [1080p]
 https://chlivemta.akamaized.net/hls/live/2010555/mtaafrica2/playlist.m3u8
-#EXTINF: tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ary_news.webp"  tvg-id="ARYNews.pk@SD"  tvg-name="ARY News [1080p]"  tvg-chno="22055"  group-title="Pakistan" -1,ARY News [1080p]
-https://arynewsm.aryzap.com/v1/0183ea205add0b8ed5941a38bc6f/018ad63928611ea50695040da296/main.m3u8
 #EXTINF: tvg-logo="https://i.imgur.com/IJH47fJ.png"  tvg-id="DiscoverPakistan.pk@SD"  tvg-name="Discover Pakistan [1080p]"  tvg-chno="22003"  group-title="Pakistan" -1,Discover Pakistan [1080p]
 https://livecdn.live247stream.com/discoverpakistan/web/playlist.m3u8
+#EXTINF: tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/dunya_news.png"  tvg-id="DunyaNews.pk@SD"  tvg-name="Dunya News [720p]"  tvg-chno="22007"  group-title="Pakistan" -1,Dunya News [720p]
+http://imob.dunyanews.tv/live/_definst_/dunyalive_1/FluxusTV.m3u8
 #EXTINF: tvg-logo="https://i.imgur.com/QSaZPJ4.png"  tvg-id="GraceNetwork.pk@SD"  tvg-name="Grace Network [1080p]"  tvg-chno="22004"  group-title="Pakistan" -1,Grace Network [1080p]
 https://livecdn.live247stream.com/grace/tv/playlist.m3u8
 #EXTINF: tvg-logo="https://i.imgur.com/0UYcylY.png"  tvg-id="ImamHusseinTV4.iq@SD"  tvg-name="Imam Hussein TV 4 [1080p]"  tvg-chno="22009"  group-title="Pakistan" -1,Imam Hussein TV 4 [1080p]
@@ -35,16 +37,12 @@ https://livecdn.live247stream.com/joshua/tv/playlist.m3u8
 https://streamer12.vdn.dstreamone.net/kingtv/kingtv/playlist.m3u8
 #EXTINF: tvg-logo="https://i.imgur.com/yYMh3JJ.png"  tvg-id="SuchTV.pk@SD"  tvg-name="Such TV [1080p]"  tvg-chno="22016"  group-title="Pakistan" -1,Such TV [1080p]
 https://video.primexsports.com/suchnews/live/playlist.m3u8
-#EXTINF: tvg-logo="https://i.imgur.com/XBHvR5J.png"  tvg-id="ZindagiTV.pk@SD"  tvg-name="Zindagi TV [Not 24/7] [1080p]"  tvg-chno="22006"  group-title="Pakistan" -1,Zindagi TV [Not 24/7] [1080p]
-https://5ad386ff92705.streamlock.net/live_transcoder/ngrp:zindagitv.stream_all/chunklist.m3u8
 #EXTINF: tvg-logo="https://i.imgur.com/2TqlNsI.png"  tvg-id="FalakTV.pk@SD"  tvg-name="Falak TV"  tvg-chno="22017"  group-title="Pakistan" -1,Falak TV
 https://falak.rst.ae/index.m3u8
 #EXTINF: tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/8xm.png"  tvg-id="8XM.pk@HD"  tvg-name="8XM [720p]"  tvg-chno="22058"  group-title="Pakistan" -1,8XM [720p]
 https://vodzong.mjunoon.tv:8087/streamtest/8XM-131/playlist.m3u8
 #EXTINF: tvg-logo="https://i.imgur.com/eajSRFo.png"  tvg-id="BolEntertainment.pk@HD"  tvg-name="Bol Entertainment HD [720p]"  tvg-chno="22047"  group-title="Pakistan" -1,Bol Entertainment HD [720p]
 https://vodzong.mjunoon.tv:8087/streamtest/Channel5-159-4/playlist.m3u8
-#EXTINF: tvg-logo="https://i.imgur.com/1PbtW0y.png"  tvg-id="DunyaNews.pk@SD"  tvg-name="Dunya News [Not 24/7] [720p]"  tvg-chno="22007"  group-title="Pakistan" -1,Dunya News [Not 24/7] [720p]
-https://imob.dunyanews.tv/livehd/ngrp:dunyalivehd_2_all/playlist.m3u8
 #EXTINF: tvg-logo="https://i.imgur.com/dtrTfZC.png"  tvg-id="DunyaNewsUK.uk@SD"  tvg-name="Dunya News UK [Not 24/7] [720p]"  tvg-chno="22019"  group-title="Pakistan" -1,Dunya News UK [Not 24/7] [720p]
 https://ukintl.dunyanews.tv/liveuk/ngrp:dunyalive_all/playlist.m3u8
 #EXTINF: tvg-logo="https://i.imgur.com/RHDbsiO.png"  tvg-id="IsaacTV.pk@SD"  tvg-name="Isaac TV [720p]"  tvg-chno="22010"  group-title="Pakistan" -1,Isaac TV [720p]
@@ -57,8 +55,6 @@ https://streaming.madanichannel.tv/static/streaming-playlists/hls/b9790f10-cb0d-
 https://vodzong.mjunoon.tv:8087/streamtest/NEWS1-128/playlist.m3u8
 #EXTINF: tvg-logo="https://i.imgur.com/T9fIdLs.png"  tvg-id="PraiseTV.pk@SD"  tvg-name="Praise TV [720p]"  tvg-chno="22015"  group-title="Pakistan" -1,Praise TV [720p]
 https://livecdn.live247stream.com/praise/tv/playlist.m3u8
-#EXTINF: tvg-logo="https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Jeremiah%20TV.jpeg"  tvg-id="JeremiahTV.pk@SD"  tvg-name="Jeremiah TV [720p]"  tvg-chno="22043"  group-title="Pakistan" -1,Jeremiah TV [720p]
-https://x.streamablecloud.com/stream/hls/jeremiahtv/index.m3u8
 #EXTINF: tvg-logo="https://i.imgur.com/vB4yzen.png"  tvg-id="EawazTV.ca@SD"  tvg-name="Eawaz TV"  tvg-chno="22057"  group-title="Pakistan" -1,Eawaz TV
 https://streamer12.vdn.dstreamone.net/saazoawaz/saazoawaz/chunks.m3u8?checkedby%3Aiptvcat.com=
 #EXTINF: tvg-logo="https://i.imgur.com/SfyCwXj.png"  tvg-id="PMITV.pk@SD"  tvg-name="PMI TV [Not 24/7]"  tvg-chno="22018"  group-title="Pakistan" -1,PMI TV [Not 24/7]
@@ -67,6 +63,8 @@ https://cdn.live247stream.com/pmi/tv/playlist.m3u8
 http://103.86.132.58:9981/stream/service/2c87c87feb544ce8d317aa60f5cafa62
 #EXTINF: tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/hum_masala.png"  tvg-name="Hum Masala [1080p]"  tvg-chno="22062"  group-title="Pakistan" -1,Hum Masala [1080p]
 http://38.101.217.46/HumMasala/index.m3u8
+#EXTINF: tvg-logo="https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Jeremiah%20TV.jpeg"  tvg-id="JeremiahTV.pk@SD"  tvg-name="Jeremiah TV [720p]"  tvg-chno="22043"  group-title="Pakistan" -1,Jeremiah TV [720p]
+https://x.streamablecloud.com/stream/hls/jeremiahtv/index.m3u8
 #EXTINF: tvg-logo="https://papaji.freetvindia.com/media/1655_FreeTV_Paigam.png"  tvg-id="PaighamTelevision.pk@SD"  tvg-name="Paigham Television [720p]"  tvg-chno="22022"  group-title="Pakistan" -1,Paigham Television [720p]
 https://samitaorigin.tangotv.in/PAIGAMTV/SAMITAORIGIN/index.m3u8
 #EXTINF: tvg-logo="https://mnews.pk/wp-content/uploads/2025/10/mnews-logo-news.png"  tvg-id="MNews.pk@SD"  tvg-name="M News [1080p]"  tvg-chno="22012"  group-title="Pakistan" -1,M News [1080p]
@@ -93,11 +91,13 @@ https://vodzong.mjunoon.tv:8087/streamtest/disckids-157-1/playlist.m3u8
 https://cdn4.mjunoon.tv:8087/streamtest/107M/chunks.m3u8
 #EXTINF: tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/peace_tv_urdu.png"  tvg-id="PeaceTVUrdu.ae@SD"  tvg-name="Peace TV Urdu"  tvg-chno="22041"  group-title="Pakistan" -1,Peace TV Urdu
 https://dzkyvlfyge.erbvr.com/PeaceTvUrdu/tracks-v4a1/mono.m3u8
-#EXTINF: tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bd_atn_news.png"  tvg-name="ANN News [720p]"  tvg-chno="22065"  group-title="Pakistan" -1,ANN News [720p]
-https://5dd3981940faa.streamlock.net/annnewsbox/annnewsbox/playlist.m3u8
 #EXTINF: tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ary_qtv.png"  tvg-name="ARY QTV"  tvg-chno="22064"  group-title="Pakistan" -1,ARY QTV
 https://aryqtvm.aryzap.com/v1/0183ea2a0eec0b8ed5941a38bc76/0183ea2a4e470b8ed5aa4d793457/ARYQTVH264_720p.m3u8
-#EXTINF: tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/hum_sitaray.png"  tvg-name="Hum Sitaray [1080p]"  tvg-chno="22063"  group-title="Pakistan" -1,Hum Sitaray [1080p]
+#EXTINF: tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bd_atn_news.png"  tvg-name="ANN News [720p]"  tvg-chno="22065"  group-title="Pakistan" -1,ANN News [720p]
+https://5dd3981940faa.streamlock.net/annnewsbox/annnewsbox/playlist.m3u8
+#EXTINF: tvg-logo="https://i.imgur.com/XBHvR5J.png"  tvg-id="ZindagiTV.pk@SD"  tvg-name="Zindagi TV [Not 24/7]"  tvg-chno="22006"  group-title="Pakistan" -1,Zindagi TV [Not 24/7]
+https://5ad386ff92705.streamlock.net/live_transcoder/ngrp:zindagitv.stream_all/chunklist.m3u8
+#EXTINF: tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/hum_sitaray.png"  tvg-name="Hum Sitaray"  tvg-chno="22063"  group-title="Pakistan" -1,Hum Sitaray
 https://j6nfugukcl.gpcdn.net/tile_2/master.m3u8
 #EXTINF: tvg-logo="https://i.imgur.com/fQhrsdr.png"  tvg-id="LollywoodHDTV.cd@SD"  tvg-name="Lollywood HD TV"  tvg-chno="24311"  group-title="Movies" -1,Lollywood HD TV
 https://stream.berosat.live/hls/lollywood-hd/lollywood-hd.m3u8
