@@ -2155,6 +2155,10 @@
     "group": "Live Sports",
     "number": 1000
   },
+  "ACCNetwork.us@SD": {
+    "group": "Live Sports",
+    "number": 1649
+  },
   "ACECountryRadio.us@KPVMLD": {
     "group": "Music",
     "number": 30157
@@ -2971,6 +2975,10 @@
     "group": "USA | Networks & Entertainment",
     "number": 5026
   },
+  "AlMamlakaTV.jo@SD": {
+    "group": "News | International",
+    "number": 2490
+  },
   "AlManar.lb@SD": {
     "group": "News | International",
     "number": 2543
@@ -3702,6 +3710,10 @@
   "BATVPublicChannel.us@SD": {
     "group": "USA | Networks & Entertainment",
     "number": 5270
+  },
+  "BBCAmerica.us@East": {
+    "group": "USA | Networks & Entertainment",
+    "number": 5238
   },
   "BBCDrama.uk@US": {
     "group": "USA | Networks & Entertainment",
@@ -4903,6 +4915,14 @@
     "group": "USA | Networks & Entertainment",
     "number": 5049
   },
+  "CBC.eg@SD": {
+    "group": "Canada | General & News",
+    "number": 3027
+  },
+  "CBCDrama.eg@SD": {
+    "group": "Canada | General & News",
+    "number": 3501
+  },
   "CBCNewsNetwork.ca@SD": {
     "group": "Canada | General & News",
     "number": 3007
@@ -4910,6 +4930,10 @@
   "CBCNewsNetwork.ca@SD#2": {
     "group": "Canada | General & News",
     "number": 3494
+  },
+  "CBCSofra.eg@SD": {
+    "group": "Canada | General & News",
+    "number": 3502
   },
   "CBCTV8.bb@SD": {
     "group": "Canada | General & News",
@@ -5555,6 +5579,10 @@
     "group": "Movies",
     "number": 24223
   },
+  "CanalPlusFoot.fr@SD": {
+    "group": "Live Sports",
+    "number": 1650
+  },
   "CanalPlusSport.fr@SD": {
     "group": "Live Sports",
     "number": 1444
@@ -5838,6 +5866,10 @@
   "CinePlusClassic.fr@SD#2": {
     "group": "Movies",
     "number": 24608
+  },
+  "CinePlusEmotion.fr@SD": {
+    "group": "Movies",
+    "number": 24760
   },
   "CinePlusFrisson.fr@SD": {
     "group": "Movies",
@@ -7015,6 +7047,14 @@
     "group": "USA | Documentary & Lifestyle",
     "number": 14045
   },
+  "DiscoveryScience.in@SD": {
+    "group": "India | Hindi & General",
+    "number": 16868
+  },
+  "DiscoveryScience.us@SD": {
+    "group": "USA | Documentary & Lifestyle",
+    "number": 14075
+  },
   "DishaTV.in@SD": {
     "group": "India | Hindi & General",
     "number": 16374
@@ -7223,6 +7263,10 @@
     "group": "Live Sports",
     "number": 1163
   },
+  "ESPN.us@SD": {
+    "group": "Live Sports",
+    "number": 1651
+  },
   "ESPN2.us@HD": {
     "group": "Live Sports",
     "number": 1162
@@ -7242,6 +7286,10 @@
   "ESPN8TheOcho.us@ESPN8TheOchoHD": {
     "group": "Live Sports",
     "number": 1010
+  },
+  "ESPNDeportes.us@SD": {
+    "group": "Live Sports",
+    "number": 1660
   },
   "ESPNPremium.ar@HD": {
     "group": "Live Sports",
@@ -8194,6 +8242,10 @@
   "Film4.hu@SD": {
     "group": "Movies",
     "number": 24277
+  },
+  "FilmArts.ar@Panregional": {
+    "group": "Movies",
+    "number": 24766
   },
   "FilmBoxExtra.nl@Adria": {
     "group": "Movies",
@@ -11359,6 +11411,10 @@
     "group": "Live Sports",
     "number": 1097
   },
+  "Laff.us@SD": {
+    "group": "USA | Networks & Entertainment",
+    "number": 5418
+  },
   "LaffMore.us@HD": {
     "group": "USA | Networks & Entertainment",
     "number": 5132
@@ -12190,6 +12246,10 @@
   "MadDogandMerrill.us@SD": {
     "group": "USA | Networks & Entertainment",
     "number": 5515
+  },
+  "MadaniChannelEnglish.pk@SD": {
+    "group": "Pakistan",
+    "number": 22066
   },
   "MadaniChannelUrdu.pk@SD": {
     "group": "Pakistan",
@@ -16207,6 +16267,10 @@
     "group": "Music",
     "number": 30548
   },
+  "RMCSport1.fr@SD": {
+    "group": "Live Sports",
+    "number": 1654
+  },
   "RNN.do@DOS": {
     "group": "News | International",
     "number": 2099
@@ -16330,6 +16394,10 @@
   "RTViUS.us@SD": {
     "group": "USA | Networks & Entertainment",
     "number": 5189
+  },
+  "RTenEspanol.ru@SD": {
+    "group": "News | International",
+    "number": 2586
   },
   "RUTV.ru@SD": {
     "group": "Music",
@@ -16914,6 +16982,10 @@
   "Reyali.co@SD": {
     "group": "Music",
     "number": 30643
+  },
+  "RiahTV.us": {
+    "group": "USA | Networks & Entertainment",
+    "number": 5342
   },
   "Ridiculousness.us@SD": {
     "group": "USA | Networks & Entertainment",
@@ -17627,6 +17699,10 @@
     "group": "Movies",
     "number": 24758
   },
+  "SkyPrimafila18.it@SD": {
+    "group": "Movies",
+    "number": 24764
+  },
   "SkyPrimafila2.it@SD": {
     "group": "Movies",
     "number": 24755
@@ -17666,6 +17742,14 @@
   "SkySportMotoGP.it@SD": {
     "group": "Live Sports",
     "number": 1645
+  },
+  "SkySportTennis.it@SD": {
+    "group": "Live Sports",
+    "number": 1655
+  },
+  "SkySportUno.it@SD": {
+    "group": "Live Sports",
+    "number": 1656
   },
   "SkySports1.mx@SD": {
     "group": "Live Sports",
@@ -18775,6 +18859,26 @@
     "group": "India | Hindi & General",
     "number": 16591
   },
+  "TV4Film.se@SD": {
+    "group": "Movies",
+    "number": 24763
+  },
+  "TV4Hockey.se@SD": {
+    "group": "Live Sports",
+    "number": 1657
+  },
+  "TV4Motor.se@SD": {
+    "group": "Live Sports",
+    "number": 1658
+  },
+  "TV4Sportkanalen.se@SD": {
+    "group": "Live Sports",
+    "number": 1659
+  },
+  "TV4Tennis.se@SD": {
+    "group": "Live Sports",
+    "number": 1652
+  },
   "TV5Kannada.in@SD": {
     "group": "India | Punjabi & Regional",
     "number": 18032
@@ -19135,6 +19239,10 @@
     "group": "Music",
     "number": 30242
   },
+  "Tamasha.ir@SD": {
+    "group": "Movies",
+    "number": 24761
+  },
   "TamilJanam.in@SD": {
     "group": "India | South (Tamil & Telugu)",
     "number": 20018
@@ -19392,8 +19500,8 @@
     "number": 30046
   },
   "TheCowboyChannelCanada.ca@SD": {
-    "group": "Canada | General & News",
-    "number": 3027
+    "group": "Live Sports",
+    "number": 1648
   },
   "TheDesignNetwork.us@SD": {
     "group": "USA | Networks & Entertainment",
@@ -20158,6 +20266,14 @@
   "VEJAPlusTV.br@HD": {
     "group": "News | International",
     "number": 2042
+  },
+  "VFilmHits.se@SD": {
+    "group": "Movies",
+    "number": 24762
+  },
+  "VFilmPremiere.se@SD": {
+    "group": "Movies",
+    "number": 24765
   },
   "VH010.us@HD": {
     "group": "Music",
@@ -21115,6 +21231,10 @@
     "group": "India | Hindi & General",
     "number": 16618
   },
+  "ZonaDAZN.it@SD": {
+    "group": "Live Sports",
+    "number": 1653
+  },
   "Zoom.in@SD": {
     "group": "News | International",
     "number": 2283
@@ -21723,6 +21843,10 @@
     "group": "Live Sports",
     "number": 1607
   },
+  "local:2fcd8cf4516811d0": {
+    "group": "India | Hindi & General",
+    "number": 16870
+  },
   "local:302cc8d46c683cf1": {
     "group": "Music",
     "number": 30700
@@ -22067,6 +22191,10 @@
     "group": "Live Sports",
     "number": 1605
   },
+  "local:74ccbec3dc9e676e": {
+    "group": "Live Sports",
+    "number": 1661
+  },
   "local:75fa44fba920a909": {
     "group": "Music",
     "number": 30680
@@ -22122,6 +22250,10 @@
   "local:7e933aede462ae5e": {
     "group": "Live Sports",
     "number": 1616
+  },
+  "local:7e99f333a916ec96": {
+    "group": "News | International",
+    "number": 2589
   },
   "local:7fb017272276eb7e": {
     "group": "Live Sports",
@@ -22190,6 +22322,10 @@
   "local:9226f9d2075f7830": {
     "group": "Live Sports",
     "number": 1409
+  },
+  "local:922e70bdcfe92936": {
+    "group": "Music",
+    "number": 30891
   },
   "local:925826c5730d8df8": {
     "group": "Live Sports",
@@ -22502,6 +22638,10 @@
   "local:c2f4578fd283f23a": {
     "group": "Live Sports",
     "number": 1367
+  },
+  "local:c458c79002ceb656": {
+    "group": "Movies",
+    "number": 24767
   },
   "local:c49fb072c4474669": {
     "group": "Canada | General & News",
