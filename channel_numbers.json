@@ -72,12 +72,12 @@
     "number": 16820
   },
   "(no tvg-id)#6": {
-    "group": "India | Hindi & General",
-    "number": 16778
-  },
-  "(no tvg-id)#7": {
     "group": "Pakistan",
     "number": 22056
+  },
+  "(no tvg-id)#7": {
+    "group": "Music",
+    "number": 30901
   },
   "(no tvg-id)#8": {
     "group": "Music",
@@ -8203,6 +8203,10 @@
     "group": "USA | Networks & Entertainment",
     "number": 5859
   },
+  "FanDuelTV.us@SD": {
+    "group": "Live Sports",
+    "number": 1689
+  },
   "FarraPlay.py@SD": {
     "group": "Music",
     "number": 30743
@@ -16074,6 +16078,10 @@
   "PremierSports1.ie@SD": {
     "group": "Live Sports",
     "number": 1674
+  },
+  "PremierSports2.ie@SD": {
+    "group": "Live Sports",
+    "number": 1688
   },
   "PremierSports2.ph@SD": {
     "group": "Live Sports",
