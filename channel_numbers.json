@@ -1,7 +1,7 @@
 {
   "(no tvg-id)": {
-    "group": "Canada | General & News",
-    "number": 3504
+    "group": "News | International",
+    "number": 2632
   },
   "(no tvg-id)#10": {
     "group": "Music",
@@ -44,8 +44,8 @@
     "number": 30713
   },
   "(no tvg-id)#2": {
-    "group": "Canada | Sports & Regional",
-    "number": 4001
+    "group": "Canada | General & News",
+    "number": 3504
   },
   "(no tvg-id)#20": {
     "group": "Music",
@@ -60,8 +60,8 @@
     "number": 30791
   },
   "(no tvg-id)#3": {
-    "group": "India | Hindi & General",
-    "number": 16871
+    "group": "Canada | Sports & Regional",
+    "number": 4001
   },
   "(no tvg-id)#4": {
     "group": "India | Hindi & General",
@@ -72,12 +72,12 @@
     "number": 16820
   },
   "(no tvg-id)#6": {
-    "group": "Pakistan",
-    "number": 22056
+    "group": "India | Hindi & General",
+    "number": 16585
   },
   "(no tvg-id)#7": {
-    "group": "Music",
-    "number": 30901
+    "group": "Pakistan",
+    "number": 22056
   },
   "(no tvg-id)#8": {
     "group": "Music",
@@ -630,6 +630,10 @@
   "62ea45010d0611000839868c": {
     "group": "Canada | General & News",
     "number": 3266
+  },
+  "62f1cd0d4c395a2a8ab72cff688666a0": {
+    "group": "Live Sports",
+    "number": 1690
   },
   "62f4f414c2ba130007f8b24e": {
     "group": "Canada | General & News",
@@ -17323,6 +17327,10 @@
     "group": "Movies",
     "number": 24118
   },
+  "STARTWorld.ru@SD": {
+    "group": "Movies",
+    "number": 24780
+  },
   "STVHaryanaNews.in@SD": {
     "group": "India | Hindi & General",
     "number": 16730
@@ -19064,8 +19072,8 @@
     "number": 16695
   },
   "TV7National.in@SD": {
-    "group": "Music",
-    "number": 30900
+    "group": "India | Hindi & General",
+    "number": 16778
   },
   "TV7National.in@SD#2": {
     "group": "Music",
