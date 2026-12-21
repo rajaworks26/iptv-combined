@@ -10295,6 +10295,10 @@
     "group": "India | Hindi & General",
     "number": 16373
   },
+  "INBC2800013L6": {
+    "group": "Music",
+    "number": 30898
+  },
   "INBC28000144H": {
     "group": "Music",
     "number": 30754
@@ -11982,6 +11986,10 @@
   "MTV.in@SD": {
     "group": "Music",
     "number": 30734
+  },
+  "MTV.uk@SD": {
+    "group": "Music",
+    "number": 30899
   },
   "MTV.us@East": {
     "group": "Music",
@@ -19048,8 +19056,8 @@
     "number": 16695
   },
   "TV7National.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16585
+    "group": "Music",
+    "number": 30900
   },
   "TV7National.in@SD#2": {
     "group": "Music",
