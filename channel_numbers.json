@@ -1,7 +1,7 @@
 {
   "(no tvg-id)": {
-    "group": "News | International",
-    "number": 2624
+    "group": "Canada | General & News",
+    "number": 3504
   },
   "(no tvg-id)#10": {
     "group": "Music",
@@ -44,8 +44,8 @@
     "number": 30713
   },
   "(no tvg-id)#2": {
-    "group": "Canada | General & News",
-    "number": 3500
+    "group": "Canada | Sports & Regional",
+    "number": 4001
   },
   "(no tvg-id)#20": {
     "group": "Music",
@@ -60,8 +60,8 @@
     "number": 30791
   },
   "(no tvg-id)#3": {
-    "group": "Canada | Sports & Regional",
-    "number": 4001
+    "group": "India | Hindi & General",
+    "number": 16871
   },
   "(no tvg-id)#4": {
     "group": "India | Hindi & General",
@@ -76,8 +76,8 @@
     "number": 16778
   },
   "(no tvg-id)#7": {
-    "group": "India | Hindi & General",
-    "number": 16867
+    "group": "Pakistan",
+    "number": 22056
   },
   "(no tvg-id)#8": {
     "group": "Music",
@@ -2251,6 +2251,10 @@
     "group": "USA | Networks & Entertainment",
     "number": 5972
   },
+  "AMCBreak.es@SD": {
+    "group": "USA | Networks & Entertainment",
+    "number": 6003
+  },
   "AMCEurope.uk@Bulgary": {
     "group": "Movies",
     "number": 24514
@@ -3235,6 +3239,10 @@
     "group": "Canada | General & News",
     "number": 3484
   },
+  "AmericanHeroesChannel.us@SD#2": {
+    "group": "USA | Documentary & Lifestyle",
+    "number": 14076
+  },
   "AmericanHorrors.us@SD": {
     "group": "Movies",
     "number": 24444
@@ -3770,6 +3778,10 @@
   "BEKSports.us@West": {
     "group": "Live Sports",
     "number": 1157
+  },
+  "BET.us@East": {
+    "group": "Canada | General & News",
+    "number": 3500
   },
   "BETClassicsPlutoTV.us@SD": {
     "group": "USA | Networks & Entertainment",
@@ -5983,6 +5995,10 @@
     "group": "Movies",
     "number": 24684
   },
+  "CinemaOne.ph@SD": {
+    "group": "Movies",
+    "number": 24773
+  },
   "CinemaWorld.my@Vietnam": {
     "group": "Movies",
     "number": 24591
@@ -6499,9 +6515,17 @@
     "group": "Music",
     "number": 30082
   },
+  "DAZN1.uk@Spain": {
+    "group": "Live Sports",
+    "number": 1671
+  },
   "DAZN3.uk@Portugal": {
     "group": "Live Sports",
     "number": 1008
+  },
+  "DAZN3.uk@Spain": {
+    "group": "Live Sports",
+    "number": 1672
   },
   "DAZNCombat.uk@SD": {
     "group": "Live Sports",
@@ -7083,6 +7107,10 @@
     "group": "India | Hindi & General",
     "number": 16865
   },
+  "DisneyJunior.us@East": {
+    "group": "USA | Kids & Family",
+    "number": 12073
+  },
   "DisneyXD.us@East": {
     "group": "USA | Kids & Family",
     "number": 12040
@@ -7279,6 +7307,10 @@
     "group": "Live Sports",
     "number": 1162
   },
+  "ESPN2.us@SD": {
+    "group": "Live Sports",
+    "number": 1673
+  },
   "ESPN3LatinAmerica.us@South": {
     "group": "Live Sports",
     "number": 1266
@@ -7310,6 +7342,10 @@
   "ESPNU.us@HD": {
     "group": "Live Sports",
     "number": 1164
+  },
+  "ESPNU.us@SD": {
+    "group": "Live Sports",
+    "number": 1678
   },
   "ESTV.us@SD": {
     "group": "USA | Networks & Entertainment",
@@ -8435,6 +8471,10 @@
     "group": "Live Sports",
     "number": 1425
   },
+  "Fox.us@East#2": {
+    "group": "USA | Networks & Entertainment",
+    "number": 5244
+  },
   "Fox.us@KBSI": {
     "group": "USA | Networks & Entertainment",
     "number": 5324
@@ -8574,6 +8614,10 @@
   "FoxSports1.us@HD": {
     "group": "Live Sports",
     "number": 1174
+  },
+  "FoxSports2.us@HD": {
+    "group": "Live Sports",
+    "number": 1670
   },
   "FoxSports2LatinAmerica.us@South": {
     "group": "Live Sports",
@@ -9215,6 +9259,10 @@
     "group": "Movies",
     "number": 24666
   },
+  "HBOComedy.us@East": {
+    "group": "Movies",
+    "number": 24774
+  },
   "HBOFamily.br@SD": {
     "group": "Movies",
     "number": 24700
@@ -9362,6 +9410,10 @@
   "HalkTV.tr@SD": {
     "group": "News | International",
     "number": 2174
+  },
+  "HallmarkChannel.us@East": {
+    "group": "USA | Networks & Entertainment",
+    "number": 5476
   },
   "HallmarkMoviesMore.us@SD": {
     "group": "Movies",
@@ -10522,6 +10574,10 @@
   "IndiaTV.in@SD": {
     "group": "India | Hindi & General",
     "number": 16139
+  },
+  "IndiaTVAapKiAdalat.in@HD": {
+    "group": "India | Hindi & General",
+    "number": 16867
   },
   "IndiaTVAapKiAdalat.in@SD": {
     "group": "India | Hindi & General",
@@ -11723,6 +11779,10 @@
     "group": "USA | Networks & Entertainment",
     "number": 5374
   },
+  "MBC2.ae@SD": {
+    "group": "Movies",
+    "number": 24778
+  },
   "MBC3USA.us@SD": {
     "group": "USA | Kids & Family",
     "number": 12016
@@ -11926,6 +11986,10 @@
   "MTV.us@East": {
     "group": "Music",
     "number": 30009
+  },
+  "MTVAva.fi@HD": {
+    "group": "Music",
+    "number": 30897
   },
   "MTVAva.fi@SD": {
     "group": "Music",
@@ -14543,6 +14607,10 @@
     "group": "Live Sports",
     "number": 1030
   },
+  "Oxygen.us@West": {
+    "group": "USA | Documentary & Lifestyle",
+    "number": 14077
+  },
   "OxygenMusic.hu@HD": {
     "group": "Music",
     "number": 30639
@@ -15995,6 +16063,10 @@
     "group": "Live Sports",
     "number": 1114
   },
+  "PremierSports1.ie@SD": {
+    "group": "Live Sports",
+    "number": 1674
+  },
   "PremierSports2.ph@SD": {
     "group": "Live Sports",
     "number": 1115
@@ -16554,6 +16626,10 @@
   "RadioItaliaTrendTV.it@HD": {
     "group": "Music",
     "number": 30119
+  },
+  "RadioItaliaTrendTV.it@SD": {
+    "group": "Music",
+    "number": 30896
   },
   "RadioJND.nl@SD": {
     "group": "Music",
@@ -17587,9 +17663,17 @@
     "group": "USA | Networks & Entertainment",
     "number": 5643
   },
+  "Showtime2.us@East": {
+    "group": "Movies",
+    "number": 24779
+  },
   "ShowtimeFamilyZone.us@East": {
     "group": "USA | Networks & Entertainment",
     "number": 5194
+  },
+  "ShowtimeShowcase.us@East": {
+    "group": "Movies",
+    "number": 24775
   },
   "ShreeHazurSahibji.in@SD": {
     "group": "India | Hindi & General",
@@ -18271,6 +18355,14 @@
     "group": "USA | Networks & Entertainment",
     "number": 5202
   },
+  "StarzEdge.us@East": {
+    "group": "Movies",
+    "number": 24770
+  },
+  "StarzEncore.us@East": {
+    "group": "Movies",
+    "number": 24771
+  },
   "StarzKidsFamily.us@East": {
     "group": "USA | Kids & Family",
     "number": 12023
@@ -18278,6 +18370,10 @@
   "SterkTV.be@SD": {
     "group": "News | International",
     "number": 2105
+  },
+  "StingrayAlternative.ca@SD": {
+    "group": "Music",
+    "number": 30893
   },
   "StingrayCityscapes.ca@HD": {
     "group": "Music",
@@ -18503,6 +18599,10 @@
     "group": "Movies",
     "number": 24423
   },
+  "SundanceTV.us@East": {
+    "group": "Movies",
+    "number": 24772
+  },
   "SuperExpressTV.pl@FAST": {
     "group": "News | International",
     "number": 2212
@@ -18706,6 +18806,10 @@
   "TJKTV.tr@SD": {
     "group": "Live Sports",
     "number": 1358
+  },
+  "TLC.us@East": {
+    "group": "Canada | General & News",
+    "number": 3503
   },
   "TLN.ca@KQSL": {
     "group": "USA | Networks & Entertainment",
@@ -19355,6 +19459,10 @@
     "group": "Music",
     "number": 30562
   },
+  "TeleMaroc.ma@SD": {
+    "group": "News | International",
+    "number": 2624
+  },
   "TeleMoldovaPlus.ro@SD": {
     "group": "News | International",
     "number": 2458
@@ -19606,6 +19714,10 @@
   "TheMontereyChannel.us@SD": {
     "group": "USA | Networks & Entertainment",
     "number": 5657
+  },
+  "TheMovieChannel.us@East": {
+    "group": "Movies",
+    "number": 24776
   },
   "TheMovieClub.in@HD": {
     "group": "Movies",
@@ -20150,6 +20262,10 @@
   "UMSATVULP.bo@SD": {
     "group": "News | International",
     "number": 2114
+  },
+  "UN24.ve@SD": {
+    "group": "News | International",
+    "number": 2625
   },
   "UN24.ve@untv720": {
     "group": "News | International",
@@ -20799,6 +20915,10 @@
     "group": "Movies",
     "number": 24436
   },
+  "WarnerTV.fr@SD": {
+    "group": "Movies",
+    "number": 24777
+  },
   "WarnerTV.ro@SD": {
     "group": "Movies",
     "number": 24742
@@ -21262,6 +21382,30 @@
   "ZenLIFEbyStingray.ca@HD": {
     "group": "Canada | General & News",
     "number": 3030
+  },
+  "ZiggoSport.nl@SD": {
+    "group": "Live Sports",
+    "number": 1677
+  },
+  "ZiggoSport2.nl@HD": {
+    "group": "Live Sports",
+    "number": 1679
+  },
+  "ZiggoSport3.nl@HD": {
+    "group": "Live Sports",
+    "number": 1675
+  },
+  "ZiggoSport4.nl@HD": {
+    "group": "Live Sports",
+    "number": 1680
+  },
+  "ZiggoSport5.nl@HD": {
+    "group": "Live Sports",
+    "number": 1676
+  },
+  "ZiggoSport6.nl@HD": {
+    "group": "Live Sports",
+    "number": 1681
   },
   "ZillarBartaNews.in@HD": {
     "group": "India | Hindi & General",
@@ -21943,6 +22087,10 @@
     "group": "Music",
     "number": 30679
   },
+  "local:37fa607da2ad199e": {
+    "group": "Live Sports",
+    "number": 1683
+  },
   "local:38329f2028b3631b": {
     "group": "Pakistan",
     "number": 22063
@@ -22098,6 +22246,10 @@
   "local:57a2e45818c589cc": {
     "group": "Live Sports",
     "number": 1634
+  },
+  "local:57e515b3b8518648": {
+    "group": "Live Sports",
+    "number": 1684
   },
   "local:59cb16e199bbb1ea": {
     "group": "India | South (Tamil & Telugu)",
@@ -22319,6 +22471,10 @@
     "group": "India | Hindi & General",
     "number": 16842
   },
+  "local:8191d6faba03d42c": {
+    "group": "Live Sports",
+    "number": 1685
+  },
   "local:83f7ff3a8b319f72": {
     "group": "Music",
     "number": 30857
@@ -22386,6 +22542,10 @@
   "local:92a410eb974cef34": {
     "group": "Music",
     "number": 30693
+  },
+  "local:947205068dd83ec7": {
+    "group": "Live Sports",
+    "number": 1682
   },
   "local:94d46243a459b171": {
     "group": "Music",
@@ -22759,6 +22919,10 @@
     "group": "News | International",
     "number": 2511
   },
+  "local:d46aa76a962d6a92": {
+    "group": "Live Sports",
+    "number": 1686
+  },
   "local:d5680dd81d5a2773": {
     "group": "Music",
     "number": 30880
@@ -22794,6 +22958,10 @@
   "local:d8b8d6c17afa1c46": {
     "group": "Music",
     "number": 30671
+  },
+  "local:d957a827369a7a0e": {
+    "group": "Live Sports",
+    "number": 1687
   },
   "local:d9671c155fb0151d": {
     "group": "India | Hindi & General",
