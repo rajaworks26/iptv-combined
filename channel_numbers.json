@@ -1371,6 +1371,10 @@
     "group": "Canada | General & News",
     "number": 3348
   },
+  "66ed3eb27358ce000830df49": {
+    "group": "Live Sports",
+    "number": 1692
+  },
   "66fabb00d8eb45000862415c": {
     "group": "Canada | General & News",
     "number": 3364
@@ -4344,8 +4348,8 @@
     "number": 10001
   },
   "BloombergTV.us@Europe": {
-    "group": "News | International",
-    "number": 2437
+    "group": "USA | News & Business",
+    "number": 10108
   },
   "BloombergTV.us@Europe#2": {
     "group": "USA | News & Business",
@@ -5738,6 +5742,10 @@
   "ChamameTV.ar@SD": {
     "group": "Music",
     "number": 30266
+  },
+  "ChangshaNewsChannel.cn@SD": {
+    "group": "News | International",
+    "number": 2635
   },
   "Channel10.us@SD": {
     "group": "USA | Networks & Entertainment",
@@ -13307,6 +13315,10 @@
     "group": "Live Sports",
     "number": 1024
   },
+  "NBATVCanada.ca@SD": {
+    "group": "Live Sports",
+    "number": 1691
+  },
   "NBC.us@East": {
     "group": "USA | Networks & Entertainment",
     "number": 5526
@@ -19095,6 +19107,10 @@
     "group": "Music",
     "number": 30827
   },
+  "TV8.md@SD": {
+    "group": "News | International",
+    "number": 2437
+  },
   "TV9Bangla.in@SD": {
     "group": "News | International",
     "number": 2217
@@ -21330,6 +21346,10 @@
   "ZeeAction.in@SD#2": {
     "group": "Movies",
     "number": 24578
+  },
+  "ZeeAflam.ae@SD": {
+    "group": "Movies",
+    "number": 24782
   },
   "ZeeBangla.in@HD": {
     "group": "India | Hindi & General",
