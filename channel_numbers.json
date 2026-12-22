@@ -76,8 +76,8 @@
     "number": 16585
   },
   "(no tvg-id)#7": {
-    "group": "Pakistan",
-    "number": 22056
+    "group": "Music",
+    "number": 30901
   },
   "(no tvg-id)#8": {
     "group": "Music",
@@ -2324,8 +2324,8 @@
     "number": 2053
   },
   "ANBNews.in@SD": {
-    "group": "News | International",
-    "number": 2476
+    "group": "India | Hindi & General",
+    "number": 16778
   },
   "ANBNews.in@SD#2": {
     "group": "India | Hindi & General",
@@ -3244,8 +3244,8 @@
     "number": 3484
   },
   "AmericanHeroesChannel.us@SD#2": {
-    "group": "USA | Documentary & Lifestyle",
-    "number": 14076
+    "group": "USA | Networks & Entertainment",
+    "number": 6004
   },
   "AmericanHorrors.us@SD": {
     "group": "Movies",
@@ -3758,6 +3758,10 @@
   "BBCNews.uk@Europe": {
     "group": "News | International",
     "number": 2055
+  },
+  "BBCNews.uk@Europe#2": {
+    "group": "News | International",
+    "number": 2633
   },
   "BBCNews.uk@NorthAmerica": {
     "group": "News | International",
@@ -4364,6 +4368,10 @@
     "number": 1359
   },
   "BloombergTV.us@US#2": {
+    "group": "News | International",
+    "number": 2476
+  },
+  "BloombergTV.us@US#3": {
     "group": "USA | News & Business",
     "number": 10002
   },
@@ -5206,6 +5214,10 @@
   "CINDIETV.br@HD": {
     "group": "Movies",
     "number": 24004
+  },
+  "CKCWDT.ca@SD": {
+    "group": "Canada | General & News",
+    "number": 3505
   },
   "CKNDDT.ca": {
     "group": "Canada | General & News",
@@ -17819,6 +17831,10 @@
     "group": "News | International",
     "number": 2317
   },
+  "SkyNewsWeather.uk": {
+    "group": "News | International",
+    "number": 2634
+  },
   "SkyNewsWeather.uk@SD": {
     "group": "News | International",
     "number": 2210
@@ -19072,8 +19088,8 @@
     "number": 16695
   },
   "TV7National.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16778
+    "group": "Music",
+    "number": 30902
   },
   "TV7National.in@SD#2": {
     "group": "Music",
@@ -21456,8 +21472,8 @@
     "number": 2283
   },
   "Zoom.in@SD#2": {
-    "group": "India | Hindi & General",
-    "number": 16789
+    "group": "Music",
+    "number": 30900
   },
   "Zoom.in@SD#3": {
     "group": "Music",
@@ -22230,6 +22246,10 @@
   "local:4ceb3bd7013668e6": {
     "group": "India | Hindi & General",
     "number": 16853
+  },
+  "local:4d62eba3aaefde4a": {
+    "group": "Movies",
+    "number": 24781
   },
   "local:4e660af0d26518ee": {
     "group": "News | International",
