@@ -1,7 +1,7 @@
 {
   "(no tvg-id)": {
-    "group": "News | International",
-    "number": 2632
+    "group": "Canada | General & News",
+    "number": 3506
   },
   "(no tvg-id)#10": {
     "group": "Music",
@@ -44,8 +44,8 @@
     "number": 30713
   },
   "(no tvg-id)#2": {
-    "group": "Canada | General & News",
-    "number": 3504
+    "group": "Canada | Sports & Regional",
+    "number": 4001
   },
   "(no tvg-id)#20": {
     "group": "Music",
@@ -60,8 +60,8 @@
     "number": 30791
   },
   "(no tvg-id)#3": {
-    "group": "Canada | Sports & Regional",
-    "number": 4001
+    "group": "India | Hindi & General",
+    "number": 16585
   },
   "(no tvg-id)#4": {
     "group": "India | Hindi & General",
@@ -72,8 +72,8 @@
     "number": 16820
   },
   "(no tvg-id)#6": {
-    "group": "India | Hindi & General",
-    "number": 16585
+    "group": "Music",
+    "number": 30902
   },
   "(no tvg-id)#7": {
     "group": "Music",
@@ -2328,8 +2328,8 @@
     "number": 2053
   },
   "ANBNews.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16778
+    "group": "News | International",
+    "number": 2632
   },
   "ANBNews.in@SD#2": {
     "group": "India | Hindi & General",
@@ -2708,8 +2708,8 @@
     "number": 5469
   },
   "AceTV.us@SD": {
-    "group": "Live Sports",
-    "number": 1563
+    "group": "USA | Networks & Entertainment",
+    "number": 6006
   },
   "AceTV.us@SD#2": {
     "group": "USA | Networks & Entertainment",
@@ -8628,6 +8628,10 @@
     "number": 1219
   },
   "FoxNewsChannel.us@SD": {
+    "group": "Canada | General & News",
+    "number": 3504
+  },
+  "FoxNewsInternational.us@SD": {
     "group": "USA | News & Business",
     "number": 10056
   },
@@ -13242,6 +13246,10 @@
   "MuzangalaTV.ao@SD": {
     "group": "Music",
     "number": 30111
+  },
+  "Muzhskoekino.ru@SD": {
+    "group": "Movies",
+    "number": 24783
   },
   "Muzhskoy.ru@HD": {
     "group": "Movies",
@@ -19100,8 +19108,8 @@
     "number": 16695
   },
   "TV7National.in@SD": {
-    "group": "Music",
-    "number": 30902
+    "group": "India | Hindi & General",
+    "number": 16789
   },
   "TV7National.in@SD#2": {
     "group": "Music",
@@ -19698,6 +19706,10 @@
   "TheChallenge.us@SD": {
     "group": "USA | Networks & Entertainment",
     "number": 5653
+  },
+  "TheChatShowChannel.uk@SD": {
+    "group": "USA | Networks & Entertainment",
+    "number": 6005
   },
   "TheCityofMarina.us@SD": {
     "group": "USA | Networks & Entertainment",
@@ -21231,6 +21243,10 @@
     "group": "USA | Networks & Entertainment",
     "number": 5448
   },
+  "Xsports.br@SD": {
+    "group": "Live Sports",
+    "number": 1563
+  },
   "XtremaAccion.ar@SD": {
     "group": "Movies",
     "number": 24176
@@ -22618,6 +22634,10 @@
   "local:954f4cc7a249c472": {
     "group": "News | International",
     "number": 2503
+  },
+  "local:9554689e304aa10a": {
+    "group": "India | Hindi & General",
+    "number": 16778
   },
   "local:95c81bb50dc17fef": {
     "group": "USA | Networks & Entertainment",
