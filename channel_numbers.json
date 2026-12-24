@@ -1,7 +1,7 @@
 {
   "(no tvg-id)": {
-    "group": "News | International",
-    "number": 2002
+    "group": "Canada | General & News",
+    "number": 3670
   },
   "(no tvg-id)#10": {
     "group": "Music",
@@ -44,8 +44,8 @@
     "number": 30713
   },
   "(no tvg-id)#2": {
-    "group": "Canada | General & News",
-    "number": 3506
+    "group": "Canada | Sports & Regional",
+    "number": 4001
   },
   "(no tvg-id)#20": {
     "group": "Music",
@@ -60,8 +60,8 @@
     "number": 30791
   },
   "(no tvg-id)#3": {
-    "group": "Canada | Sports & Regional",
-    "number": 4001
+    "group": "India | Hindi & General",
+    "number": 16879
   },
   "(no tvg-id)#4": {
     "group": "India | Hindi & General",
@@ -98,6 +98,10 @@
   "0af429c36c6b517e8df2025e809b3964": {
     "group": "News | International",
     "number": 2071
+  },
+  "0b4814b9a5e53029e2b9aba64ddc1df0": {
+    "group": "Live Sports",
+    "number": 1728
   },
   "0fc01f1136055d89bae495ba92eff445": {
     "group": "Live Sports",
@@ -1035,6 +1039,10 @@
     "group": "Canada | General & News",
     "number": 3398
   },
+  "647f8d22a2fc3fadb4721685-6533e27abd43e1c8b1865154": {
+    "group": "Canada | General & News",
+    "number": 3509
+  },
   "647f8d22a2fc3fadb4721685-653d9d28d3e2e30d889226be": {
     "group": "Canada | General & News",
     "number": 3402
@@ -1058,6 +1066,18 @@
   "647f8d22a2fc3fadb4721685-6582a1316b91be4547aa153c": {
     "group": "Canada | General & News",
     "number": 3481
+  },
+  "647f8d22a2fc3fadb4721685-6598b92d3c32e5b40440d6c2": {
+    "group": "Canada | General & News",
+    "number": 3592
+  },
+  "647f8d22a2fc3fadb4721685-6598baa010cb8b7793c6b3f8": {
+    "group": "Canada | General & News",
+    "number": 3513
+  },
+  "647f8d22a2fc3fadb4721685-65a061008b6d8fe79ee1ddc9": {
+    "group": "Canada | General & News",
+    "number": 3587
   },
   "647f8d22a2fc3fadb4721685-65b1568052aa31b8f64da064": {
     "group": "Canada | General & News",
@@ -1243,6 +1263,10 @@
     "group": "Canada | General & News",
     "number": 3006
   },
+  "647f8d22a2fc3fadb4721685-697144cdbde579fb71262405": {
+    "group": "Canada | General & News",
+    "number": 3511
+  },
   "647f8d22a2fc3fadb4721685-69791422623bdf0fc9bc3ea6": {
     "group": "Canada | General & News",
     "number": 3436
@@ -1274,6 +1298,10 @@
   "647f8d22a2fc3fadb4721685-6a10ad97b05301ef36a6a8e6": {
     "group": "Canada | General & News",
     "number": 3442
+  },
+  "647f8d22a2fc3fadb4721685-6a2063fe51e93d77d9a65e44": {
+    "group": "Canada | General & News",
+    "number": 3583
   },
   "647f8d22a2fc3fadb4721685-6a3c23ec97845f69835ac533": {
     "group": "Canada | General & News",
@@ -1514,6 +1542,10 @@
   "69dd5d9dceddf13a1a7e39c2": {
     "group": "Canada | General & News",
     "number": 3497
+  },
+  "6TVTelugu.in": {
+    "group": "India | South (Tamil & Telugu)",
+    "number": 20038
   },
   "6TVTelugu.in@SD": {
     "group": "India | South (Tamil & Telugu)",
@@ -2462,6 +2494,10 @@
   "APATv.az@SD": {
     "group": "News | International",
     "number": 2464
+  },
+  "APN.in": {
+    "group": "News | International",
+    "number": 2738
   },
   "APN.in@SD": {
     "group": "India | Hindi & General",
@@ -3551,9 +3587,17 @@
     "group": "India | Hindi & General",
     "number": 16366
   },
+  "ArirangTV.kr@Korea": {
+    "group": "News | International",
+    "number": 2737
+  },
   "ArirangTV.kr@SD": {
     "group": "News | International",
     "number": 2140
+  },
+  "ArirangTV.kr@World": {
+    "group": "News | International",
+    "number": 2733
   },
   "ArirangUN.kr@SD": {
     "group": "News | International",
@@ -3788,8 +3832,8 @@
     "number": 24114
   },
   "B4UKadak.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16818
+    "group": "Movies",
+    "number": 24834
   },
   "B4UKadak.in@SD#2": {
     "group": "Movies",
@@ -3827,9 +3871,13 @@
     "group": "USA | Documentary & Lifestyle",
     "number": 14004
   },
-  "BBCFood.us@SD": {
+  "BBCFood.us": {
     "group": "USA | Documentary & Lifestyle",
-    "number": 14005
+    "number": 14078
+  },
+  "BBCFood.us@SD": {
+    "group": "India | Hindi & General",
+    "number": 16818
   },
   "BBCFood.us@SD#2": {
     "group": "India | Hindi & General",
@@ -4167,6 +4215,10 @@
     "group": "Music",
     "number": 30000
   },
+  "Bandamax.mx": {
+    "group": "Music",
+    "number": 30941
+  },
   "Bandamax.mx@SD": {
     "group": "Music",
     "number": 30261
@@ -4180,6 +4232,10 @@
     "number": 2725
   },
   "BansalNews.in@SD": {
+    "group": "News | International",
+    "number": 2002
+  },
+  "BansalNews.in@SD#2": {
     "group": "India | Hindi & General",
     "number": 16245
   },
@@ -4643,6 +4699,30 @@
     "group": "News | International",
     "number": 2595
   },
+  "CA1000001O6": {
+    "group": "Canada | General & News",
+    "number": 3652
+  },
+  "CA1000003PR": {
+    "group": "Music",
+    "number": 30945
+  },
+  "CA1000004ZW": {
+    "group": "Live Sports",
+    "number": 1726
+  },
+  "CA110000152": {
+    "group": "Live Sports",
+    "number": 1735
+  },
+  "CA1100002J6": {
+    "group": "Canada | General & News",
+    "number": 3630
+  },
+  "CA11000032G": {
+    "group": "Live Sports",
+    "number": 1742
+  },
   "CA1300001DN": {
     "group": "Canada | General & News",
     "number": 3110
@@ -4651,9 +4731,21 @@
     "group": "Canada | General & News",
     "number": 3141
   },
+  "CA13000084U": {
+    "group": "Canada | General & News",
+    "number": 3560
+  },
+  "CA1400001PI": {
+    "group": "Live Sports",
+    "number": 1731
+  },
   "CA14000028T": {
     "group": "Canada | General & News",
     "number": 3081
+  },
+  "CA1400004AE": {
+    "group": "Canada | General & News",
+    "number": 3536
   },
   "CA1400005SO": {
     "group": "Canada | General & News",
@@ -4662,6 +4754,10 @@
   "CA1400006BZ": {
     "group": "Canada | General & News",
     "number": 3109
+  },
+  "CA1400007U9": {
+    "group": "Canada | General & News",
+    "number": 3532
   },
   "CA1400008DK": {
     "group": "Movies",
@@ -4675,21 +4771,109 @@
     "group": "Canada | General & News",
     "number": 3140
   },
+  "CA14000121V": {
+    "group": "Canada | General & News",
+    "number": 3579
+  },
+  "CA1400014EH": {
+    "group": "Canada | General & News",
+    "number": 3584
+  },
+  "CA1400015BB": {
+    "group": "Canada | General & News",
+    "number": 3639
+  },
+  "CA140001684": {
+    "group": "Canada | General & News",
+    "number": 3553
+  },
   "CA1400017PU": {
     "group": "Canada | General & News",
     "number": 3113
+  },
+  "CA14000193D": {
+    "group": "Canada | General & News",
+    "number": 3570
+  },
+  "CA1400020K2": {
+    "group": "Canada | General & News",
+    "number": 3591
+  },
+  "CA1400021W0": {
+    "group": "Canada | General & News",
+    "number": 3567
   },
   "CA15000018F": {
     "group": "Canada | General & News",
     "number": 3073
   },
+  "CA1500002Q4": {
+    "group": "Canada | General & News",
+    "number": 3597
+  },
+  "CA1500003ZR": {
+    "group": "Canada | General & News",
+    "number": 3515
+  },
+  "CA17000023Q": {
+    "group": "Canada | General & News",
+    "number": 3602
+  },
+  "CA1700003M0": {
+    "group": "Canada | General & News",
+    "number": 3601
+  },
   "CA1700004QS": {
     "group": "Canada | General & News",
     "number": 3428
   },
+  "CA1700005X1": {
+    "group": "Canada | General & News",
+    "number": 3633
+  },
+  "CA1700006FC": {
+    "group": "Canada | General & News",
+    "number": 3655
+  },
+  "CA1700007YN": {
+    "group": "Live Sports",
+    "number": 1729
+  },
+  "CA18000010N": {
+    "group": "Canada | General & News",
+    "number": 3608
+  },
   "CA18000032W": {
     "group": "Movies",
     "number": 24074
+  },
+  "CA1800004L7": {
+    "group": "Music",
+    "number": 30942
+  },
+  "CA1800005O1": {
+    "group": "Live Sports",
+    "number": 1741
+  },
+  "CA1900002GF": {
+    "group": "Canada | General & News",
+    "number": 3573
+  },
+  "CA20000016D": {
+    "group": "Live Sports",
+    "number": 1743
+  },
+  "CA2000002N3": {
+    "group": "Canada | General & News",
+    "number": 3565
+  },
+  "CA20000034S": {
+    "group": "Canada | General & News",
+    "number": 3558
+  },
+  "CA2000004MI": {
+    "group": "Canada | General & News",
+    "number": 3546
   },
   "CA2000005K2": {
     "group": "Movies",
@@ -4699,17 +4883,113 @@
     "group": "Canada | General & News",
     "number": 3328
   },
+  "CA2000008F8": {
+    "group": "Canada | General & News",
+    "number": 3541
+  },
+  "CA2000009WX": {
+    "group": "Canada | General & News",
+    "number": 3535
+  },
+  "CA2000010EM": {
+    "group": "Canada | General & News",
+    "number": 3574
+  },
+  "CA210000188": {
+    "group": "Canada | General & News",
+    "number": 3512
+  },
+  "CA2100002KI": {
+    "group": "Canada | General & News",
+    "number": 3539
+  },
+  "CA210000317": {
+    "group": "Live Sports",
+    "number": 1725
+  },
+  "CA2100004VD": {
+    "group": "Canada | General & News",
+    "number": 3599
+  },
+  "CA2100005JX": {
+    "group": "Canada | General & News",
+    "number": 3575
+  },
+  "CA21000060M": {
+    "group": "Canada | General & News",
+    "number": 3569
+  },
+  "CA2100007GY": {
+    "group": "Canada | General & News",
+    "number": 3544
+  },
   "CA220000285": {
     "group": "Canada | General & News",
     "number": 3159
+  },
+  "CA2300001VX": {
+    "group": "Canada | General & News",
+    "number": 3613
+  },
+  "CA2400001LE": {
+    "group": "Canada | General & News",
+    "number": 3571
+  },
+  "CA2400002V9": {
+    "group": "Canada | General & News",
+    "number": 3514
   },
   "CA2600001D9": {
     "group": "Live Sports",
     "number": 1385
   },
+  "CA2600002F9": {
+    "group": "Canada | General & News",
+    "number": 3595
+  },
+  "CA2600003M4": {
+    "group": "Canada | General & News",
+    "number": 3596
+  },
+  "CA2600004XW": {
+    "group": "Canada | General & News",
+    "number": 3534
+  },
+  "CA2600005VD": {
+    "group": "Canada | General & News",
+    "number": 3629
+  },
+  "CA26000068X": {
+    "group": "Canada | General & News",
+    "number": 3642
+  },
+  "CA2700001AQ": {
+    "group": "Canada | General & News",
+    "number": 3552
+  },
+  "CA2700002RF": {
+    "group": "Canada | General & News",
+    "number": 3631
+  },
+  "CA29000043R": {
+    "group": "Canada | General & News",
+    "number": 3556
+  },
+  "CA2900005KG": {
+    "group": "Canada | General & News",
+    "number": 3533
+  },
   "CA290000616": {
     "group": "Live Sports",
     "number": 1089
+  },
+  "CA2900007ZL": {
+    "group": "Canada | General & News",
+    "number": 3551
+  },
+  "CA2900008Y0": {
+    "group": "Canada | General & News",
+    "number": 3538
   },
   "CA2900009GM": {
     "group": "Canada | General & News",
@@ -4747,9 +5027,29 @@
     "group": "Music",
     "number": 30123
   },
+  "CA2900020SZ": {
+    "group": "Canada | General & News",
+    "number": 3603
+  },
+  "CA300017ZS": {
+    "group": "Canada | General & News",
+    "number": 3545
+  },
+  "CA3100001IB": {
+    "group": "Canada | General & News",
+    "number": 3634
+  },
+  "CA31000029Z": {
+    "group": "Canada | General & News",
+    "number": 3566
+  },
   "CA3400002KP": {
     "group": "Canada | General & News",
     "number": 3092
+  },
+  "CA34000033Z": {
+    "group": "Canada | General & News",
+    "number": 3663
   },
   "CA3400004MA": {
     "group": "Canada | General & News",
@@ -4767,6 +5067,14 @@
     "group": "Live Sports",
     "number": 1187
   },
+  "CA35000044I": {
+    "group": "Canada | General & News",
+    "number": 3660
+  },
+  "CA3500005NS": {
+    "group": "Canada | General & News",
+    "number": 3659
+  },
   "CA3500006PD": {
     "group": "Canada | General & News",
     "number": 3147
@@ -4775,13 +5083,57 @@
     "group": "Movies",
     "number": 24183
   },
+  "CA36000019W": {
+    "group": "Live Sports",
+    "number": 1740
+  },
+  "CA3600002E6": {
+    "group": "Canada | General & News",
+    "number": 3600
+  },
+  "CA3600003WG": {
+    "group": "Canada | General & News",
+    "number": 3550
+  },
+  "CA3900001GT": {
+    "group": "Live Sports",
+    "number": 1738
+  },
   "CA3900002PM": {
     "group": "Music",
     "number": 30077
   },
+  "CA390001798": {
+    "group": "Canada | General & News",
+    "number": 3648
+  },
   "CA3900024XA": {
     "group": "Canada | General & News",
     "number": 3493
+  },
+  "CA3900025I5": {
+    "group": "Canada | General & News",
+    "number": 3506
+  },
+  "CA390002621": {
+    "group": "Canada | General & News",
+    "number": 3598
+  },
+  "CA3900028KU": {
+    "group": "Canada | General & News",
+    "number": 3654
+  },
+  "CA40000064R": {
+    "group": "Canada | General & News",
+    "number": 3555
+  },
+  "CA4000007K0": {
+    "group": "Canada | General & News",
+    "number": 3594
+  },
+  "CA4000013R": {
+    "group": "Canada | General & News",
+    "number": 3643
   },
   "CA400003FQ": {
     "group": "Canada | General & News",
@@ -4791,13 +5143,217 @@
     "group": "Live Sports",
     "number": 1064
   },
+  "CA4100006T3": {
+    "group": "Live Sports",
+    "number": 1730
+  },
+  "CA4100007AK": {
+    "group": "Canada | General & News",
+    "number": 3510
+  },
+  "CA41000088Y": {
+    "group": "Canada | General & News",
+    "number": 3585
+  },
+  "CA4100009B0": {
+    "group": "Live Sports",
+    "number": 1727
+  },
+  "CA4300001YU": {
+    "group": "Canada | General & News",
+    "number": 3640
+  },
+  "CA4400001O0": {
+    "group": "Live Sports",
+    "number": 1724
+  },
+  "CA44000025P": {
+    "group": "Movies",
+    "number": 24832
+  },
+  "CA4400004GC": {
+    "group": "Canada | General & News",
+    "number": 3568
+  },
+  "CA4400005ZN": {
+    "group": "Canada | General & News",
+    "number": 3641
+  },
+  "CA4500001CL": {
+    "group": "Canada | General & News",
+    "number": 3649
+  },
+  "CA4500002UA": {
+    "group": "Canada | General & News",
+    "number": 3646
+  },
+  "CA4600001IG": {
+    "group": "Canada | General & News",
+    "number": 3557
+  },
+  "CA4600002Z5": {
+    "group": "Canada | General & News",
+    "number": 3525
+  },
+  "CA4600003GV": {
+    "group": "Canada | General & News",
+    "number": 3521
+  },
+  "CA4600004EA": {
+    "group": "Canada | General & News",
+    "number": 3542
+  },
+  "CA4600005WZ": {
+    "group": "Canada | General & News",
+    "number": 3526
+  },
+  "CA4600006DO": {
+    "group": "Canada | General & News",
+    "number": 3520
+  },
+  "CA4600007UE": {
+    "group": "Canada | General & News",
+    "number": 3523
+  },
+  "CA4600008AI": {
+    "group": "Canada | General & News",
+    "number": 3518
+  },
+  "CA4600010PN": {
+    "group": "Canada | General & News",
+    "number": 3517
+  },
+  "CA46000116C": {
+    "group": "Canada | General & News",
+    "number": 3527
+  },
+  "CA4600012O1": {
+    "group": "Canada | General & News",
+    "number": 3519
+  },
+  "CA46000135R": {
+    "group": "Canada | General & News",
+    "number": 3522
+  },
+  "CA46000149D": {
+    "group": "Canada | General & News",
+    "number": 3524
+  },
+  "CA4600015MG": {
+    "group": "Canada | General & News",
+    "number": 3528
+  },
+  "CA460001636": {
+    "group": "Music",
+    "number": 30939
+  },
   "CA4600017KV": {
     "group": "Live Sports",
     "number": 1159
   },
+  "CA4600018HP": {
+    "group": "Music",
+    "number": 30940
+  },
+  "CA4700001Z6": {
+    "group": "Music",
+    "number": 30937
+  },
+  "CA4700002IH": {
+    "group": "Movies",
+    "number": 24823
+  },
+  "CA47000031R": {
+    "group": "Music",
+    "number": 30936
+  },
+  "CA4700006LN": {
+    "group": "Music",
+    "number": 30938
+  },
+  "CA4700009KA": {
+    "group": "Canada | General & News",
+    "number": 3563
+  },
+  "CA47000103K": {
+    "group": "Canada | General & News",
+    "number": 3651
+  },
+  "CA4700011LV": {
+    "group": "Live Sports",
+    "number": 1739
+  },
+  "CA470001245": {
+    "group": "Canada | General & News",
+    "number": 3669
+  },
+  "CA4700013NG": {
+    "group": "Canada | General & News",
+    "number": 3612
+  },
+  "CA47000146Q": {
+    "group": "Canada | General & News",
+    "number": 3577
+  },
+  "CA4700015P1": {
+    "group": "Canada | General & News",
+    "number": 3657
+  },
+  "CA47000169X": {
+    "group": "Canada | General & News",
+    "number": 3668
+  },
+  "CA4700017S7": {
+    "group": "Canada | General & News",
+    "number": 3647
+  },
+  "CA4700018BI": {
+    "group": "Canada | General & News",
+    "number": 3606
+  },
+  "CA50000031X": {
+    "group": "Canada | General & News",
+    "number": 3548
+  },
+  "CA5000004ZC": {
+    "group": "Canada | General & News",
+    "number": 3638
+  },
+  "CA500011P3": {
+    "group": "Canada | General & News",
+    "number": 3614
+  },
+  "CA51000018R": {
+    "group": "Canada | General & News",
+    "number": 3562
+  },
   "CA600001C3": {
     "group": "Canada | General & News",
     "number": 3094
+  },
+  "CA7000015K": {
+    "group": "Canada | General & News",
+    "number": 3559
+  },
+  "CA700002VS": {
+    "group": "Live Sports",
+    "number": 1732
+  },
+  "CA700003CI": {
+    "group": "Canada | General & News",
+    "number": 3537
+  },
+  "CA700004T7": {
+    "group": "Canada | General & News",
+    "number": 3554
+  },
+  "CA800002TN": {
+    "group": "Canada | General & News",
+    "number": 3636
+  },
+  "CA800004UD": {
+    "group": "Canada | General & News",
+    "number": 3580
   },
   "CA9000027P": {
     "group": "Canada | General & News",
@@ -4835,13 +5391,49 @@
     "group": "Canada | General & News",
     "number": 3168
   },
+  "CA9000118M": {
+    "group": "Canada | General & News",
+    "number": 3607
+  },
+  "CAAJ1700002PA": {
+    "group": "Canada | General & News",
+    "number": 3572
+  },
+  "CAAJ27000079E": {
+    "group": "Canada | General & News",
+    "number": 3661
+  },
+  "CAAJ2700008QA": {
+    "group": "Canada | General & News",
+    "number": 3609
+  },
   "CAAJ2700011IF": {
     "group": "Canada | General & News",
     "number": 3108
   },
+  "CAAJ2700012PP": {
+    "group": "Canada | General & News",
+    "number": 3662
+  },
+  "CAAJ27000135F": {
+    "group": "Canada | General & News",
+    "number": 3667
+  },
+  "CAAJ2700014EE": {
+    "group": "Movies",
+    "number": 24829
+  },
+  "CAAJ27000159K": {
+    "group": "Movies",
+    "number": 24831
+  },
   "CAAJ2700027GW": {
     "group": "Canada | General & News",
     "number": 3146
+  },
+  "CAAJ270002855": {
+    "group": "Canada | General & News",
+    "number": 3616
   },
   "CAAJ2700029OC": {
     "group": "Canada | General & News",
@@ -4887,9 +5479,29 @@
     "group": "Canada | General & News",
     "number": 3122
   },
+  "CAAJ3400017AE": {
+    "group": "Canada | General & News",
+    "number": 3615
+  },
+  "CAAJ40000077N": {
+    "group": "Movies",
+    "number": 24830
+  },
+  "CABA3700001DB": {
+    "group": "Canada | General & News",
+    "number": 3653
+  },
+  "CABA3700002ML": {
+    "group": "Canada | General & News",
+    "number": 3588
+  },
   "CABA3700003NA": {
     "group": "Canada | General & News",
     "number": 3106
+  },
+  "CABA3700005AD": {
+    "group": "Canada | General & News",
+    "number": 3604
   },
   "CABA800001IQ": {
     "group": "Canada | General & News",
@@ -4915,9 +5527,17 @@
     "group": "Canada | General & News",
     "number": 3148
   },
+  "CABB2500023RK": {
+    "group": "Canada | General & News",
+    "number": 3605
+  },
   "CABB25000248J": {
     "group": "Canada | General & News",
     "number": 3125
+  },
+  "CABB2500026WM": {
+    "group": "Canada | General & News",
+    "number": 3635
   },
   "CABB2500030GT": {
     "group": "Canada | General & News",
@@ -4935,6 +5555,18 @@
     "group": "Music",
     "number": 30766
   },
+  "CABB2600006SV": {
+    "group": "Canada | General & News",
+    "number": 3543
+  },
+  "CABB26000082J": {
+    "group": "Canada | General & News",
+    "number": 3582
+  },
+  "CABB2600009WE": {
+    "group": "Canada | General & News",
+    "number": 3540
+  },
   "CABB2600017ZU": {
     "group": "Music",
     "number": 30149
@@ -4943,9 +5575,45 @@
     "group": "Music",
     "number": 30763
   },
+  "CABB260002016": {
+    "group": "Canada | General & News",
+    "number": 3610
+  },
+  "CABC2300001X9": {
+    "group": "Canada | General & News",
+    "number": 3547
+  },
+  "CABC2300002VB": {
+    "group": "Canada | General & News",
+    "number": 3549
+  },
+  "CABC23000035R": {
+    "group": "Canada | General & News",
+    "number": 3664
+  },
+  "CABC2300004A4": {
+    "group": "Live Sports",
+    "number": 1749
+  },
+  "CABC23000056U": {
+    "group": "Canada | General & News",
+    "number": 3666
+  },
+  "CABC2300006OP": {
+    "group": "Live Sports",
+    "number": 1734
+  },
   "CABC2300007YT": {
     "group": "Canada | General & News",
     "number": 3131
+  },
+  "CABC2300009KD": {
+    "group": "Canada | General & News",
+    "number": 3516
+  },
+  "CABC2300010E4": {
+    "group": "Canada | General & News",
+    "number": 3564
   },
   "CABC2300012FY": {
     "group": "Canada | General & News",
@@ -4955,9 +5623,17 @@
     "group": "Canada | General & News",
     "number": 3102
   },
+  "CABC2300015UM": {
+    "group": "Canada | General & News",
+    "number": 3593
+  },
   "CABC2300017XX": {
     "group": "Canada | General & News",
     "number": 3090
+  },
+  "CABC23000189A": {
+    "group": "Canada | General & News",
+    "number": 3656
   },
   "CABC2300019UD": {
     "group": "Movies",
@@ -4967,13 +5643,33 @@
     "group": "Canada | General & News",
     "number": 3118
   },
+  "CABC23000223U": {
+    "group": "Canada | General & News",
+    "number": 3650
+  },
+  "CABC5200004AI": {
+    "group": "Canada | General & News",
+    "number": 3644
+  },
   "CABC5200006AL": {
     "group": "Canada | General & News",
     "number": 3066
   },
+  "CABC5200008Q6": {
+    "group": "Canada | General & News",
+    "number": 3658
+  },
+  "CABC5200009HX": {
+    "group": "Canada | General & News",
+    "number": 3586
+  },
   "CABC5200019FS": {
     "group": "Canada | General & News",
     "number": 3085
+  },
+  "CABC5200020WJ": {
+    "group": "Canada | General & News",
+    "number": 3530
   },
   "CABC5200021HG": {
     "group": "Canada | General & News",
@@ -4987,13 +5683,37 @@
     "group": "Movies",
     "number": 24057
   },
+  "CABD1200002T9": {
+    "group": "Canada | General & News",
+    "number": 3645
+  },
   "CABD1200005AV": {
     "group": "Canada | General & News",
     "number": 3202
   },
+  "CABD120000693": {
+    "group": "Canada | General & News",
+    "number": 3561
+  },
   "CABD1200007HY": {
     "group": "Canada | General & News",
     "number": 3126
+  },
+  "CABD1200010LE": {
+    "group": "Canada | General & News",
+    "number": 3589
+  },
+  "CABD1200012B8": {
+    "group": "Canada | General & News",
+    "number": 3590
+  },
+  "CABD1200016E8": {
+    "group": "Live Sports",
+    "number": 1736
+  },
+  "CABD120001993": {
+    "group": "Music",
+    "number": 30946
   },
   "CABD1200021MS": {
     "group": "Music",
@@ -5035,9 +5755,25 @@
     "group": "Canada | General & News",
     "number": 3135
   },
+  "CABD1200041NC": {
+    "group": "Canada | General & News",
+    "number": 3529
+  },
   "CABD1200043OK": {
     "group": "Canada | General & News",
     "number": 3071
+  },
+  "CABD1700001QB": {
+    "group": "Canada | General & News",
+    "number": 3637
+  },
+  "CABD1700002R4": {
+    "group": "Canada | General & News",
+    "number": 3531
+  },
+  "CABD1700003AY": {
+    "group": "Canada | General & News",
+    "number": 3581
   },
   "CABD17000043J": {
     "group": "Music",
@@ -5230,6 +5966,10 @@
   "CBSSportsHQ.us@SD": {
     "group": "Live Sports",
     "number": 1005
+  },
+  "CBSSportsNetworkUSA.us@HD": {
+    "group": "Live Sports",
+    "number": 1745
   },
   "CBSenespanol.us@SD": {
     "group": "USA | Networks & Entertainment",
@@ -6051,6 +6791,10 @@
     "group": "India | Hindi & General",
     "number": 16023
   },
+  "CineLatino.mx": {
+    "group": "Movies",
+    "number": 24828
+  },
   "CineLatino.mx@SD": {
     "group": "Movies",
     "number": 24139
@@ -6734,6 +7478,10 @@
   "DAZNHeldinnenxPlutoTV.de@DACH": {
     "group": "Live Sports",
     "number": 1389
+  },
+  "DBCNews.bd": {
+    "group": "News | International",
+    "number": 2739
   },
   "DBMTV.fr@SD": {
     "group": "Music",
@@ -7522,6 +8270,10 @@
   "ESNETV.us@SD": {
     "group": "USA | Networks & Entertainment",
     "number": 5602
+  },
+  "ESPN.us": {
+    "group": "Live Sports",
+    "number": 1746
   },
   "ESPN.us@HD": {
     "group": "Live Sports",
@@ -8343,6 +9095,10 @@
     "group": "Music",
     "number": 30923
   },
+  "FONTV.ru": {
+    "group": "Live Sports",
+    "number": 1747
+  },
   "FONTV.ru@HD": {
     "group": "Live Sports",
     "number": 1173
@@ -8410,6 +9166,10 @@
   "FUTV.cr@SD": {
     "group": "Live Sports",
     "number": 1210
+  },
+  "FX.ca@SD": {
+    "group": "Canada | General & News",
+    "number": 3611
   },
   "FX.us@East": {
     "group": "USA | Networks & Entertainment",
@@ -8731,6 +9491,10 @@
     "group": "USA | Kids & Family",
     "number": 12047
   },
+  "Formula.ge": {
+    "group": "News | International",
+    "number": 2734
+  },
   "Formula.ge@SD": {
     "group": "News | International",
     "number": 2542
@@ -9023,6 +9787,10 @@
     "group": "USA | Networks & Entertainment",
     "number": 5886
   },
+  "Freeform.us@West": {
+    "group": "USA | Networks & Entertainment",
+    "number": 6011
+  },
   "FreshNews.kh@SD": {
     "group": "News | International",
     "number": 2170
@@ -9090,6 +9858,14 @@
   "GEMSport.tr@SD": {
     "group": "Live Sports",
     "number": 1461
+  },
+  "GODTV.uk@USA": {
+    "group": "USA | Networks & Entertainment",
+    "number": 5893
+  },
+  "GREATmovies.uk": {
+    "group": "Movies",
+    "number": 24825
   },
   "GREATmovies.uk@UK": {
     "group": "Movies",
@@ -9663,6 +10439,10 @@
     "group": "India | Hindi & General",
     "number": 16285
   },
+  "HOY78.hk@SD": {
+    "group": "News | International",
+    "number": 2740
+  },
   "HSN.us@East": {
     "group": "USA | Networks & Entertainment",
     "number": 5119
@@ -9886,6 +10666,10 @@
   "HindiHits.in@SD#2": {
     "group": "Music",
     "number": 30821
+  },
+  "HindiKhabar.in": {
+    "group": "India | Hindi & General",
+    "number": 16878
   },
   "HindiKhabar.in@SD": {
     "group": "India | Hindi & General",
@@ -10827,13 +11611,65 @@
     "group": "Canada | General & News",
     "number": 3099
   },
+  "IciRDI.ca@SD": {
+    "group": "Canada | General & News",
+    "number": 3628
+  },
+  "IciRadioCanadaTele.ca@CBAFTDT": {
+    "group": "Canada | General & News",
+    "number": 3665
+  },
   "IciRadioCanadaTele.ca@CBFTDT": {
     "group": "Canada | General & News",
     "number": 3097
   },
+  "IciRadioCanadaTele.ca@CBKFTDT": {
+    "group": "Canada | General & News",
+    "number": 3617
+  },
+  "IciRadioCanadaTele.ca@CBLFTDT": {
+    "group": "Canada | General & News",
+    "number": 3618
+  },
+  "IciRadioCanadaTele.ca@CBOFTDT": {
+    "group": "Canada | General & News",
+    "number": 3619
+  },
+  "IciRadioCanadaTele.ca@CBUFTDT": {
+    "group": "Canada | General & News",
+    "number": 3620
+  },
+  "IciRadioCanadaTele.ca@CBVTDT": {
+    "group": "Canada | General & News",
+    "number": 3621
+  },
+  "IciRadioCanadaTele.ca@CBWFTDT": {
+    "group": "Canada | General & News",
+    "number": 3622
+  },
+  "IciRadioCanadaTele.ca@CBXFTDT": {
+    "group": "Canada | General & News",
+    "number": 3623
+  },
   "IciRadioCanadaTele.ca@CFHDDT": {
     "group": "Canada | General & News",
     "number": 3098
+  },
+  "IciRadioCanadaTele.ca@CJBRDT": {
+    "group": "Canada | General & News",
+    "number": 3624
+  },
+  "IciRadioCanadaTele.ca@CKSHDT": {
+    "group": "Canada | General & News",
+    "number": 3625
+  },
+  "IciRadioCanadaTele.ca@CKTMDT": {
+    "group": "Canada | General & News",
+    "number": 3626
+  },
+  "IciRadioCanadaTele.ca@CKTVDT": {
+    "group": "Canada | General & News",
+    "number": 3627
   },
   "IdentiteTeleCaraibes.mq@SD": {
     "group": "Music",
@@ -10898,6 +11734,10 @@
   "IndiaAhead.in@SD": {
     "group": "India | Hindi & General",
     "number": 16287
+  },
+  "IndiaDailyLive.in": {
+    "group": "India | Hindi & General",
+    "number": 16877
   },
   "IndiaDailyLive.in@SD": {
     "group": "India | Hindi & General",
@@ -11771,6 +12611,10 @@
     "group": "News | International",
     "number": 2180
   },
+  "LCN.ca@SD": {
+    "group": "Canada | General & News",
+    "number": 3632
+  },
   "LEGOKidsTV.us@SD": {
     "group": "USA | Kids & Family",
     "number": 12049
@@ -12003,6 +12847,10 @@
     "group": "News | International",
     "number": 2295
   },
+  "Lifetime.us@East": {
+    "group": "USA | Networks & Entertainment",
+    "number": 6009
+  },
   "LifetimeMovies.us@East": {
     "group": "Movies",
     "number": 24658
@@ -12060,6 +12908,10 @@
     "number": 30101
   },
   "LocalNow.us@SD": {
+    "group": "News | International",
+    "number": 2735
+  },
+  "LocalNow.us@SD#2": {
     "group": "USA | News & Business",
     "number": 10049
   },
@@ -12314,6 +13166,10 @@
   "MLB.us@SD": {
     "group": "Live Sports",
     "number": 1021
+  },
+  "MLBNetwork.us@SD": {
+    "group": "Live Sports",
+    "number": 1748
   },
   "MMATV.us@SD": {
     "group": "Live Sports",
@@ -13099,6 +13955,10 @@
     "group": "Music",
     "number": 30346
   },
+  "MeTV.us@SD": {
+    "group": "USA | Networks & Entertainment",
+    "number": 6010
+  },
   "MeTVToons.us@SD": {
     "group": "USA | Kids & Family",
     "number": 12041
@@ -13507,6 +14367,10 @@
     "group": "Music",
     "number": 30634
   },
+  "MovieBangla.bd": {
+    "group": "Movies",
+    "number": 24833
+  },
   "MovieBangla.bd@SD": {
     "group": "Movies",
     "number": 24316
@@ -13871,6 +14735,14 @@
     "group": "USA | News & Business",
     "number": 10009
   },
+  "NBCSportsBoston.us@SD": {
+    "group": "Live Sports",
+    "number": 1733
+  },
+  "NBCSportsCaliforniaPlus.us@HD": {
+    "group": "Live Sports",
+    "number": 1752
+  },
   "NBCSportsNOW.us@SD": {
     "group": "Live Sports",
     "number": 1107
@@ -13979,6 +14851,10 @@
     "group": "Live Sports",
     "number": 1426
   },
+  "NFLRedZone.us@SD": {
+    "group": "Live Sports",
+    "number": 1753
+  },
   "NH.nl@SD": {
     "group": "News | International",
     "number": 2191
@@ -13990,6 +14866,10 @@
   "NHBollyFlix.in@HD#2": {
     "group": "Movies",
     "number": 24702
+  },
+  "NHBollyRaga.in": {
+    "group": "Music",
+    "number": 30943
   },
   "NHBollyRaga.in@HD": {
     "group": "Music",
@@ -15027,6 +15907,10 @@
     "group": "India | Hindi & General",
     "number": 16177
   },
+  "OlympicChannel.es@SD": {
+    "group": "Live Sports",
+    "number": 1751
+  },
   "OmShanti.in@SD": {
     "group": "India | Hindi & General",
     "number": 16745
@@ -15262,6 +16146,10 @@
   "PBSKidsPacific.us@SD": {
     "group": "USA | Kids & Family",
     "number": 12021
+  },
+  "PBSNature.us": {
+    "group": "USA | Documentary & Lifestyle",
+    "number": 14005
   },
   "PBSNature.us@SD": {
     "group": "USA | Documentary & Lifestyle",
@@ -16947,6 +17835,10 @@
     "group": "News | International",
     "number": 2245
   },
+  "RDXGoa.in@SD": {
+    "group": "India | Hindi & General",
+    "number": 16880
+  },
   "REVN.us@Pacific": {
     "group": "USA | Networks & Entertainment",
     "number": 5541
@@ -17583,6 +18475,10 @@
     "group": "USA | Networks & Entertainment",
     "number": 5714
   },
+  "RedBullTV.at": {
+    "group": "Live Sports",
+    "number": 1737
+  },
   "RedBullTV.at@AU": {
     "group": "Live Sports",
     "number": 1117
@@ -17803,9 +18699,17 @@
     "group": "India | Hindi & General",
     "number": 16330
   },
+  "RotanaCinemaEgypt.eg@SD": {
+    "group": "Movies",
+    "number": 24826
+  },
   "RotanaCinemaKSA.sa@SD": {
     "group": "Movies",
     "number": 24457
+  },
+  "RotanaKhalijia.sa@SD": {
+    "group": "Music",
+    "number": 30944
   },
   "RotanaMusic.sa@SD": {
     "group": "Music",
@@ -18634,6 +19538,10 @@
   "SoloBailalo.cl@SD": {
     "group": "Music",
     "number": 30384
+  },
+  "Somos.es@SD": {
+    "group": "Movies",
+    "number": 24827
   },
   "SonarBangla.in@SD": {
     "group": "Movies",
@@ -19775,6 +20683,10 @@
     "group": "India | Punjabi & Regional",
     "number": 18032
   },
+  "TV5MondeInfo.fr@SD": {
+    "group": "News | International",
+    "number": 2736
+  },
   "TV5News.in": {
     "group": "News | International",
     "number": 2696
@@ -19838,6 +20750,10 @@
   "TV9Telugu.in@SD": {
     "group": "India | South (Tamil & Telugu)",
     "number": 20000
+  },
+  "TVA.ca@CFTMDT": {
+    "group": "Canada | General & News",
+    "number": 3576
   },
   "TVAS.ro@SD": {
     "group": "Music",
@@ -20346,6 +21262,10 @@
   "Thats70s.uk@HD": {
     "group": "Music",
     "number": 30708
+  },
+  "Thats80s.uk@SD": {
+    "group": "Music",
+    "number": 30947
   },
   "TheAddamsFamily.us@SD": {
     "group": "USA | Networks & Entertainment",
@@ -20951,6 +21871,10 @@
     "group": "News | International",
     "number": 2109
   },
+  "TravelChannel.us@East": {
+    "group": "USA | Documentary & Lifestyle",
+    "number": 14076
+  },
   "TribecaChannel.us@SD": {
     "group": "Movies",
     "number": 24728
@@ -21088,8 +22012,8 @@
     "number": 24798
   },
   "USANetwork.us@East": {
-    "group": "USA | Networks & Entertainment",
-    "number": 5893
+    "group": "Live Sports",
+    "number": 1750
   },
   "USATODAY.us@SD": {
     "group": "USA | News & Business",
@@ -21186,6 +22110,10 @@
   "UtsavPlus.uk@SD": {
     "group": "India | Hindi & General",
     "number": 16063
+  },
+  "UvagutTV.ca@SD": {
+    "group": "Canada | General & News",
+    "number": 3578
   },
   "UzReportTV.uz@SD": {
     "group": "News | International",
@@ -21635,6 +22563,10 @@
     "group": "News | International",
     "number": 2402
   },
+  "WELT.de@SD#2": {
+    "group": "News | International",
+    "number": 2732
+  },
   "WFTSTV321.us@HD": {
     "group": "USA | News & Business",
     "number": 10021
@@ -21710,6 +22642,10 @@
   "WVVHCD181.us@HD": {
     "group": "USA | Networks & Entertainment",
     "number": 5447
+  },
+  "WWENetwork.us@SD": {
+    "group": "Live Sports",
+    "number": 1744
   },
   "WWONTVChannel48.us@SD": {
     "group": "USA | Networks & Entertainment",
@@ -22002,6 +22938,10 @@
   "XPTV1.es@SD": {
     "group": "Music",
     "number": 30257
+  },
+  "XTRM.es@SD": {
+    "group": "Movies",
+    "number": 24824
   },
   "XploreTV.us@SD": {
     "group": "USA | Networks & Entertainment",
@@ -22354,6 +23294,10 @@
   "b3c06fdf730b2bc048507d096111d6c5": {
     "group": "Live Sports",
     "number": 1069
+  },
+  "b4273871759a5631bd536d2214f175e5": {
+    "group": "Live Sports",
+    "number": 1723
   },
   "bTVAction.bg@SD": {
     "group": "Movies",
@@ -22939,6 +23883,10 @@
     "group": "Live Sports",
     "number": 1695
   },
+  "local:2a38d82ffe770380": {
+    "group": "Canada | General & News",
+    "number": 3673
+  },
   "local:2a463ff8f297a68f": {
     "group": "Music",
     "number": 30851
@@ -23278,6 +24226,10 @@
   "local:69f2780d9c2d86b9": {
     "group": "USA | Documentary & Lifestyle",
     "number": 14067
+  },
+  "local:6baae1d8e7d50463": {
+    "group": "Canada | General & News",
+    "number": 3671
   },
   "local:6c84d4ea091ef487": {
     "group": "Live Sports",
@@ -23911,6 +24863,10 @@
     "group": "Live Sports",
     "number": 1538
   },
+  "local:d68394cb28924ddc": {
+    "group": "Canada | General & News",
+    "number": 3672
+  },
   "local:d684fb769242b3f0": {
     "group": "Music",
     "number": 30674
@@ -23963,6 +24919,10 @@
     "group": "Music",
     "number": 30881
   },
+  "local:de7c5dab2d700a49": {
+    "group": "Canada | General & News",
+    "number": 3674
+  },
   "local:df17c4f20af491c1": {
     "group": "Live Sports",
     "number": 1597
@@ -24002,6 +24962,10 @@
   "local:e9aebff861e75788": {
     "group": "Live Sports",
     "number": 1611
+  },
+  "local:ea2b5402468cb142": {
+    "group": "Live Sports",
+    "number": 1754
   },
   "local:ea62a302649bfa09": {
     "group": "Live Sports",
