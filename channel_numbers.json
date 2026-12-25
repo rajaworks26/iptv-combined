@@ -2416,8 +2416,8 @@
     "number": 2053
   },
   "ANBNews.in@SD": {
-    "group": "News | International",
-    "number": 2632
+    "group": "India | Hindi & General",
+    "number": 16882
   },
   "ANBNews.in@SD#2": {
     "group": "India | Hindi & General",
@@ -9903,9 +9903,13 @@
     "group": "India | Hindi & General",
     "number": 16375
   },
-  "GTCNews.in@SD": {
+  "GTCNews.in": {
     "group": "News | International",
     "number": 2259
+  },
+  "GTCNews.in@SD": {
+    "group": "India | Hindi & General",
+    "number": 16881
   },
   "GTCNews.in@SD#2": {
     "group": "India | Hindi & General",
@@ -17728,8 +17732,8 @@
     "number": 30370
   },
   "PunjabiHits.in": {
-    "group": "Music",
-    "number": 30953
+    "group": "India | Punjabi & Regional",
+    "number": 18074
   },
   "PunjabiHits.in#2": {
     "group": "Music",
@@ -20491,6 +20495,10 @@
     "group": "Live Sports",
     "number": 1358
   },
+  "TLC.in@HD": {
+    "group": "India | Hindi & General",
+    "number": 16883
+  },
   "TLC.us@East": {
     "group": "Canada | General & News",
     "number": 3503
@@ -20522,6 +20530,10 @@
   "TNPNews.in@SD": {
     "group": "India | Hindi & General",
     "number": 16346
+  },
+  "TNT.ru": {
+    "group": "USA | Networks & Entertainment",
+    "number": 6012
   },
   "TNT.ru@SD": {
     "group": "USA | Networks & Entertainment",
@@ -21266,6 +21278,10 @@
   "TenSports.pk": {
     "group": "Live Sports",
     "number": 1719
+  },
+  "TennisChannel.us": {
+    "group": "Live Sports",
+    "number": 1757
   },
   "TennisChannel.us@Plus2": {
     "group": "Live Sports",
@@ -25178,6 +25194,10 @@
   "msg.sportszone.com": {
     "group": "Live Sports",
     "number": 1714
+  },
+  "nowBaoguMovies.hk@SD": {
+    "group": "Movies",
+    "number": 24840
   },
   "nowBaoguSuperstars.hk@SD": {
     "group": "Movies",
