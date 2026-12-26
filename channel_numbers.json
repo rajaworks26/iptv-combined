@@ -1,7 +1,7 @@
 {
   "(no tvg-id)": {
-    "group": "News | International",
-    "number": 2616
+    "group": "Canada | General & News",
+    "number": 3675
   },
   "(no tvg-id)#10": {
     "group": "Music",
@@ -44,8 +44,8 @@
     "number": 30713
   },
   "(no tvg-id)#2": {
-    "group": "Canada | General & News",
-    "number": 3675
+    "group": "Canada | Sports & Regional",
+    "number": 4001
   },
   "(no tvg-id)#20": {
     "group": "Music",
@@ -60,8 +60,8 @@
     "number": 30791
   },
   "(no tvg-id)#3": {
-    "group": "Canada | Sports & Regional",
-    "number": 4001
+    "group": "India | Hindi & General",
+    "number": 16871
   },
   "(no tvg-id)#4": {
     "group": "India | Hindi & General",
@@ -72,12 +72,12 @@
     "number": 16820
   },
   "(no tvg-id)#6": {
-    "group": "India | Hindi & General",
-    "number": 16871
+    "group": "Music",
+    "number": 30955
   },
   "(no tvg-id)#7": {
-    "group": "India | Hindi & General",
-    "number": 16884
+    "group": "Music",
+    "number": 30956
   },
   "(no tvg-id)#8": {
     "group": "Music",
@@ -2436,8 +2436,8 @@
     "number": 2053
   },
   "ANBNews.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16882
+    "group": "News | International",
+    "number": 2616
   },
   "ANBNews.in@SD#2": {
     "group": "India | Hindi & General",
@@ -4588,8 +4588,8 @@
     "number": 1359
   },
   "BloombergTV.us@US#2": {
-    "group": "News | International",
-    "number": 2002
+    "group": "USA | News & Business",
+    "number": 10117
   },
   "BloombergTV.us@US#3": {
     "group": "USA | News & Business",
@@ -9968,8 +9968,8 @@
     "number": 2259
   },
   "GTCNews.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16881
+    "group": "News | International",
+    "number": 2002
   },
   "GTCNews.in@SD#2": {
     "group": "India | Hindi & General",
@@ -15227,6 +15227,10 @@
     "group": "India | Hindi & General",
     "number": 16756
   },
+  "NauticalChannel.it": {
+    "group": "Live Sports",
+    "number": 1764
+  },
   "NauticalChannel.it@SD": {
     "group": "Live Sports",
     "number": 1106
@@ -18419,6 +18423,10 @@
     "group": "USA | Networks & Entertainment",
     "number": 5406
   },
+  "RadyoGunes.tr@SD": {
+    "group": "Music",
+    "number": 30957
+  },
   "RaftaarMedia.in@SD": {
     "group": "India | Hindi & General",
     "number": 16502
@@ -20836,8 +20844,8 @@
     "number": 2696
   },
   "TV5News.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16800
+    "group": "News | International",
+    "number": 2217
   },
   "TV5News.in@SD#2": {
     "group": "India | Hindi & General",
@@ -20859,9 +20867,13 @@
     "group": "News | International",
     "number": 2437
   },
-  "TV9Bangla.in@SD": {
+  "TV9Bangla.in": {
     "group": "News | International",
-    "number": 2217
+    "number": 2741
+  },
+  "TV9Bangla.in@SD": {
+    "group": "India | Hindi & General",
+    "number": 16800
   },
   "TV9Bangla.in@SD#2": {
     "group": "India | Hindi & General",
@@ -22551,6 +22563,10 @@
     "group": "Movies",
     "number": 24173
   },
+  "ViaplayTV.fi@SD": {
+    "group": "Live Sports",
+    "number": 1766
+  },
   "ViasatFilm.hu@SD": {
     "group": "Movies",
     "number": 24571
@@ -23670,6 +23686,10 @@
   "cinebox.bg@SD": {
     "group": "Movies",
     "number": 24532
+  },
+  "custom.beinsports1": {
+    "group": "Live Sports",
+    "number": 1765
   },
   "custom.bizcinema": {
     "group": "Movies",
