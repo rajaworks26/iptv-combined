@@ -76,8 +76,8 @@
     "number": 16871
   },
   "(no tvg-id)#7": {
-    "group": "Music",
-    "number": 30913
+    "group": "India | Hindi & General",
+    "number": 16884
   },
   "(no tvg-id)#8": {
     "group": "Music",
@@ -559,6 +559,10 @@
     "group": "Canada | General & News",
     "number": 3390
   },
+  "62cbef9ebb857100072fc187": {
+    "group": "Canada | General & News",
+    "number": 3677
+  },
   "62cbf063257170000724590c": {
     "group": "Canada | General & News",
     "number": 3259
@@ -599,9 +603,17 @@
     "group": "Canada | General & News",
     "number": 3334
   },
+  "62cc00359cb58900088dc840": {
+    "group": "Canada | General & News",
+    "number": 3678
+  },
   "62cc00b3b821cf00070f82c3": {
     "group": "Canada | General & News",
     "number": 3341
+  },
+  "62cc0120880c890007191016": {
+    "group": "Canada | General & News",
+    "number": 3679
   },
   "62cc1e1e0d0611000837dc1d": {
     "group": "Canada | General & News",
@@ -1362,6 +1374,10 @@
   "6540fe6fbfbaec0008a583ae": {
     "group": "Canada | General & News",
     "number": 3251
+  },
+  "6540fec1770cf1000866b65b": {
+    "group": "Canada | General & News",
+    "number": 3676
   },
   "6540fee72cf13100085d5a18": {
     "group": "Canada | General & News",
@@ -2324,8 +2340,8 @@
     "number": 5023
   },
   "AKDCalcuttaNews.in@SD": {
-    "group": "News | International",
-    "number": 2290
+    "group": "India | Hindi & General",
+    "number": 16798
   },
   "AKDCalcuttaNews.in@SD#2": {
     "group": "India | Hindi & General",
@@ -2386,6 +2402,10 @@
   "AMCLatinAmerica.us@Brazil": {
     "group": "Movies",
     "number": 24694
+  },
+  "AMCLiving.es@SD": {
+    "group": "USA | Documentary & Lifestyle",
+    "number": 14080
   },
   "AMCThrillers.us@SD": {
     "group": "Movies",
@@ -2526,6 +2546,10 @@
   "ARB24.az@SD": {
     "group": "News | International",
     "number": 2225
+  },
+  "ARTFLIXMovieClassics.us": {
+    "group": "Movies",
+    "number": 24843
   },
   "ARTFLIXMovieClassics.us@SD": {
     "group": "Movies",
@@ -2758,6 +2782,10 @@
   "AasthaTelugu.in@SD": {
     "group": "India | South (Tamil & Telugu)",
     "number": 20014
+  },
+  "AbanteNewsTV.ph@HD": {
+    "group": "News | International",
+    "number": 2286
   },
   "AbanteTV.ph@HD": {
     "group": "News | International",
@@ -3587,6 +3615,10 @@
     "group": "Live Sports",
     "number": 1295
   },
+  "ArgusNews.in": {
+    "group": "News | International",
+    "number": 2735
+  },
   "ArgusNews.in@SD": {
     "group": "India | Hindi & General",
     "number": 16782
@@ -4203,6 +4235,10 @@
     "group": "Movies",
     "number": 24811
   },
+  "BakuTV.az@SD": {
+    "group": "News | International",
+    "number": 2290
+  },
   "BalafonTV.cm@SD": {
     "group": "News | International",
     "number": 2508
@@ -4463,9 +4499,13 @@
     "group": "India | Hindi & General",
     "number": 16729
   },
-  "BigTV24x7.in@SD": {
+  "BigTV24x7.in": {
     "group": "News | International",
-    "number": 2226
+    "number": 2632
+  },
+  "BigTV24x7.in@SD": {
+    "group": "India | Hindi & General",
+    "number": 16879
   },
   "BigTV24x7.in@SD#2": {
     "group": "India | Hindi & General",
@@ -4524,8 +4564,8 @@
     "number": 10001
   },
   "BloombergTV.us@Europe": {
-    "group": "USA | News & Business",
-    "number": 10108
+    "group": "News | International",
+    "number": 2241
   },
   "BloombergTV.us@Europe#2": {
     "group": "USA | News & Business",
@@ -7203,6 +7243,10 @@
     "group": "USA | Networks & Entertainment",
     "number": 5071
   },
+  "ClubTV.it@SD": {
+    "group": "Live Sports",
+    "number": 1763
+  },
   "ClubbingTV.us@UK": {
     "group": "Music",
     "number": 30170
@@ -7230,6 +7274,10 @@
   "ColorsBangla.in@SD": {
     "group": "India | Hindi & General",
     "number": 16733
+  },
+  "ColorsCineplex.in@HD": {
+    "group": "Movies",
+    "number": 24844
   },
   "ColorsCineplex.in@SD": {
     "group": "Movies",
@@ -8499,6 +8547,10 @@
     "group": "News | International",
     "number": 2256
   },
+  "ElHeddafTV.dz@SD": {
+    "group": "Live Sports",
+    "number": 1758
+  },
   "ElNuevoDiarioTV.do@SD": {
     "group": "News | International",
     "number": 2231
@@ -8592,8 +8644,8 @@
     "number": 16465
   },
   "EpicBhojpuri.in@Digital": {
-    "group": "India | Hindi & General",
-    "number": 16798
+    "group": "Movies",
+    "number": 24841
   },
   "EpicBhojpuri.in@Digital#2": {
     "group": "Movies",
@@ -9163,6 +9215,10 @@
     "group": "Music",
     "number": 30330
   },
+  "FUELTV.pt": {
+    "group": "Live Sports",
+    "number": 1759
+  },
   "FUELTV.pt@AU": {
     "group": "Live Sports",
     "number": 1085
@@ -9442,6 +9498,10 @@
   "FirstIndiaNews.in@SD": {
     "group": "India | Hindi & General",
     "number": 16480
+  },
+  "FirstIndiaNews.in@SD#2": {
+    "group": "India | Hindi & General",
+    "number": 16804
   },
   "FirstMusicChannel.by@SD": {
     "group": "Music",
@@ -10668,8 +10728,8 @@
     "number": 5114
   },
   "HighNews.in@SD": {
-    "group": "News | International",
-    "number": 2286
+    "group": "India | Hindi & General",
+    "number": 16813
   },
   "HighNews.in@SD#2": {
     "group": "India | Hindi & General",
@@ -10684,8 +10744,8 @@
     "number": 5762
   },
   "HindiHits.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16813
+    "group": "Music",
+    "number": 30913
   },
   "HindiHits.in@SD#2": {
     "group": "Music",
@@ -10802,6 +10862,10 @@
   "HorosheeKino.ru@SD": {
     "group": "Movies",
     "number": 24105
+  },
+  "HorseTV.it": {
+    "group": "Live Sports",
+    "number": 1760
   },
   "HorseTV.it@SD": {
     "group": "Live Sports",
@@ -12287,6 +12351,10 @@
     "group": "USA | Networks & Entertainment",
     "number": 5505
   },
+  "KXXV251.us@HD": {
+    "group": "USA | News & Business",
+    "number": 10108
+  },
   "Kabaddi24x7.in@SD": {
     "group": "Live Sports",
     "number": 1231
@@ -12940,8 +13008,8 @@
     "number": 30101
   },
   "LocalNow.us@SD": {
-    "group": "News | International",
-    "number": 2735
+    "group": "USA | News & Business",
+    "number": 10116
   },
   "LocalNow.us@SD#2": {
     "group": "USA | News & Business",
@@ -14471,6 +14539,10 @@
     "group": "Movies",
     "number": 24023
   },
+  "MovistarDeportes.pe@SD": {
+    "group": "Live Sports",
+    "number": 1762
+  },
   "MoziPlus.hu@SD": {
     "group": "Movies",
     "number": 24280
@@ -14943,6 +15015,10 @@
     "group": "Movies",
     "number": 24112
   },
+  "NKRTVKannada.in": {
+    "group": "India | Punjabi & Regional",
+    "number": 18075
+  },
   "NKRTVKannada.in@SD": {
     "group": "India | Punjabi & Regional",
     "number": 18050
@@ -15352,8 +15428,8 @@
     "number": 2584
   },
   "News24.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16879
+    "group": "News | International",
+    "number": 2226
   },
   "News24.in@SD#2": {
     "group": "India | Hindi & General",
@@ -16626,6 +16702,10 @@
   "PleasantProgramming.us@HD": {
     "group": "Music",
     "number": 30781
+  },
+  "PleasantProgrammingTheRobotMeditationChannel.us@HD": {
+    "group": "Music",
+    "number": 30954
   },
   "PlenaTV.br@SD": {
     "group": "News | International",
@@ -19700,8 +19780,8 @@
     "number": 1579
   },
   "SonyWah.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16804
+    "group": "Movies",
+    "number": 24842
   },
   "SonyWah.in@SD#2": {
     "group": "Movies",
@@ -19834,6 +19914,10 @@
   "SportExtra.ro@SD": {
     "group": "Live Sports",
     "number": 1333
+  },
+  "SportTV.by@SD": {
+    "group": "Live Sports",
+    "number": 1761
   },
   "SportTotalFM.ro@SD": {
     "group": "Live Sports",
@@ -22343,6 +22427,10 @@
     "group": "Music",
     "number": 30932
   },
+  "VantageMusic.ee@HD": {
+    "group": "Music",
+    "number": 30953
+  },
   "VantageMusic.ee@UK": {
     "group": "Music",
     "number": 30394
@@ -22816,8 +22904,8 @@
     "number": 5943
   },
   "WeatherNation.us@SD": {
-    "group": "News | International",
-    "number": 2241
+    "group": "USA | Networks & Entertainment",
+    "number": 6013
   },
   "WeatherNation.us@SD#2": {
     "group": "USA | Networks & Entertainment",
