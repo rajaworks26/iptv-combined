@@ -23,6 +23,7 @@ import io
 import json
 import re
 import shutil
+import time
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
@@ -140,8 +141,22 @@ def open_source(url, cache_dir=None):
         if cached.exists() and cached.stat().st_size > 100:
             raw = cached.read_bytes()
             return io.BytesIO(gzip.decompress(raw) if url.endswith(".gz") else raw)
-    request = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-    response = urllib.request.urlopen(request, timeout=120)
+    # Some guide hosts intermittently return HTTP 500 (iptv-epg.org did for
+    # its PK/CA files during a build); retry the open a few times before
+    # giving up on the source.
+    response = None
+    last_error = None
+    for attempt in range(3):
+        try:
+            request = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+            response = urllib.request.urlopen(request, timeout=120)
+            break
+        except Exception as error:
+            last_error = error
+            if attempt < 2:
+                time.sleep(5 * (attempt + 1))
+    if response is None:
+        raise last_error
     length = response.headers.get("Content-Length")
     if length and int(length) > MAX_SOURCE_BYTES:
         response.close()
