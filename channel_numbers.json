@@ -72,8 +72,8 @@
     "number": 16820
   },
   "(no tvg-id)#6": {
-    "group": "Music",
-    "number": 30955
+    "group": "India | Hindi & General",
+    "number": 16885
   },
   "(no tvg-id)#7": {
     "group": "Music",
@@ -2340,8 +2340,8 @@
     "number": 5023
   },
   "AKDCalcuttaNews.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16798
+    "group": "News | International",
+    "number": 2743
   },
   "AKDCalcuttaNews.in@SD#2": {
     "group": "India | Hindi & General",
@@ -4588,8 +4588,8 @@
     "number": 1359
   },
   "BloombergTV.us@US#2": {
-    "group": "USA | News & Business",
-    "number": 10117
+    "group": "News | International",
+    "number": 2744
   },
   "BloombergTV.us@US#3": {
     "group": "USA | News & Business",
@@ -6803,6 +6803,10 @@
     "group": "USA | Kids & Family",
     "number": 12003
   },
+  "ChristmasMagic.ro@SD": {
+    "group": "Movies",
+    "number": 24842
+  },
   "ChuxiongNewsChannel.cn@SD": {
     "group": "News | International",
     "number": 2442
@@ -8644,8 +8648,8 @@
     "number": 16465
   },
   "EpicBhojpuri.in@Digital": {
-    "group": "Movies",
-    "number": 24841
+    "group": "India | Hindi & General",
+    "number": 16798
   },
   "EpicBhojpuri.in@Digital#2": {
     "group": "Movies",
@@ -9968,8 +9972,8 @@
     "number": 2259
   },
   "GTCNews.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16800
+    "group": "News | International",
+    "number": 2283
   },
   "GTCNews.in@SD#2": {
     "group": "India | Hindi & General",
@@ -10728,8 +10732,8 @@
     "number": 5114
   },
   "HighNews.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16813
+    "group": "News | International",
+    "number": 2751
   },
   "HighNews.in@SD#2": {
     "group": "India | Hindi & General",
@@ -10744,8 +10748,8 @@
     "number": 5762
   },
   "HindiHits.in@SD": {
-    "group": "Music",
-    "number": 30913
+    "group": "India | Hindi & General",
+    "number": 16884
   },
   "HindiHits.in@SD#2": {
     "group": "Music",
@@ -14971,6 +14975,10 @@
     "group": "News | International",
     "number": 2191
   },
+  "NHBollyFlix.in": {
+    "group": "Movies",
+    "number": 24841
+  },
   "NHBollyFlix.in@HD": {
     "group": "Movies",
     "number": 24799
@@ -15446,6 +15454,18 @@
   "News24MPChhattisgarh.in@SD#2": {
     "group": "India | Hindi & General",
     "number": 16493
+  },
+  "News24OnlineLivestream1.au@SD": {
+    "group": "News | International",
+    "number": 2747
+  },
+  "News24OnlineLivestream2.au@SD": {
+    "group": "News | International",
+    "number": 2748
+  },
+  "News24OnlineLivestream3.au@SD": {
+    "group": "News | International",
+    "number": 2749
   },
   "News24Weather.au@SD": {
     "group": "News | International",
@@ -16198,6 +16218,10 @@
   "PBCTapeshTV.us@SD": {
     "group": "Canada | General & News",
     "number": 3022
+  },
+  "PBO.pe": {
+    "group": "News | International",
+    "number": 2745
   },
   "PBO.pe@SD": {
     "group": "News | International",
@@ -17647,6 +17671,10 @@
     "group": "India | Hindi & General",
     "number": 16182
   },
+  "PrathamKhabar24x7.in": {
+    "group": "News | International",
+    "number": 2750
+  },
   "PrathamKhabar24x7.in@SD": {
     "group": "India | Hindi & General",
     "number": 16427
@@ -18378,6 +18406,10 @@
   "RadioTeleSentinel.us@SD": {
     "group": "USA | Networks & Entertainment",
     "number": 5405
+  },
+  "RadioTicinoChannel.ch@SD": {
+    "group": "Music",
+    "number": 30913
   },
   "RadioTropical.pe@SD": {
     "group": "Music",
@@ -19788,8 +19820,8 @@
     "number": 1579
   },
   "SonyWah.in@SD": {
-    "group": "Movies",
-    "number": 24842
+    "group": "India | Hindi & General",
+    "number": 16800
   },
   "SonyWah.in@SD#2": {
     "group": "Movies",
@@ -19902,6 +19934,10 @@
   "Sport1.sk@HD": {
     "group": "Live Sports",
     "number": 1478
+  },
+  "Sport1.ua@SD": {
+    "group": "Live Sports",
+    "number": 1770
   },
   "Sport2.cz@HD": {
     "group": "Live Sports",
@@ -20658,6 +20694,10 @@
   "TNTSportsPremium.cl@ArgentinaHD": {
     "group": "Live Sports",
     "number": 1335
+  },
+  "TNTSportsPremium.cl@HD": {
+    "group": "Live Sports",
+    "number": 1767
   },
   "TNews.in": {
     "group": "News | International",
@@ -21684,6 +21724,10 @@
     "number": 5666
   },
   "TheWeatherChannel.us@SD": {
+    "group": "News | International",
+    "number": 2742
+  },
+  "TheWeatherChannel.us@SD#2": {
     "group": "USA | Networks & Entertainment",
     "number": 5667
   },
@@ -22207,6 +22251,10 @@
     "group": "USA | Networks & Entertainment",
     "number": 6000
   },
+  "UniMas.us@Central": {
+    "group": "USA | Networks & Entertainment",
+    "number": 6013
+  },
   "UniMas.us@KFTRDT": {
     "group": "USA | Networks & Entertainment",
     "number": 5230
@@ -22374,6 +22422,14 @@
   "VSiN.us@SD": {
     "group": "USA | Networks & Entertainment",
     "number": 5240
+  },
+  "VSportExtra.se@SD": {
+    "group": "Live Sports",
+    "number": 1768
+  },
+  "VSportFootball.se@SD": {
+    "group": "Live Sports",
+    "number": 1769
   },
   "VSportGolf.se@SD": {
     "group": "Live Sports",
@@ -22920,8 +22976,8 @@
     "number": 5943
   },
   "WeatherNation.us@SD": {
-    "group": "USA | Networks & Entertainment",
-    "number": 6013
+    "group": "News | International",
+    "number": 2746
   },
   "WeatherNation.us@SD#2": {
     "group": "USA | Networks & Entertainment",
@@ -23275,6 +23331,10 @@
     "group": "Movies",
     "number": 24807
   },
+  "ZeeBanglaSonar.in@SD": {
+    "group": "India | Hindi & General",
+    "number": 16881
+  },
   "ZeeBharat.in@SD": {
     "group": "India | Hindi & General",
     "number": 16356
@@ -23287,6 +23347,10 @@
     "group": "Movies",
     "number": 24107
   },
+  "ZeeBollywood.in@SD": {
+    "group": "Movies",
+    "number": 24845
+  },
   "ZeeBusiness.in@SD": {
     "group": "India | Hindi & General",
     "number": 16357
@@ -23298,6 +23362,10 @@
   "ZeeCinema.in@HD": {
     "group": "Movies",
     "number": 24636
+  },
+  "ZeeClassic.in@SD": {
+    "group": "India | Hindi & General",
+    "number": 16882
   },
   "ZeeDelhiNCRHaryana.in@SD": {
     "group": "India | Hindi & General",
@@ -23338,6 +23406,10 @@
   "ZeeTV.in@HD": {
     "group": "India | Hindi & General",
     "number": 16362
+  },
+  "ZeeTV.in@SD": {
+    "group": "India | Hindi & General",
+    "number": 16813
   },
   "ZeeTVAsiaPacific.sg@SD": {
     "group": "India | Hindi & General",
