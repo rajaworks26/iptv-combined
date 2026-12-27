@@ -267,6 +267,10 @@
     "group": "USA | Networks & Entertainment",
     "number": 5840
   },
+  "30AMusic.us": {
+    "group": "Music",
+    "number": 30979
+  },
   "30AMusic.us@SD": {
     "group": "Music",
     "number": 30585
@@ -3143,6 +3147,10 @@
     "group": "News | International",
     "number": 2048
   },
+  "AlJazeeraMubasher24.qa": {
+    "group": "News | International",
+    "number": 2758
+  },
   "AlJazeeraMubasher24.qa@SD": {
     "group": "News | International",
     "number": 2135
@@ -3416,8 +3424,8 @@
     "number": 5260
   },
   "AmericanHeroesChannel.us@SD": {
-    "group": "Canada | General & News",
-    "number": 3484
+    "group": "USA | Networks & Entertainment",
+    "number": 5103
   },
   "AmericanHeroesChannel.us@SD#2": {
     "group": "USA | Networks & Entertainment",
@@ -8343,6 +8351,10 @@
     "group": "USA | Networks & Entertainment",
     "number": 5312
   },
+  "DunyaNews.pk": {
+    "group": "Pakistan",
+    "number": 22076
+  },
   "DunyaNews.pk@SD": {
     "group": "Pakistan",
     "number": 22007
@@ -9864,8 +9876,8 @@
     "number": 5339
   },
   "FoxWeather.us@SD": {
-    "group": "USA | Networks & Entertainment",
-    "number": 5103
+    "group": "USA | News & Business",
+    "number": 10119
   },
   "FoxWeather.us@SD#2": {
     "group": "USA | News & Business",
@@ -10566,6 +10578,10 @@
   "HBTV.us@SD": {
     "group": "USA | Networks & Entertainment",
     "number": 5917
+  },
+  "HCH.hn": {
+    "group": "News | International",
+    "number": 2759
   },
   "HCH.hn@SD": {
     "group": "News | International",
@@ -12616,8 +12632,8 @@
     "number": 2709
   },
   "KhabarFast.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16822
+    "group": "News | International",
+    "number": 2805
   },
   "KhabarFast.in@SD#2": {
     "group": "India | Hindi & General",
@@ -16556,8 +16572,8 @@
     "number": 2713
   },
   "PTCNews.in@SD": {
-    "group": "News | International",
-    "number": 2758
+    "group": "India | Punjabi & Regional",
+    "number": 18076
   },
   "PTCNews.in@SD#2": {
     "group": "India | Punjabi & Regional",
@@ -16658,6 +16674,10 @@
   "Pankh.in@SD": {
     "group": "Music",
     "number": 30359
+  },
+  "PanoramaFM.sa": {
+    "group": "Music",
+    "number": 30978
   },
   "PanoramaFM.sa@SD": {
     "group": "Music",
@@ -21063,6 +21083,10 @@
     "group": "USA | Networks & Entertainment",
     "number": 5826
   },
+  "TV45.in": {
+    "group": "News | International",
+    "number": 2806
+  },
   "TV45.in@SD": {
     "group": "India | Hindi & General",
     "number": 16591
@@ -22118,6 +22142,10 @@
   "TopNews.th@SD": {
     "group": "News | International",
     "number": 2459
+  },
+  "TopNewsMarathi.in": {
+    "group": "India | Punjabi & Regional",
+    "number": 18077
   },
   "TopNewsMarathi.in@SD": {
     "group": "India | Punjabi & Regional",
@@ -23656,8 +23684,8 @@
     "number": 2716
   },
   "ZeeNews.in@SD": {
-    "group": "News | International",
-    "number": 2759
+    "group": "India | Hindi & General",
+    "number": 16529
   },
   "ZeeNews.in@SD#2": {
     "group": "India | Hindi & General",
@@ -25446,6 +25474,10 @@
   "local:d6e61a11a8b13a69": {
     "group": "Live Sports",
     "number": 1638
+  },
+  "local:d7cdcf5ba4cdeb57": {
+    "group": "Live Sports",
+    "number": 1780
   },
   "local:d8215add15546d59": {
     "group": "Live Sports",
