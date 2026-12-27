@@ -10068,8 +10068,8 @@
     "number": 2259
   },
   "GTCNews.in@SD": {
-    "group": "News | International",
-    "number": 2283
+    "group": "India | Hindi & General",
+    "number": 16529
   },
   "GTCNews.in@SD#2": {
     "group": "India | Hindi & General",
@@ -12632,8 +12632,8 @@
     "number": 2709
   },
   "KhabarFast.in@SD": {
-    "group": "News | International",
-    "number": 2805
+    "group": "India | Hindi & General",
+    "number": 16782
   },
   "KhabarFast.in@SD#2": {
     "group": "India | Hindi & General",
@@ -16572,8 +16572,8 @@
     "number": 2713
   },
   "PTCNews.in@SD": {
-    "group": "India | Punjabi & Regional",
-    "number": 18076
+    "group": "News | International",
+    "number": 2283
   },
   "PTCNews.in@SD#2": {
     "group": "India | Punjabi & Regional",
@@ -20883,6 +20883,10 @@
     "group": "India | Hindi & General",
     "number": 16883
   },
+  "TLC.in@SD": {
+    "group": "India | Hindi & General",
+    "number": 16784
+  },
   "TLC.us@East": {
     "group": "Canada | General & News",
     "number": 3503
@@ -23684,8 +23688,8 @@
     "number": 2716
   },
   "ZeeNews.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16529
+    "group": "News | International",
+    "number": 2805
   },
   "ZeeNews.in@SD#2": {
     "group": "India | Hindi & General",
