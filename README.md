@@ -98,7 +98,7 @@ GitHub Actions updates the playlists four times daily at 01:17, 07:17, 13:17, an
 
 The build probes streams, records the last 10 results in `data/stream_history.json`, scores channels, deduplicates by channel identity, selects the strongest primary stream, and retains suitable runners-up in `alternates.m3u`.
 
-The workflow generates the EPG, merges official FAST XMLTV guides, prunes programmes outside a 12-hour past to 72-hour future window, records channels with active listings, validates all staged outputs, and publishes only after validation succeeds. The compressed EPG is published to the orphan `epg` branch.
+The workflow generates the EPG with the iptv-org grabber, then `scripts/merge_epg.py` fills channels that still have no listings from extra free public guides (i.mjh.nz FAST guides, epgshare01, iptv-epg.org, open-epg), matching by exact `tvg-id` first and then by unique country-guarded channel name. It prunes programmes outside a 12-hour past to 72-hour future window, records channels with active listings, validates all staged outputs, and publishes only after validation succeeds. The compressed EPG is published to the orphan `epg` branch. Per-source gains are recorded in `report.json` under `epg_extra_sources`.
 
 ## License
 
@@ -115,5 +115,8 @@ This project aggregates publicly available third-party playlist and EPG sources 
 - **BuddyChewChew** — FAST platform playlists (`Pluto TV`, `Samsung TV Plus`, `Plex`, `Roku`)
 - **Hindi_Punjabi-iptv-playlist** — regional Hindi/Punjabi channels (`deep2772`)
 - **i.mjh.nz** — official XMLTV schedules for Pluto TV, Samsung TV Plus, Plex, and Roku
+- **epgshare01** — free daily XMLTV guides by country (`epgshare01.online`)
+- **iptv-epg.org** — free XMLTV guides by country (Pakistan, India, Canada)
+- **open-epg** — free XMLTV guide for India (`open-epg.com`)
 
 Channel availability, legality, and geographic access vary by location. Use only content you are legally permitted to access in your region.
