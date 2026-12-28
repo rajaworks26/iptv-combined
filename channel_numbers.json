@@ -1,7 +1,7 @@
 {
   "(no tvg-id)": {
-    "group": "News | International",
-    "number": 2809
+    "group": "Canada | General & News",
+    "number": 3484
   },
   "(no tvg-id)#10": {
     "group": "Music",
@@ -44,8 +44,8 @@
     "number": 30713
   },
   "(no tvg-id)#2": {
-    "group": "Canada | General & News",
-    "number": 3484
+    "group": "Canada | Sports & Regional",
+    "number": 4001
   },
   "(no tvg-id)#20": {
     "group": "Music",
@@ -60,8 +60,8 @@
     "number": 30791
   },
   "(no tvg-id)#3": {
-    "group": "Canada | Sports & Regional",
-    "number": 4001
+    "group": "India | Hindi & General",
+    "number": 16183
   },
   "(no tvg-id)#4": {
     "group": "India | Hindi & General",
@@ -72,8 +72,8 @@
     "number": 16820
   },
   "(no tvg-id)#6": {
-    "group": "India | Hindi & General",
-    "number": 16794
+    "group": "Music",
+    "number": 30958
   },
   "(no tvg-id)#7": {
     "group": "Music",
@@ -3522,6 +3522,10 @@
   "AngerManagementChannel.us@SD": {
     "group": "USA | Networks & Entertainment",
     "number": 5261
+  },
+  "AnimalPlanet.in@HD": {
+    "group": "India | Hindi & General",
+    "number": 16794
   },
   "AnimalPlanet.us@East": {
     "group": "USA | Documentary & Lifestyle",
@@ -8183,6 +8187,10 @@
     "group": "USA | Documentary & Lifestyle",
     "number": 14045
   },
+  "DiscoveryKids.in@SD": {
+    "group": "India | Hindi & General",
+    "number": 16797
+  },
   "DiscoveryScience.in@SD": {
     "group": "India | Hindi & General",
     "number": 16868
@@ -8190,6 +8198,10 @@
   "DiscoveryScience.us@SD": {
     "group": "USA | Documentary & Lifestyle",
     "number": 14075
+  },
+  "DiscoveryTurbo.in@SD": {
+    "group": "India | Hindi & General",
+    "number": 16810
   },
   "DishaTV.in@SD": {
     "group": "India | Hindi & General",
@@ -12078,6 +12090,10 @@
   "Investiga.us@US": {
     "group": "USA | Networks & Entertainment",
     "number": 5769
+  },
+  "InvestigationDiscovery.in@HD": {
+    "group": "India | Hindi & General",
+    "number": 16795
   },
   "InvestigationDiscovery.us@East": {
     "group": "USA | Documentary & Lifestyle",
@@ -16596,8 +16612,8 @@
     "number": 2713
   },
   "PTCNews.in@SD": {
-    "group": "India | Punjabi & Regional",
-    "number": 18078
+    "group": "News | International",
+    "number": 2809
   },
   "PTCNews.in@SD#2": {
     "group": "India | Punjabi & Regional",
@@ -17976,8 +17992,8 @@
     "number": 2788
   },
   "Prime9News.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16183
+    "group": "News | International",
+    "number": 2811
   },
   "PrimeAsiaTV.ca@SD": {
     "group": "Canada | General & News",
@@ -19086,6 +19102,10 @@
   "RiffTrax.us@US": {
     "group": "USA | Networks & Entertainment",
     "number": 5411
+  },
+  "RightNowTV.us": {
+    "group": "Live Sports",
+    "number": 1782
   },
   "RightNowTV.us@SD": {
     "group": "Live Sports",
@@ -21202,6 +21222,10 @@
   "TV7Bharat.in@SD": {
     "group": "News | International",
     "number": 2808
+  },
+  "TV7Bharat.in@SD#2": {
+    "group": "India | Hindi & General",
+    "number": 16812
   },
   "TV7National.in@SD": {
     "group": "India | Hindi & General",
@@ -23836,8 +23860,8 @@
     "number": 30964
   },
   "Zoom.in@SD": {
-    "group": "Music",
-    "number": 30958
+    "group": "News | International",
+    "number": 2810
   },
   "Zoom.in@SD#2": {
     "group": "Music",
@@ -24370,6 +24394,10 @@
   "local:12132c7bc9488de3": {
     "group": "Live Sports",
     "number": 1639
+  },
+  "local:1218e9efdca5ed2f": {
+    "group": "News | International",
+    "number": 2812
   },
   "local:12c8d38da757143c": {
     "group": "Live Sports",
