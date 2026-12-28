@@ -1908,8 +1908,8 @@
     "number": 16696
   },
   "9XJalwa.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16774
+    "group": "Music",
+    "number": 30980
   },
   "9XJalwa.in@SD#2": {
     "group": "Music",
@@ -3424,8 +3424,8 @@
     "number": 5260
   },
   "AmericanHeroesChannel.us@SD": {
-    "group": "USA | Networks & Entertainment",
-    "number": 5103
+    "group": "Canada | General & News",
+    "number": 3675
   },
   "AmericanHeroesChannel.us@SD#2": {
     "group": "USA | Networks & Entertainment",
@@ -3752,8 +3752,8 @@
     "number": 2647
   },
   "AsianetNews.in@SD": {
-    "group": "News | International",
-    "number": 2807
+    "group": "India | Hindi & General",
+    "number": 16529
   },
   "AsianetNews.in@SD#2": {
     "group": "India | Hindi & General",
@@ -9880,8 +9880,8 @@
     "number": 5339
   },
   "FoxWeather.us@SD": {
-    "group": "USA | News & Business",
-    "number": 10119
+    "group": "USA | Networks & Entertainment",
+    "number": 5103
   },
   "FoxWeather.us@SD#2": {
     "group": "USA | News & Business",
@@ -10072,8 +10072,8 @@
     "number": 2259
   },
   "GTCNews.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16529
+    "group": "News | International",
+    "number": 2742
   },
   "GTCNews.in@SD#2": {
     "group": "India | Hindi & General",
@@ -11903,9 +11903,13 @@
     "group": "India | Hindi & General",
     "number": 16722
   },
+  "ImamHusseinTV3.iq@SD": {
+    "group": "Canada | General & News",
+    "number": 3680
+  },
   "ImamHusseinTV4.iq@SD": {
-    "group": "Pakistan",
-    "number": 22009
+    "group": "India | Hindi & General",
+    "number": 16774
   },
   "ImpactNetwork.us@SD": {
     "group": "USA | Networks & Entertainment",
@@ -13047,6 +13051,10 @@
     "group": "News | International",
     "number": 2546
   },
+  "LegislativeAssemblyofOntario.ca@SD": {
+    "group": "Canada | General & News",
+    "number": 3681
+  },
   "LegoChannel.us@SD": {
     "group": "USA | Kids & Family",
     "number": 12006
@@ -13126,6 +13134,10 @@
   "LiveMusicReplay.us@SD": {
     "group": "Music",
     "number": 30449
+  },
+  "LiveNOWfromFOX.us": {
+    "group": "USA | News & Business",
+    "number": 10119
   },
   "LiveNOWfromFOX.us@SD": {
     "group": "USA | News & Business",
@@ -14996,8 +15008,8 @@
     "number": 5150
   },
   "NBCLX.us@SD": {
-    "group": "USA | Networks & Entertainment",
-    "number": 5169
+    "group": "USA | Documentary & Lifestyle",
+    "number": 14082
   },
   "NBCLX.us@SD#2": {
     "group": "USA | Documentary & Lifestyle",
@@ -16584,8 +16596,8 @@
     "number": 2713
   },
   "PTCNews.in@SD": {
-    "group": "News | International",
-    "number": 2283
+    "group": "India | Punjabi & Regional",
+    "number": 18078
   },
   "PTCNews.in@SD#2": {
     "group": "India | Punjabi & Regional",
@@ -16626,6 +16638,10 @@
   "PTVSports.pk@SD": {
     "group": "Live Sports",
     "number": 1716
+  },
+  "Pac12Insider.us": {
+    "group": "Live Sports",
+    "number": 1781
   },
   "Pac12Insider.us@SD": {
     "group": "Live Sports",
@@ -18819,6 +18835,18 @@
     "group": "News | International",
     "number": 2267
   },
+  "RealAmericasVoice.us@SD#2": {
+    "group": "News | International",
+    "number": 2283
+  },
+  "RealAmericasVoice.us@SD#3": {
+    "group": "News | International",
+    "number": 2807
+  },
+  "RealAmericasVoice.us@SD#4": {
+    "group": "USA | Networks & Entertainment",
+    "number": 5169
+  },
   "RealLifeNetwork.us@HD": {
     "group": "USA | Networks & Entertainment",
     "number": 5958
@@ -18948,8 +18976,8 @@
     "number": 2666
   },
   "ReporterTV.in@SD": {
-    "group": "News | International",
-    "number": 2808
+    "group": "India | Hindi & General",
+    "number": 16695
   },
   "ReporterTV.in@SD#2": {
     "group": "India | Hindi & General",
@@ -21172,8 +21200,8 @@
     "number": 16536
   },
   "TV7Bharat.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16695
+    "group": "News | International",
+    "number": 2808
   },
   "TV7National.in@SD": {
     "group": "India | Hindi & General",
@@ -22012,8 +22040,8 @@
     "number": 5666
   },
   "TheWeatherChannel.us@SD": {
-    "group": "News | International",
-    "number": 2742
+    "group": "USA | Networks & Entertainment",
+    "number": 6019
   },
   "TheWeatherChannel.us@SD#2": {
     "group": "USA | Networks & Entertainment",
