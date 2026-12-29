@@ -1,7 +1,7 @@
 {
   "(no tvg-id)": {
-    "group": "Canada | General & News",
-    "number": 3484
+    "group": "News | International",
+    "number": 2558
   },
   "(no tvg-id)#10": {
     "group": "Music",
@@ -44,8 +44,8 @@
     "number": 30713
   },
   "(no tvg-id)#2": {
-    "group": "Canada | Sports & Regional",
-    "number": 4001
+    "group": "Canada | General & News",
+    "number": 3484
   },
   "(no tvg-id)#20": {
     "group": "Music",
@@ -60,8 +60,8 @@
     "number": 30791
   },
   "(no tvg-id)#3": {
-    "group": "India | Hindi & General",
-    "number": 16183
+    "group": "Canada | Sports & Regional",
+    "number": 4001
   },
   "(no tvg-id)#4": {
     "group": "India | Hindi & General",
@@ -72,12 +72,12 @@
     "number": 16820
   },
   "(no tvg-id)#6": {
-    "group": "Music",
-    "number": 30958
+    "group": "India | Hindi & General",
+    "number": 16887
   },
   "(no tvg-id)#7": {
-    "group": "Music",
-    "number": 30956
+    "group": "India | Hindi & General",
+    "number": 16888
   },
   "(no tvg-id)#8": {
     "group": "Music",
@@ -3772,8 +3772,8 @@
     "number": 2647
   },
   "AsianetNews.in@SD": {
-    "group": "News | International",
-    "number": 2241
+    "group": "India | Hindi & General",
+    "number": 16121
   },
   "AsianetNews.in@SD#2": {
     "group": "India | Hindi & General",
@@ -4568,8 +4568,8 @@
     "number": 2632
   },
   "BigTV24x7.in@SD": {
-    "group": "News | International",
-    "number": 2782
+    "group": "India | Hindi & General",
+    "number": 16890
   },
   "BigTV24x7.in@SD#2": {
     "group": "India | Hindi & General",
@@ -6950,6 +6950,10 @@
   "CineMaraton.ro@SD": {
     "group": "Movies",
     "number": 24669
+  },
+  "CineMexicano.mx@SD": {
+    "group": "Movies",
+    "number": 24061
   },
   "CineNanar.fr@SD": {
     "group": "Movies",
@@ -10128,8 +10132,8 @@
     "number": 2259
   },
   "GTCNews.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16121
+    "group": "News | International",
+    "number": 2241
   },
   "GTCNews.in@SD#2": {
     "group": "India | Hindi & General",
@@ -12716,8 +12720,8 @@
     "number": 2709
   },
   "KhabarFast.in@SD": {
-    "group": "News | International",
-    "number": 2809
+    "group": "India | Hindi & General",
+    "number": 16183
   },
   "KhabarFast.in@SD#2": {
     "group": "India | Hindi & General",
@@ -13547,6 +13551,10 @@
     "group": "Pakistan",
     "number": 22012
   },
+  "MPlus.sa@SD": {
+    "group": "Music",
+    "number": 30131
+  },
   "MRTVNews.mm@SD": {
     "group": "News | International",
     "number": 2554
@@ -13575,6 +13583,14 @@
     "group": "Live Sports",
     "number": 1180
   },
+  "MTA1World.uk@SD": {
+    "group": "Pakistan",
+    "number": 22081
+  },
+  "MTA2Europe.uk@SD": {
+    "group": "India | Hindi & General",
+    "number": 16885
+  },
   "MTA4Africa.uk@SD": {
     "group": "Pakistan",
     "number": 22001
@@ -13582,6 +13598,14 @@
   "MTA5Africa.uk@SD": {
     "group": "Pakistan",
     "number": 22002
+  },
+  "MTA6Asia.uk@SD": {
+    "group": "Pakistan",
+    "number": 22082
+  },
+  "MTA7Asia.uk@SD": {
+    "group": "India | Hindi & General",
+    "number": 16886
   },
   "MTC.us@SD": {
     "group": "USA | Networks & Entertainment",
@@ -14166,6 +14190,10 @@
   "MarkizaTNLive.sk@SD": {
     "group": "News | International",
     "number": 2369
+  },
+  "MarosvasarhelyiRadioRomania.ro@SD": {
+    "group": "Music",
+    "number": 30898
   },
   "MarqueeSportsNetwork.us@SD": {
     "group": "Live Sports",
@@ -19060,8 +19088,8 @@
     "number": 2666
   },
   "ReporterTV.in@SD": {
-    "group": "News | International",
-    "number": 2742
+    "group": "India | Hindi & General",
+    "number": 16879
   },
   "ReporterTV.in@SD#2": {
     "group": "India | Hindi & General",
@@ -19080,12 +19108,16 @@
     "number": 16801
   },
   "RepublicBharat.in@SD": {
-    "group": "News | International",
-    "number": 2558
+    "group": "India | Hindi & General",
+    "number": 16889
   },
   "RepublicBharat.in@SD#2": {
     "group": "India | Hindi & General",
     "number": 16866
+  },
+  "RepublicKannada.in": {
+    "group": "India | Punjabi & Regional",
+    "number": 18057
   },
   "RepublicKannada.in@SD": {
     "group": "India | Punjabi & Regional",
@@ -25150,6 +25182,10 @@
   "local:8e6dac541e2b4047": {
     "group": "Live Sports",
     "number": 1586
+  },
+  "local:8fdc62ed0a2018a3": {
+    "group": "Live Sports",
+    "number": 1198
   },
   "local:900267ee824c0142": {
     "group": "India | Hindi & General",
