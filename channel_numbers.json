@@ -6675,6 +6675,18 @@
     "group": "Movies",
     "number": 24768
   },
+  "CanalPlusCesko.cz@SD": {
+    "group": "Movies",
+    "number": 24181
+  },
+  "CanalPlusClassics.cz@SD": {
+    "group": "Movies",
+    "number": 24183
+  },
+  "CanalPlusDramaCzechia.cz@SD": {
+    "group": "Movies",
+    "number": 24559
+  },
   "CanalPlusFoot.fr@SD": {
     "group": "Live Sports",
     "number": 1650
@@ -6682,6 +6694,14 @@
   "CanalPlusSport.fr@SD": {
     "group": "Live Sports",
     "number": 1444
+  },
+  "CanalPlusSport1.cz@SD": {
+    "group": "Live Sports",
+    "number": 1791
+  },
+  "CanalPlusSport2.cz@HD": {
+    "group": "Live Sports",
+    "number": 1792
   },
   "CanalPlusSport2SK.sk@SD": {
     "group": "Live Sports",
@@ -7314,6 +7334,10 @@
   "CityofPompanoBeach.us@SD": {
     "group": "USA | Networks & Entertainment",
     "number": 5486
+  },
+  "Citytv.ca@HD": {
+    "group": "Canada | General & News",
+    "number": 3701
   },
   "CitytvBogota.co@SD": {
     "group": "Canada | General & News",
@@ -10172,8 +10196,8 @@
     "number": 24015
   },
   "GSTV.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16893
+    "group": "News | International",
+    "number": 2782
   },
   "GSTV.in@SD#2": {
     "group": "India | Hindi & General",
@@ -14435,6 +14459,10 @@
     "group": "India | Hindi & General",
     "number": 16157
   },
+  "Media9.in": {
+    "group": "News | International",
+    "number": 2558
+  },
   "Media9.in@SD": {
     "group": "India | Hindi & General",
     "number": 16299
@@ -16784,8 +16812,8 @@
     "number": 2713
   },
   "PTCNews.in@SD": {
-    "group": "News | International",
-    "number": 2558
+    "group": "India | Punjabi & Regional",
+    "number": 18027
   },
   "PTCNews.in@SD#2": {
     "group": "India | Punjabi & Regional",
@@ -21432,8 +21460,8 @@
     "number": 16536
   },
   "TV7Bharat.in@SD": {
-    "group": "News | International",
-    "number": 2808
+    "group": "India | Hindi & General",
+    "number": 16894
   },
   "TV7Bharat.in@SD#2": {
     "group": "India | Hindi & General",
@@ -23996,8 +24024,8 @@
     "number": 2716
   },
   "ZeeNews.in@SD": {
-    "group": "News | International",
-    "number": 2782
+    "group": "India | Hindi & General",
+    "number": 16893
   },
   "ZeeNews.in@SD#2": {
     "group": "India | Hindi & General",
