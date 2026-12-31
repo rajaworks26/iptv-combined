@@ -2007,6 +2007,10 @@
     "group": "USA | Networks & Entertainment",
     "number": 5247
   },
+  "ABC.us@KNXVTV": {
+    "group": "USA | Networks & Entertainment",
+    "number": 6031
+  },
   "ABC.us@KRCA": {
     "group": "USA | Networks & Entertainment",
     "number": 5904
@@ -2046,6 +2050,10 @@
   "ABC.us@WEWSTV": {
     "group": "USA | Networks & Entertainment",
     "number": 5012
+  },
+  "ABC.us@WFTSTV": {
+    "group": "USA | Networks & Entertainment",
+    "number": 6032
   },
   "ABC.us@WFTV": {
     "group": "USA | Networks & Entertainment",
@@ -4343,6 +4351,10 @@
     "group": "Music",
     "number": 30000
   },
+  "BandSports.br@SD": {
+    "group": "Live Sports",
+    "number": 1793
+  },
   "Bandamax.mx": {
     "group": "Music",
     "number": 30941
@@ -5987,6 +5999,10 @@
     "group": "USA | Networks & Entertainment",
     "number": 5053
   },
+  "CBS.us@KCTV": {
+    "group": "USA | Networks & Entertainment",
+    "number": 6033
+  },
   "CBS.us@KIROTV": {
     "group": "USA | Networks & Entertainment",
     "number": 5283
@@ -6015,6 +6031,10 @@
     "group": "USA | Networks & Entertainment",
     "number": 5059
   },
+  "CBS.us@KWCHDT": {
+    "group": "USA | Networks & Entertainment",
+    "number": 6034
+  },
   "CBS.us@KWTVDT": {
     "group": "USA | Networks & Entertainment",
     "number": 5284
@@ -6026,6 +6046,10 @@
   "CBS.us@WANF": {
     "group": "USA | Networks & Entertainment",
     "number": 5060
+  },
+  "CBS.us@WBTV": {
+    "group": "USA | Networks & Entertainment",
+    "number": 6035
   },
   "CBS.us@WCBITV": {
     "group": "USA | Networks & Entertainment",
@@ -6055,9 +6079,17 @@
     "group": "USA | Networks & Entertainment",
     "number": 5063
   },
+  "CBS.us@WOIO": {
+    "group": "USA | Networks & Entertainment",
+    "number": 6036
+  },
   "CBS.us@WTKR": {
     "group": "USA | Networks & Entertainment",
     "number": 5064
+  },
+  "CBS.us@WTVF": {
+    "group": "USA | Networks & Entertainment",
+    "number": 6037
   },
   "CBS.us@WTVRTV": {
     "group": "USA | Networks & Entertainment",
@@ -7190,6 +7222,10 @@
   "CinemaxHits.us@East": {
     "group": "Movies",
     "number": 24050
+  },
+  "Cinethronix.ro@SD": {
+    "group": "Movies",
+    "number": 24836
   },
   "Cinevault80s.us@SD": {
     "group": "Movies",
@@ -9843,6 +9879,10 @@
     "group": "USA | Networks & Entertainment",
     "number": 5090
   },
+  "Fox.us@KPTV": {
+    "group": "USA | Networks & Entertainment",
+    "number": 6038
+  },
   "Fox.us@KRIV": {
     "group": "USA | Networks & Entertainment",
     "number": 5327
@@ -9863,6 +9903,10 @@
     "group": "USA | Networks & Entertainment",
     "number": 5092
   },
+  "Fox.us@KTVU": {
+    "group": "USA | Networks & Entertainment",
+    "number": 6043
+  },
   "Fox.us@KVVUTV": {
     "group": "USA | Networks & Entertainment",
     "number": 5093
@@ -9882,6 +9926,10 @@
   "Fox.us@WDRB": {
     "group": "USA | Networks & Entertainment",
     "number": 5951
+  },
+  "Fox.us@WFLD": {
+    "group": "USA | Networks & Entertainment",
+    "number": 6039
   },
   "Fox.us@WFTXTV": {
     "group": "USA | Networks & Entertainment",
@@ -9910,6 +9958,10 @@
   "Fox.us@WNYW": {
     "group": "USA | Networks & Entertainment",
     "number": 5335
+  },
+  "Fox.us@WOFL": {
+    "group": "USA | Networks & Entertainment",
+    "number": 6040
   },
   "Fox.us@WTTG": {
     "group": "USA | Networks & Entertainment",
@@ -10012,8 +10064,8 @@
     "number": 5339
   },
   "FoxWeather.us@SD": {
-    "group": "USA | News & Business",
-    "number": 10122
+    "group": "USA | Networks & Entertainment",
+    "number": 6030
   },
   "FoxWeather.us@SD#2": {
     "group": "USA | News & Business",
@@ -15119,6 +15171,14 @@
     "group": "USA | Networks & Entertainment",
     "number": 5151
   },
+  "NBC.us@KNBC": {
+    "group": "USA | Networks & Entertainment",
+    "number": 6045
+  },
+  "NBC.us@KNSD": {
+    "group": "USA | Networks & Entertainment",
+    "number": 6046
+  },
   "NBC.us@KNTV": {
     "group": "USA | Networks & Entertainment",
     "number": 5152
@@ -15183,6 +15243,10 @@
     "group": "USA | Networks & Entertainment",
     "number": 5528
   },
+  "NBC.us@WNBC": {
+    "group": "USA | Networks & Entertainment",
+    "number": 6047
+  },
   "NBC.us@WNYT": {
     "group": "USA | Networks & Entertainment",
     "number": 5163
@@ -15210,6 +15274,10 @@
   "NBC.us@WVIT": {
     "group": "USA | Networks & Entertainment",
     "number": 5168
+  },
+  "NBC.us@WWBT": {
+    "group": "USA | Networks & Entertainment",
+    "number": 6041
   },
   "NBCComedyVault.us@SD": {
     "group": "USA | Networks & Entertainment",
@@ -15828,8 +15896,8 @@
     "number": 2584
   },
   "News24.in@SD": {
-    "group": "News | International",
-    "number": 2226
+    "group": "India | Hindi & General",
+    "number": 16879
   },
   "News24.in@SD#2": {
     "group": "India | Hindi & General",
@@ -16812,8 +16880,8 @@
     "number": 2713
   },
   "PTCNews.in@SD": {
-    "group": "India | Punjabi & Regional",
-    "number": 18027
+    "group": "News | International",
+    "number": 2226
   },
   "PTCNews.in@SD#2": {
     "group": "India | Punjabi & Regional",
@@ -19204,8 +19272,8 @@
     "number": 2666
   },
   "ReporterTV.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16879
+    "group": "News | International",
+    "number": 2813
   },
   "ReporterTV.in@SD#2": {
     "group": "India | Hindi & General",
@@ -19839,6 +19907,10 @@
     "group": "Movies",
     "number": 24081
   },
+  "ScreamboxTV.us@SD": {
+    "group": "USA | Networks & Entertainment",
+    "number": 6042
+  },
   "ScreenDreams.us@SD": {
     "group": "USA | Networks & Entertainment",
     "number": 5417
@@ -19946,6 +20018,10 @@
   "Showtime2.us@East": {
     "group": "Movies",
     "number": 24779
+  },
+  "ShowtimeExtreme.us@East": {
+    "group": "Movies",
+    "number": 24577
   },
   "ShowtimeFamilyZone.us@East": {
     "group": "USA | Networks & Entertainment",
@@ -21219,6 +21295,10 @@
     "group": "USA | Networks & Entertainment",
     "number": 5953
   },
+  "TN.ar@SD": {
+    "group": "News | International",
+    "number": 2814
+  },
   "TNPNews.in@SD": {
     "group": "India | Hindi & General",
     "number": 16346
@@ -21831,6 +21911,10 @@
     "group": "Music",
     "number": 30242
   },
+  "TaiwanPlusTV.tw@SD": {
+    "group": "USA | Networks & Entertainment",
+    "number": 6044
+  },
   "TalentTV.lk": {
     "group": "Live Sports",
     "number": 1718
@@ -22014,6 +22098,10 @@
   "TezaurTV.md@SD": {
     "group": "Music",
     "number": 30134
+  },
+  "TezaurTV.ro@SD": {
+    "group": "Music",
+    "number": 30982
   },
   "ThalaaTV.in@HD": {
     "group": "Movies",
@@ -24024,8 +24112,8 @@
     "number": 2716
   },
   "ZeeNews.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16893
+    "group": "News | International",
+    "number": 2808
   },
   "ZeeNews.in@SD#2": {
     "group": "India | Hindi & General",
