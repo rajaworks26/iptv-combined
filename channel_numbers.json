@@ -4600,8 +4600,8 @@
     "number": 2632
   },
   "BigTV24x7.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16892
+    "group": "News | International",
+    "number": 2817
   },
   "BigTV24x7.in@SD#2": {
     "group": "India | Hindi & General",
@@ -9707,6 +9707,10 @@
     "group": "Movies",
     "number": 24567
   },
+  "FilmNow.ro@HD": {
+    "group": "Movies",
+    "number": 24861
+  },
   "FilmNow.ro@SD": {
     "group": "Movies",
     "number": 24623
@@ -10260,8 +10264,8 @@
     "number": 2259
   },
   "GTCNews.in@SD": {
-    "group": "News | International",
-    "number": 2241
+    "group": "India | Hindi & General",
+    "number": 16789
   },
   "GTCNews.in@SD#2": {
     "group": "India | Hindi & General",
@@ -15896,8 +15900,8 @@
     "number": 2584
   },
   "News24.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16879
+    "group": "News | International",
+    "number": 2226
   },
   "News24.in@SD#2": {
     "group": "India | Hindi & General",
@@ -16880,8 +16884,8 @@
     "number": 2713
   },
   "PTCNews.in@SD": {
-    "group": "News | International",
-    "number": 2226
+    "group": "India | Punjabi & Regional",
+    "number": 18027
   },
   "PTCNews.in@SD#2": {
     "group": "India | Punjabi & Regional",
@@ -18430,6 +18434,10 @@
   "PutoTVClassicTVCrimeDrama.us@CA": {
     "group": "Canada | General & News",
     "number": 3311
+  },
+  "QBC.qa@HD": {
+    "group": "News | International",
+    "number": 2816
   },
   "QTV.in@SD": {
     "group": "India | Hindi & General",
@@ -20012,8 +20020,8 @@
     "number": 5193
   },
   "Showtime.us@East": {
-    "group": "USA | Networks & Entertainment",
-    "number": 5643
+    "group": "Movies",
+    "number": 24860
   },
   "Showtime2.us@East": {
     "group": "Movies",
@@ -21540,16 +21548,16 @@
     "number": 16536
   },
   "TV7Bharat.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16894
+    "group": "News | International",
+    "number": 2241
   },
   "TV7Bharat.in@SD#2": {
     "group": "India | Hindi & General",
     "number": 16812
   },
   "TV7National.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16789
+    "group": "Music",
+    "number": 30983
   },
   "TV7National.in@SD#2": {
     "group": "Music",
@@ -21634,6 +21642,10 @@
   "TVCidade.cv@SD": {
     "group": "Music",
     "number": 30305
+  },
+  "TVDaja.do@SD": {
+    "group": "USA | Networks & Entertainment",
+    "number": 5643
   },
   "TVDugaPlus.rs@SD": {
     "group": "Music",
@@ -24002,6 +24014,10 @@
   "ZICOTV.rs@SD": {
     "group": "Music",
     "number": 30258
+  },
+  "Zagros24.iq@SD": {
+    "group": "News | International",
+    "number": 2815
   },
   "ZainabiaChannel.in@SD": {
     "group": "India | Hindi & General",
