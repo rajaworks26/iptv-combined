@@ -5228,8 +5228,8 @@
     "number": 3147
   },
   "CA35000078O": {
-    "group": "Canada | General & News",
-    "number": 3690
+    "group": "Movies",
+    "number": 24863
   },
   "CA36000019W": {
     "group": "Live Sports",
@@ -5396,8 +5396,8 @@
     "number": 30939
   },
   "CA4600017KV": {
-    "group": "Canada | General & News",
-    "number": 3691
+    "group": "Live Sports",
+    "number": 1794
   },
   "CA4600018HP": {
     "group": "Music",
@@ -10264,8 +10264,8 @@
     "number": 2259
   },
   "GTCNews.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16789
+    "group": "News | International",
+    "number": 2808
   },
   "GTCNews.in@SD#2": {
     "group": "India | Hindi & General",
@@ -12594,6 +12594,10 @@
   "KMCTTV391.us@HD": {
     "group": "USA | Networks & Entertainment",
     "number": 5618
+  },
+  "KNBC41.us@HD": {
+    "group": "USA | News & Business",
+    "number": 10122
   },
   "KNMusicTV.az@SD": {
     "group": "Music",
@@ -18691,6 +18695,10 @@
     "group": "News | International",
     "number": 2605
   },
+  "RTVESomosCine.es@SD": {
+    "group": "Movies",
+    "number": 24862
+  },
   "RTVVida.es@SD": {
     "group": "Music",
     "number": 30550
@@ -22051,6 +22059,10 @@
     "group": "News | International",
     "number": 2108
   },
+  "Telesur.ve@English": {
+    "group": "News | International",
+    "number": 2818
+  },
   "Telesur.ve@EnglishHD": {
     "group": "News | International",
     "number": 2036
@@ -24128,8 +24140,8 @@
     "number": 2716
   },
   "ZeeNews.in@SD": {
-    "group": "News | International",
-    "number": 2808
+    "group": "India | Hindi & General",
+    "number": 16789
   },
   "ZeeNews.in@SD#2": {
     "group": "India | Hindi & General",
