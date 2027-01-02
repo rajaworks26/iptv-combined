@@ -3692,8 +3692,8 @@
     "number": 2735
   },
   "ArgusNews.in@SD": {
-    "group": "News | International",
-    "number": 2760
+    "group": "India | Hindi & General",
+    "number": 16879
   },
   "ArgusNews.in@SD#2": {
     "group": "India | Hindi & General",
@@ -4600,8 +4600,8 @@
     "number": 2632
   },
   "BigTV24x7.in@SD": {
-    "group": "News | International",
-    "number": 2817
+    "group": "India | Hindi & General",
+    "number": 16892
   },
   "BigTV24x7.in@SD#2": {
     "group": "India | Hindi & General",
@@ -9671,6 +9671,10 @@
     "group": "Movies",
     "number": 24277
   },
+  "Film4.uk@HD": {
+    "group": "Movies",
+    "number": 24864
+  },
   "FilmArts.ar@Panregional": {
     "group": "Movies",
     "number": 24766
@@ -10264,8 +10268,8 @@
     "number": 2259
   },
   "GTCNews.in@SD": {
-    "group": "News | International",
-    "number": 2808
+    "group": "India | Hindi & General",
+    "number": 16529
   },
   "GTCNews.in@SD#2": {
     "group": "India | Hindi & General",
@@ -13867,6 +13871,10 @@
     "group": "Music",
     "number": 30471
   },
+  "MTVClassic.us@East": {
+    "group": "Music",
+    "number": 30983
+  },
   "MTVClassic.us@France": {
     "group": "Music",
     "number": 30473
@@ -15904,8 +15912,8 @@
     "number": 2584
   },
   "News24.in@SD": {
-    "group": "News | International",
-    "number": 2226
+    "group": "India | Hindi & General",
+    "number": 16789
   },
   "News24.in@SD#2": {
     "group": "India | Hindi & General",
@@ -16242,6 +16250,10 @@
   "NijamTV.in@SD": {
     "group": "India | Hindi & General",
     "number": 16398
+  },
+  "NileCinema.eg@SD": {
+    "group": "Movies",
+    "number": 24865
   },
   "NileDrama.eg@SD": {
     "group": "Movies",
@@ -16888,8 +16900,8 @@
     "number": 2713
   },
   "PTCNews.in@SD": {
-    "group": "India | Punjabi & Regional",
-    "number": 18027
+    "group": "News | International",
+    "number": 2226
   },
   "PTCNews.in@SD#2": {
     "group": "India | Punjabi & Regional",
@@ -18074,6 +18086,10 @@
   "PolsatSportPremium2.pl@SD": {
     "group": "Live Sports",
     "number": 1473
+  },
+  "Pop.us@East": {
+    "group": "USA | Networks & Entertainment",
+    "number": 6048
   },
   "PopcornCentral.mx@SD": {
     "group": "Movies",
@@ -19308,8 +19324,8 @@
     "number": 16801
   },
   "RepublicBharat.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16529
+    "group": "News | International",
+    "number": 2808
   },
   "RepublicBharat.in@SD#2": {
     "group": "India | Hindi & General",
@@ -20259,17 +20275,45 @@
     "group": "Live Sports",
     "number": 1236
   },
+  "SkySportsCricket.uk@SD": {
+    "group": "Live Sports",
+    "number": 1795
+  },
+  "SkySportsF1.uk@SD": {
+    "group": "Live Sports",
+    "number": 1796
+  },
   "SkySportsFootball.uk@SD": {
     "group": "Live Sports",
     "number": 1502
+  },
+  "SkySportsGolf.uk@SD": {
+    "group": "Live Sports",
+    "number": 1797
   },
   "SkySportsMainEvent.uk@SD": {
     "group": "Live Sports",
     "number": 1783
   },
+  "SkySportsNFL.uk@SD": {
+    "group": "Live Sports",
+    "number": 1799
+  },
   "SkySportsNews.ie@SD": {
     "group": "Live Sports",
     "number": 1485
+  },
+  "SkySportsNews.uk@SD": {
+    "group": "Live Sports",
+    "number": 1798
+  },
+  "SkySportsPlus.uk@HD": {
+    "group": "Live Sports",
+    "number": 1801
+  },
+  "SkySportsRacing.uk@UK": {
+    "group": "Live Sports",
+    "number": 1800
   },
   "SlagerMuzika.cz@SD": {
     "group": "Music",
@@ -21351,6 +21395,22 @@
     "group": "Live Sports",
     "number": 1451
   },
+  "TNTSports1.uk@SD": {
+    "group": "Live Sports",
+    "number": 1802
+  },
+  "TNTSports2.uk@SD": {
+    "group": "Live Sports",
+    "number": 1803
+  },
+  "TNTSports3.uk@SD": {
+    "group": "Live Sports",
+    "number": 1804
+  },
+  "TNTSports4.uk@SD": {
+    "group": "Live Sports",
+    "number": 1805
+  },
   "TNTSportsPremium.cl@ArgentinaHD": {
     "group": "Live Sports",
     "number": 1335
@@ -21564,8 +21624,8 @@
     "number": 16812
   },
   "TV7National.in@SD": {
-    "group": "Music",
-    "number": 30983
+    "group": "India | Hindi & General",
+    "number": 16893
   },
   "TV7National.in@SD#2": {
     "group": "Music",
@@ -24140,8 +24200,8 @@
     "number": 2716
   },
   "ZeeNews.in@SD": {
-    "group": "India | Hindi & General",
-    "number": 16789
+    "group": "News | International",
+    "number": 2760
   },
   "ZeeNews.in@SD#2": {
     "group": "India | Hindi & General",
